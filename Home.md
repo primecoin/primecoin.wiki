@@ -6,4 +6,10 @@ Primecoin is the first scientific computing cryptocurrency, a project derived fr
 
 ### [[Installation]]
 
+### [[FAQ]]
+
+### [[Versions and Alerts]]
+
+### [Weekly Updates](https://bitcointalk.org/index.php?topic=114994.0;all)
+
 ### [[List of Services on Market]]
