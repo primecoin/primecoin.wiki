@@ -1,6 +1,6 @@
 ### Exchanges
 
-* [Coins-E](http://www.coins-e.com/exchange) by minus
+* [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 
 ### Block Explorers
 
