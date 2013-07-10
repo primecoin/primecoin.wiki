@@ -1,3 +1,7 @@
+### Exchanges
+
+* [Coins-E](http://www.coins-e.com/exchange) by minus
+
 ### Block Explorers
 
 * [Crypto Expert Crawler](http://www2.crypto-expert.com/primecoin/) by Ahmed Bodiwala
