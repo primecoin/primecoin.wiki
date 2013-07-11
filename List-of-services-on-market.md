@@ -1,6 +1,7 @@
 ### Exchanges
 
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
+* [mcxNow](https://mcxnow.com/exchange/XPM) by realsolid
 
 ### Block Explorers
 
