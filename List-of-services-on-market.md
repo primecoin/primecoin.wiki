@@ -11,4 +11,5 @@
 
 ### Shops and Other Retail Products and Services
 
+* [Satoshi Roulette](http://satoshiroulette.com/index2.php?mode=XPM)
 * [CrypDough XPM Dice](http://xpmdice.crypdough.com/) by xcezzz
