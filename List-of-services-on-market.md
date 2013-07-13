@@ -3,11 +3,14 @@
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [mcxNOW](https://mcxnow.com/exchange/XPM) by realsolid
 
-### Block Explorers
+### Explorers, Charts, Rankings and Tickers
 
 * [Primecoin XPM Block Crawler (with Primality Tests)](http://primeblock.kicks-ass.net/) by Petr1fied
 * [Crypto Expert Crawler](http://www2.crypto-expert.com/primecoin/) by Ahmed Bodiwala
 * [Primecoin Block Chain Viewer](http://primecoin.21stcenturymoneytalk.org/) by FuzzyBear
+* [Cryptocoin Charts](http://www.cryptocoincharts.info/) by Christian Eisenberg (xchrix)
+* [Cryptocurrency Market Capitalizations](http://coinmarketcap.com/) by Gliss
+* [Crypto Meter](http://cryptometer.org/) by canoe
 
 ### Shops and Other Retail Products and Services
 
