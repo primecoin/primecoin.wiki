@@ -2,6 +2,7 @@
 
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [mcxNOW](https://mcxnow.com/exchange/XPM) by realsolid
+* [Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=xpm)
 
 ### Explorers, Charts, Rankings and Tickers
 
