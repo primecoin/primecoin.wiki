@@ -18,3 +18,4 @@
 
 * [Satoshi Roulette](http://satoshiroulette.com/index2.php?mode=XPM)
 * [CrypDough XPM Dice](http://xpmdice.crypdough.com/) by xcezzz
+* [Litehosting](http://www.litehosting.org/announcements/15/Now-accepting-Primecoin.html)
