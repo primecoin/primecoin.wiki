@@ -1,4 +1,5 @@
 ### Press Mentions
+* [16-JUL-2013 - Bitcoin Magazine - Keeping Track of the Coins: All The Best Cryptocurrency Websites](http://bitcoinmagazine.com/keeping-track-of-the-coins-all-the-best-cryptocurrency-websites/)
 * [16-JUL-2013 - 比巴克 (p2pbucks) - PrimeCoin 比特币的又一个有力挑战者](http://p2pbucks.com/?p=5595)
 * [16-JUL-2013 - The Register - Virtual currency speculators shut down cloud - DigitalOcean forced to halt new signups after cointard flood](http://www.theregister.co.uk/2013/07/16/digitalocean_primecoin_cloud_problems/)
 * [11-JUL-2013 - Bitcoin Magazine - Primecoin Has Exchange, Casino, Already Breaking World Records](http://bitcoinmagazine.com/primecoin-has-exchange-casino-already-breaking-world-records/)
