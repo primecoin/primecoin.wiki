@@ -5,6 +5,11 @@
 * [Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=xpm)
 * [Cryptsy](https://www.cryptsy.com/markets/view/63)
 
+### Mining Pools and Software
+
+* [yPool](http://ypool.net/)
+* [mikaelh's high performance build of primecoin](https://bitcointalk.org/index.php?topic=255782.0)
+
 ### Explorers, Charts, Rankings and Tickers
 
 * [Primecoin XPM Block Crawler (with Primality Tests)](http://primeblock.kicks-ass.net/) by Petr1fied
