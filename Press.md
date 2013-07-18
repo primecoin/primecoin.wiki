@@ -1,4 +1,5 @@
 ### Press Mentions
+* [17-JUL-2013 - Coin Desk - Discount code and Primecoin mining enthusiasm cause cloud server overload](http://www.coindesk.com/discount-code-and-primecoin-mining-enthusiasm-cause-cloud-server-overload/)
 * [17-JUL-2013 - VICE Motherboard - A Week-Old Cryptocurrency Wants to Capture the Wasted Energy of Bitcoin's Algorithm](http://motherboard.vice.com/blog/a-week-old-cryptocurrency-wants-to-capture-the-wasted-energy-of-bitcoins-algorithm)
 * [16-JUL-2013 - Bitcoin Magazine - Keeping Track of the Coins: All The Best Cryptocurrency Websites](http://bitcoinmagazine.com/keeping-track-of-the-coins-all-the-best-cryptocurrency-websites/)
 * [16-JUL-2013 - 比巴克 (p2pbucks) - PrimeCoin 比特币的又一个有力挑战者](http://p2pbucks.com/?p=5595)
