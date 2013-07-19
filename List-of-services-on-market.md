@@ -1,7 +1,7 @@
 ### Exchanges
 
 * [mcxNOW](https://mcxnow.com/exchange/XPM) by realsolid
-* [Cryptsy](https://www.cryptsy.com/markets/view/63)
+* [Cryptsy](https://www.cryptsy.com/markets/view/63) by BitJohn and bigvern
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=xpm)
 
