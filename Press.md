@@ -7,6 +7,7 @@
 * [14-JUL-2013 - 比特时代 (btc38) - 重磅推荐：电子货币全新突破 XPM异军突起](http://www.btc38.com/altcoin/general/124.html)
 * [14-JUL-2013 - XAKEP - Primecoin: первая криптовалюта с полезными вычислениями](http://www.xakep.ru/post/60918/)
 * [11-JUL-2013 - Bitcoin Magazine - Primecoin Has Exchange, Casino, Already Breaking World Records](http://bitcoinmagazine.com/primecoin-has-exchange-casino-already-breaking-world-records/)
+* [10-JUL-2013 - tyinternety.cz - Primecoin chce vyřešit největší nedostatek BitCoinů](http://www.tyinternety.cz/2013/07/10/clanek/primecoin-chce-vyresit-nejvetsi-nedostatek-bitcoinu/)
 * [10-JUL-2013 - Coin Desk - New currency Primecoin searches for prime numbers as proof of work](http://www.coindesk.com/new-currency-primecoin-searches-for-prime-numbers-as-proof-of-work/)
 * [09-JUL-2013 - Fast Company Labs - Cryptocurrencies Could Crunch Meaningful Code Instead Of Burning Electricity](http://www.fastcolabs.com/3014026/cryptocurrencies-could-crunch-meaningful-code-instead-of-burning-electricity)
 * [09-JUL-2013 - Business Insider - A New Digital Currency Concept Solves One Of Bitcoin's Most Obvious Flaws](http://www.businessinsider.com/primecoin-2013-7)
