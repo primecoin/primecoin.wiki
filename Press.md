@@ -1,4 +1,5 @@
 ### Press Mentions
+* [22-JUL-2013 - 比特时代 (btc38) - 山寨币投资分析第5期：质数币XPM](http://www.btc38.com/altcoin/general/140.html)
 * [21-JUL-2013 - 星游第三领地 (watchzerg) - 分布式加密电子货币(bitcoin,litecoin,primecoin)介绍](http://watchzerg.blogspot.com/2013/07/bitcoinlitecoinprimecoin.html)
 * [18-JUL-2013 - Coin Desk - Discount code and Primecoin mining enthusiasm cause cloud server overload](http://www.coindesk.com/discount-code-and-primecoin-mining-enthusiasm-cause-cloud-server-overload/)
 * [17-JUL-2013 - VICE Motherboard - A Week-Old Cryptocurrency Wants to Capture the Wasted Energy of Bitcoin's Algorithm](http://motherboard.vice.com/blog/a-week-old-cryptocurrency-wants-to-capture-the-wasted-energy-of-bitcoins-algorithm)
