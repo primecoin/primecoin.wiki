@@ -1,4 +1,5 @@
 ### Press Mentions
+* [21-JUL-2013 - 星游第三领地 (watchzerg) - 分布式加密电子货币(bitcoin,litecoin,primecoin)介绍](http://watchzerg.blogspot.com/2013/07/bitcoinlitecoinprimecoin.html)
 * [18-JUL-2013 - Coin Desk - Discount code and Primecoin mining enthusiasm cause cloud server overload](http://www.coindesk.com/discount-code-and-primecoin-mining-enthusiasm-cause-cloud-server-overload/)
 * [17-JUL-2013 - VICE Motherboard - A Week-Old Cryptocurrency Wants to Capture the Wasted Energy of Bitcoin's Algorithm](http://motherboard.vice.com/blog/a-week-old-cryptocurrency-wants-to-capture-the-wasted-energy-of-bitcoins-algorithm)
 * [16-JUL-2013 - Bitcoin Magazine - Keeping Track of the Coins: All The Best Cryptocurrency Websites](http://bitcoinmagazine.com/keeping-track-of-the-coins-all-the-best-cryptocurrency-websites/)
