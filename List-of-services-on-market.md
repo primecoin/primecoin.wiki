@@ -9,6 +9,7 @@
 ### Mining Pools and Software
 
 * [yPool](http://ypool.net/)
+* [Joe's Pool (Under Testing)](http://pool.cr.rs/primewinning.php)
 * [mikaelh's high performance build of primecoin](https://bitcointalk.org/index.php?topic=255782.0)
 
 ### Explorers, Charts, Rankings and Tickers
