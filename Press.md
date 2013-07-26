@@ -1,4 +1,5 @@
 ### Press Mentions
+* [26-JUL-2013 - 比巴克 (p2pbucks) - 素数币大跌 在MCX引起恐慌](http://p2pbucks.com/?p=5874)
 * [25-JUL-2013 - Litecoinblog.org - Primecoin (XMP): On the search for the unthinkable](http://litecoinblog.org/primecoin-xmp-on-the-search-for-the-unthinkable/)
 * [23-JUL-2013 - 比巴克 (p2pbucks) - 素数币挖矿火热 导致云服务过载](http://p2pbucks.com/?p=5770)
 * [22-JUL-2013 - 比特时代 (btc38) - 山寨币投资分析第5期：质数币XPM](http://www.btc38.com/altcoin/general/140.html)
