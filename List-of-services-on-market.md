@@ -14,6 +14,10 @@
 * [mikaelh's high performance build of primecoin](https://bitcointalk.org/index.php?topic=255782.0)
 * [Host for Bit XPM Cloud Mining Service](http://www.hostforbit.com/) by maco
 
+### Wallet Tools and Software
+
+* [Offline Paper Wallet Using LaTeX (Use XPM Branch)](https://bitcointalk.org/index.php?topic=213946.0) by xeroc
+
 ### Explorers, Charts, Rankings and Tickers
 
 * [Primecoin XPM Block Crawler (with Primality Tests)](http://primeblock.kicks-ass.net/) by Petr1fied
