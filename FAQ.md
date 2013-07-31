@@ -43,11 +43,11 @@ In the out of listprimerecords, it shows the date, block height, digits, origin 
 
 You can follow the [Primecoin world records thread](https://bitcointalk.org/index.php?topic=253409.0) on bitcointalk:
 
-* [Primecoin world records of Cunningham chains of first kind](https://bitcointalk.org/index.php?topic=253409.msg2695690#msg2695690)
-* [Primecoin world records of Cunningham chains of second kind](https://bitcointalk.org/index.php?topic=253409.msg2695691#msg2695691)
-* [Primecoin world records of bi-twin chains](https://bitcointalk.org/index.php?topic=253409.msg2695693#msg2695693)
+* [Primecoin world records for Cunningham chains of first kind](https://bitcointalk.org/index.php?topic=253409.msg2695690#msg2695690)
+* [Primecoin world records for Cunningham chains of second kind](https://bitcointalk.org/index.php?topic=253409.msg2695691#msg2695691)
+* [Primecoin world records for bi-twin chains](https://bitcointalk.org/index.php?topic=253409.msg2695693#msg2695693)
 
-The world records in simultaneous primes and prime chains are maintained at
+The world records for simultaneous primes and prime chains are maintained at
 * [Largest Known Simultaneous Primes (maintained by Jens Kruse Andersen)](http://users.cybercity.dk/~dsl522332/math/simultprime.htm)
 * [Cunningham chain records (maintained by Dirk Augustin)](http://users.cybercity.dk/~dsl522332/math/Cunningham_Chain_records.htm)
 * [Bi-twin chain record (maintained by Henri Lifchitz)](http://www.primenumbers.net/Henri/fr-us/BiTwinRec.htm)
