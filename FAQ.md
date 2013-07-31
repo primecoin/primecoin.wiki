@@ -28,7 +28,7 @@ The length part (displayed in hexadecimal) consists of an integral length and a 
 
 You can also refers to [Petr1fied's crawler site](http://primeblock.kicks-ass.net/) to see the list of primes on block with primality testing.
 
-### I Mined Some Primecoins, How Can I Find Out If I Broke Some World Record Or Not?
+### I Mined Some Primecoins, How Can I Find Out If I Broke Some World Records Or Not?
 
 There is a 'listprimerecords' command since v0.1.2. It can be accessed from Qt debug window/console. There are two modes of this command, one lists records of any prime chain types, one lists records of a specific prime chain type.
 
@@ -39,10 +39,15 @@ To list records of length 10 prime chains of specific type in Primecoin:
 `listprimerecords 10 2CC`  
 `listprimerecords 10 TWN`  
 
-In the out of listprimerecords, it shows the date, block height, digits, origin and its primorial form of all the record prime chains. There is also an 'ismine' field for each record, it would show value 'true' if the miner key belongs to your wallet.
+In the out of listprimerecords, it shows the date, block height, digits, origin and its primorial form of all the record prime chains in Primecoin block chain. There is also an 'ismine' field for each record, it would show value 'true' if the miner key belongs to your wallet.
 
 You can follow the [Primecoin world records thread](https://bitcointalk.org/index.php?topic=253409.0) on bitcointalk:
 
-* [Primecoin world records in Cunningham chains of first kind](https://bitcointalk.org/index.php?topic=253409.msg2695690#msg2695690)
-* [Primecoin world records in Cunningham chains of second kind](https://bitcointalk.org/index.php?topic=253409.msg2695691#msg2695691)
-* [Primecoin world records in bi-twin chains](https://bitcointalk.org/index.php?topic=253409.msg2695693#msg2695693)
+* [Primecoin world records of Cunningham chains of first kind](https://bitcointalk.org/index.php?topic=253409.msg2695690#msg2695690)
+* [Primecoin world records of Cunningham chains of second kind](https://bitcointalk.org/index.php?topic=253409.msg2695691#msg2695691)
+* [Primecoin world records of bi-twin chains](https://bitcointalk.org/index.php?topic=253409.msg2695693#msg2695693)
+
+The world records in simultaneous primes and prime chains are maintained at
+* [Largest Known Simultaneous Primes (maintained by Jens Kruse Andersen)](http://users.cybercity.dk/~dsl522332/math/simultprime.htm)
+* [Cunningham chain records (maintained by Dirk Augustin)](http://users.cybercity.dk/~dsl522332/math/Cunningham_Chain_records.htm)
+* [Bi-twin chain record (maintained by Henri Lifchitz)](http://www.primenumbers.net/Henri/fr-us/BiTwinRec.htm)
