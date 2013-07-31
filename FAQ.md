@@ -16,7 +16,7 @@ The currency symbol of primecoin is the greek letter psi. This letter is chosen 
 
 ### How Do I Check the Primes in the Block Chain?
 
-In the 'getblock' output, there is a 'primeorigin' field. This is the origin of prime chain described in design paper, from which you can derive the prime numbers in the chain.
+In the 'getblock' (can be accessed through Qt debug window/console) output, there is a 'primeorigin' field. This is the origin of prime chain described in design paper, from which you can derive the prime numbers in the chain.
 
 Another field 'primechain' describe this prime chain type and length:
 
@@ -27,3 +27,22 @@ Another field 'primechain' describe this prime chain type and length:
 The length part (displayed in hexadecimal) consists of an integral length and a fractional length. The integral length is what we understand normally about chain length, the fractional part is a score system assigned to the prime chain in order to make difficulty adjustment continuous.
 
 You can also refers to [Petr1fied's crawler site](http://primeblock.kicks-ass.net/) to see the list of primes on block with primality testing.
+
+### I Mined Some Primecoins, How Can I Find Out If I Broke Some World Record Or Not?
+
+There is a 'listprimerecords' command since v0.1.2. It can be accessed from Qt debug window/console. There are two modes of this command, one lists records of any prime chain types, one lists records of a specific prime chain type.
+
+To list records of length 11 prime chains of any type in Primecoin:
+listprimerecords 11
+To list records of length 10 prime chains of specific type in Primecoin:
+listprimerecords 10 1CC
+listprimerecords 10 2CC
+listprimerecords 10 TWN
+
+In the out of listprimerecords, it shows the date, block height, digits, origin and its primorial form of all the record prime chains. There is also an 'ismine' field for each record, it would show value 'true' if the miner key belongs to your wallet.
+
+You can follow the [Primecoin world records thread](https://bitcointalk.org/index.php?topic=253409.0) on bitcointalk:
+
+* [Primecoin world records in Cunningham chains of first kind](https://bitcointalk.org/index.php?topic=253409.msg2695690#msg2695690)
+* [Primecoin world records in Cunningham chains of second kind](https://bitcointalk.org/index.php?topic=253409.msg2695691#msg2695691)
+* [Primecoin world records in bi-twin chains](https://bitcointalk.org/index.php?topic=253409.msg2695693#msg2695693)
