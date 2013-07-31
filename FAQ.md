@@ -13,3 +13,17 @@ Primecoin network searches for special prime number chains known as Cunningham c
 ### What does the Primecoin Currency Symbol Represent?
 
 The currency symbol of primecoin is the greek letter psi. This letter is chosen as a tribute to Riemann, as its shape symbolizes the Riemann zeta function (there is a graphical rendering used in Primecoin-Qt Windows setup screen). The horizontal bar not only standardizes to currency symbol convention, but also symbolizes one of the highest jewels of math - Riemann hypothesis.
+
+### How Do I Check the Primes in the Block Chain?
+
+In the 'getblock' output, there is a 'primeorigin' field. This is the origin of prime chain described in design paper, from which you can derive the prime numbers in the chain.
+
+Another field 'primechain' describe this primechain type and length:
+
+1CC -> Cunningham chain of 1st kind
+2CC -> Cunningham chain of 2nd kind
+TWN -> bi-twin chain
+
+The length part consists of an integral length and a fractional length. The integral length is what we understand normally about chain length, the fractional part is a score system assigned to the prime chain in order to make difficulty adjustment continuous.
+
+You can also refers to [Petr1fied's crawler site](http://primeblock.kicks-ass.net/) to see the list of primes on block with primality testing.
