@@ -39,7 +39,7 @@ To list records of length 10 prime chains of specific type in Primecoin:
 `listprimerecords 10 2CC`  
 `listprimerecords 10 TWN`  
 
-In the out of listprimerecords, it shows the date, block height, digits, origin and its primorial form of all the record prime chains in Primecoin block chain. There is also an 'ismine' field for each record, it would show value 'true' if the miner key belongs to your wallet.
+In the output of listprimerecords, it shows the date, block height, digits, origin and its primorial form of all the record prime chains in Primecoin block chain. There is also an 'ismine' field for each record, it would show value 'true' if the miner key belongs to your wallet.
 
 You can follow the [Primecoin world records thread](https://bitcointalk.org/index.php?topic=253409.0) on bitcointalk:
 
