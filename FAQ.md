@@ -18,12 +18,12 @@ The currency symbol of primecoin is the greek letter psi. This letter is chosen 
 
 In the 'getblock' output, there is a 'primeorigin' field. This is the origin of prime chain described in design paper, from which you can derive the prime numbers in the chain.
 
-Another field 'primechain' describe this primechain type and length:
+Another field 'primechain' describe this prime chain type and length:
 
-1CC -> Cunningham chain of 1st kind
-2CC -> Cunningham chain of 2nd kind
-TWN -> bi-twin chain
+* 1CC -> Cunningham chain of 1st kind
+* 2CC -> Cunningham chain of 2nd kind
+* TWN -> bi-twin chain
 
-The length part consists of an integral length and a fractional length. The integral length is what we understand normally about chain length, the fractional part is a score system assigned to the prime chain in order to make difficulty adjustment continuous.
+The length part (displayed in hexadecimal) consists of an integral length and a fractional length. The integral length is what we understand normally about chain length, the fractional part is a score system assigned to the prime chain in order to make difficulty adjustment continuous.
 
 You can also refers to [Petr1fied's crawler site](http://primeblock.kicks-ass.net/) to see the list of primes on block with primality testing.
