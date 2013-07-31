@@ -28,6 +28,10 @@ The length part (displayed in hexadecimal) consists of an integral length and a 
 
 You can also refers to [Petr1fied's crawler site](http://primeblock.kicks-ass.net/) to see the list of primes on block with primality testing.
 
+### How Do I Mine Primecoin?
+
+See [[Installation and Mining]].
+
 ### I Mined Some Primecoins, How Can I Find Out If I Broke Some World Records Or Not?
 
 There is a 'listprimerecords' command since v0.1.2. It can be accessed from Qt debug window/console. There are two modes of this command, one lists records of any prime chain types, one lists records of a specific prime chain type.
