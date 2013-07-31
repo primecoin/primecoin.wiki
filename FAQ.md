@@ -33,11 +33,11 @@ You can also refers to [Petr1fied's crawler site](http://primeblock.kicks-ass.ne
 There is a 'listprimerecords' command since v0.1.2. It can be accessed from Qt debug window/console. There are two modes of this command, one lists records of any prime chain types, one lists records of a specific prime chain type.
 
 To list records of length 11 prime chains of any type in Primecoin:
-listprimerecords 11
+`listprimerecords 11`
 To list records of length 10 prime chains of specific type in Primecoin:
-listprimerecords 10 1CC
-listprimerecords 10 2CC
-listprimerecords 10 TWN
+`listprimerecords 10 1CC`
+`listprimerecords 10 2CC`
+`listprimerecords 10 TWN`
 
 In the out of listprimerecords, it shows the date, block height, digits, origin and its primorial form of all the record prime chains. There is also an 'ismine' field for each record, it would show value 'true' if the miner key belongs to your wallet.
 
