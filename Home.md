@@ -1,3 +1,5 @@
+### Important: our sourceforge download page is currently down. Please download from [mikaelh's hp build](https://bitcointalk.org/index.php?topic=255782.0) for now.
+
 Welcome to the primecoin wiki!
 
 Introduction
