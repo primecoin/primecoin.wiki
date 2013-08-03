@@ -1,10 +1,10 @@
 ### Exchanges
 
 * [mcxNOW](https://mcxnow.com/exchange/XPM) by realsolid
+* [Crypto-Trade](https://www.crypto-trade.com/trade/xpm_btc) by neotrix
 * [Cryptsy](https://www.cryptsy.com/markets/view/63) by BitJohn and bigvern
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=xpm)
-* [Crypto-Trade](https://www.crypto-trade.com/trade/xpm_btc) by neotrix
 * [Gatecoin (Under Development)](http://gatecoin.com/)
 
 ### Mining Pools and Software
@@ -35,3 +35,4 @@
 * [Satoshi Roulette](http://satoshiroulette.com/index2.php?mode=XPM)
 * [CrypDough XPM Dice](http://xpmdice.crypdough.com/) by xcezzz
 * [Litehosting](http://www.litehosting.org/announcements/15/Now-accepting-Primecoin.html)
+* [DailyBit!](http://www.dailybit.net/)
