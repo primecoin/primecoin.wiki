@@ -1,4 +1,5 @@
 ### Press Mentions
+* [02-AUG-2013 - Coder Blog - Technical Basis of Digital Currencies](http://www.coderblog.de/technical-basis-of-digital-currencies/)
 * [26-JUL-2013 - 比巴克 (p2pbucks) - 素数币大跌 在MCX引起恐慌](http://p2pbucks.com/?p=5874)
 * [25-JUL-2013 - Litecoinblog.org - Correction needs to be made from XMP to XPM. Link removed by Maco.]
 * [23-JUL-2013 - 比巴克 (p2pbucks) - 素数币挖矿火热 导致云服务过载](http://p2pbucks.com/?p=5770)
