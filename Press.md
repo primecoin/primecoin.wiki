@@ -1,5 +1,5 @@
 ### Press Mentions
-* [04-AUG-2013 - Lyddite - Explorations in cryptocurrency - One month of Primecoin!](http://lyddit.blogspot.co.uk/2013/08/one-month-of-primecoin.html)
+* [07-AUG-2013 - Lyddite - Explorations in cryptocurrency - One month of Primecoin!](http://lyddit.blogspot.co.uk/2013/08/one-month-of-primecoin.html)
 * [05-AUG-2013 - Data Center Knowledge - Strong Growth Continues for Cloud Provider DigitalOcean](https://www.datacenterknowledge.com/archives/2013/08/05/cloud-provider-digitalocean-has-impressive-growth-despite-minor-growing-pains/)
 * [04-AUG-2013 - Lyddite - Explorations in cryptocurrency - Primecoin difficulty enters new territory](http://lyddit.blogspot.com/2013/08/primecoin-difficulty-enters-new.html)
 * [02-AUG-2013 - Coder Blog - Technical Basis of Digital Currencies](http://www.coderblog.de/technical-basis-of-digital-currencies/)
