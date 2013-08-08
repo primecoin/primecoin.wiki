@@ -3,6 +3,7 @@
 * [05-AUG-2013 - Data Center Knowledge - Strong Growth Continues for Cloud Provider DigitalOcean](https://www.datacenterknowledge.com/archives/2013/08/05/cloud-provider-digitalocean-has-impressive-growth-despite-minor-growing-pains/)
 * [04-AUG-2013 - Lyddite - Explorations in cryptocurrency - Primecoin difficulty enters new territory](http://lyddit.blogspot.com/2013/08/primecoin-difficulty-enters-new.html)
 * [02-AUG-2013 - Coder Blog - Technical Basis of Digital Currencies](http://www.coderblog.de/technical-basis-of-digital-currencies/)
+* [01-AUG-2013 - Ecoinomist - [XPM] Economic Analysis: Why Primecoin Price Has Bottomed Out](http://ecoinomist.com/xpm-primecoin-price-bottomed)
 * [26-JUL-2013 - 比巴克 (p2pbucks) - 素数币大跌 在MCX引起恐慌](http://p2pbucks.com/?p=5874)
 * [25-JUL-2013 - Litecoinblog.org - Correction needs to be made from XMP to XPM. Link removed by Maco.]
 * [23-JUL-2013 - 比巴克 (p2pbucks) - 素数币挖矿火热 导致云服务过载](http://p2pbucks.com/?p=5770)
