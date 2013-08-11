@@ -1,4 +1,5 @@
 ### Press Mentions
+* [07-AUG-2013 - Bitcoin Magazine - July in Review](http://bitcoinmagazine.com/july-in-review/)
 * [07-AUG-2013 - Lyddite - Explorations in cryptocurrency - One month of Primecoin!](http://lyddit.blogspot.co.uk/2013/08/one-month-of-primecoin.html)
 * [06-AUG-2013 - Tuck Fheman - Primecoin Mining 101](http://tuckfheman.tumblr.com/post/57583245459/primecoin-mining-101)
 * [05-AUG-2013 - Data Center Knowledge - Strong Growth Continues for Cloud Provider DigitalOcean](https://www.datacenterknowledge.com/archives/2013/08/05/cloud-provider-digitalocean-has-impressive-growth-despite-minor-growing-pains/)
