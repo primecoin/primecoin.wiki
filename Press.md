@@ -1,4 +1,5 @@
 ### Press Mentions
+* [09-AUG-2013 - 比巴克 (p2pbucks) - 素数币在质疑声中悄然反弹](http://p2pbucks.com/?p=6352)
 * [07-AUG-2013 - Bitcoin Magazine - July in Review](http://bitcoinmagazine.com/july-in-review/)
 * [07-AUG-2013 - Lyddite - Explorations in cryptocurrency - One month of Primecoin!](http://lyddit.blogspot.co.uk/2013/08/one-month-of-primecoin.html)
 * [06-AUG-2013 - Tuck Fheman - Primecoin Mining 101](http://tuckfheman.tumblr.com/post/57583245459/primecoin-mining-101)
