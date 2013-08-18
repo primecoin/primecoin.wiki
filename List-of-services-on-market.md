@@ -7,6 +7,10 @@
 * [Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=xpm)
 * [Gatecoin (Under Development)](http://gatecoin.com/)
 
+### Payment Processors
+
+* [Coin Payments](https://coinpayments.net/) by pr0d1gy
+
 ### Mining Pools and Software
 
 * [yPool](http://ypool.net/)
