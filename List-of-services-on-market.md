@@ -5,7 +5,7 @@
 * [Cryptsy](https://www.cryptsy.com/markets/view/63) by BitJohn and bigvern
 * Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=xpm) [EUR](https://vircurex.com/welcome/index?base=eur&alt=xpm) [BTC](https://vircurex.com/welcome/index?base=btc&alt=xpm) [PPC](https://vircurex.com/welcome/index?base=ppc&alt=xpm)
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
-* [CoinEx](https://coinex.pw/)
+* [CoinEx](https://coinex.pw/trade/xpm_btc)
 * btcltc(比特莱) [CNY](https://btcltc.com/home/index/xpm_cny) [BTC](https://btcltc.com/home/index/xpm_btc)
 * [Gatecoin (Under Development)](http://gatecoin.com/)
 
