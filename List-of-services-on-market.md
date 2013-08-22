@@ -6,7 +6,7 @@
 * [Vircurex Exchange (USD/EUR)](https://vircurex.com/welcome/index?base=btc&alt=xpm)
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [CoinEx](https://coinex.pw/)
-* [btcltc(比特莱)](https://btcltc.com/home/index/xpm_btc)
+* [btcltc(比特莱)](https://btcltc.com/home/index/xpm_cny) [XPM/BTC](https://btcltc.com/home/index/xpm_btc)
 * [Gatecoin (Under Development)](http://gatecoin.com/)
 
 ### Payment Processors
