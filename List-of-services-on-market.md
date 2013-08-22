@@ -1,9 +1,9 @@
 ### Exchanges
 
 * [mcxNOW](https://mcxnow.com/exchange/XPM) by realsolid
-* Crypto-Trade [USD](https://www.crypto-trade.com/trade/xpm_usd) [PPC](https://www.crypto-trade.com/trade/xpm_ppc) [BTC](https://www.crypto-trade.com/trade/xpm_btc) by neotrix
+* Crypto-Trade [USD](https://www.crypto-trade.com/trade/xpm_usd) [BTC](https://www.crypto-trade.com/trade/xpm_btc) [PPC](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
 * [Cryptsy](https://www.cryptsy.com/markets/view/63) by BitJohn and bigvern
-* Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=xpm) [EUR](https://vircurex.com/welcome/index?base=eur&alt=xpm) [BTC](https://vircurex.com/welcome/index?base=btc&alt=xpm)
+* Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=xpm) [EUR](https://vircurex.com/welcome/index?base=eur&alt=xpm) [BTC](https://vircurex.com/welcome/index?base=btc&alt=xpm) [PPC](https://vircurex.com/welcome/index?base=ppc&alt=xpm)
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [CoinEx](https://coinex.pw/)
 * btcltc(比特莱) [CNY](https://btcltc.com/home/index/xpm_cny) [BTC](https://btcltc.com/home/index/xpm_btc)
