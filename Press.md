@@ -1,4 +1,5 @@
 ### Press Mentions
+* [26-AUG-2013 - Bitcoin Magazine - What Proof of Stake Is And Why It Matters](http://bitcoinmagazine.com/6528/what-proof-of-stake-is-and-why-it-matters/)
 * [23-AUG-2013 - Let's Talk Bitcoin - The Archetypes of Virtual Currency](http://letstalkbitcoin.com/the-archetypes-of-virtual-currency/)
 * [22-AUG-2013 - The Mises Circle - The Problem with Altcoins](http://themisescircle.org/blog/2013/08/22/the-problem-with-altcoins/)
 * [09-AUG-2013 - 比巴克 (p2pbucks) - 素数币在质疑声中悄然反弹](http://p2pbucks.com/?p=6352)
