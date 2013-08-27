@@ -33,7 +33,6 @@
     2013-JUL-16  Cunningham1  11-primes        50357   93
     2013-JUL-17  Cunningham2  10-primes        56040  111
     2013-JUL-20  Simultaneous 11-primes        71765  108    Cunningham2
-    2013-JUL-20  Cunningham2  11-primes        71765  108
     2013-JUL-21  Simultaneous 12-primes        74722   97    Cunningham2
     2013-JUL-21  Cunningham2  12-primes        74722   97
     2013-AUG-07  Bi-Twin      12-primes       104102   97 
