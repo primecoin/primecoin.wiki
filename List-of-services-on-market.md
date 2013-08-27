@@ -7,6 +7,7 @@
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [CoinEx](https://coinex.pw/trade/xpm_btc)
 * btcltc(比特莱) [CNY](https://btcltc.com/home/index/xpm_cny) [BTC](https://btcltc.com/home/index/xpm_btc)
+* [Bter(比特儿)](http://bter.com/trade/xpm_btc)
 * [Gatecoin (Under Development)](http://gatecoin.com/)
 
 ### Payment Processors
