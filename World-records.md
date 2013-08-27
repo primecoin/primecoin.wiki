@@ -10,6 +10,7 @@
     
     Simultaneous  12      2013-AUG-25  133522   100     Bi-Twin
     Simultaneous  11      2013-AUG-03   95569   140     Cunningham1
+    Simultaneous  10      2013-AUG-03   95569   140     Cunningham1
     
     Cunningham1   12      2013-AUG-25  133627    97
     Cunningham2   12      2013-JUL-21   74722    97
@@ -18,7 +19,7 @@
     Cunningham1   11      2013-AUG-03   95569   140
     Cunningham2   11      2013-AUG-11  112258   116
     
-    Cunningham1   10      2013-AUG-10  110117   132
+    Cunningham1   10      2013-AUG-03   95569   140
     Cunningham2   10      2013-AUG-20  125775   137
     Bi-Twin       10      2013-JUL-27   85429   138
     
