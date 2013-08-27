@@ -25,6 +25,10 @@
 
     2013-JUL-07  Launch of Primecoin Network       1
 
+    2013-JUL-13  Cunningham1  10-primes        25180  100
+    2013-JUL-14  Cunningham2  11-primes        38452   91
+    2013-JUL-16  Cunningham1  11-primes        50357   93
+    2013-JUL-17  Cunningham2  10-primes        56040  111
     2013-JUL-20  Simultaneous 11-primes        71765  108    Cunningham2
     2013-JUL-20  Cunningham2  11-primes        71765  108
     2013-JUL-21  Simultaneous 12-primes        74722   97    Cunningham2
