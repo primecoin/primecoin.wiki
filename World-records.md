@@ -1,4 +1,4 @@
-### Current Records
+### Current World Records Held By Primecoin
 
     Category      Length  Date         Block    Digit  Type
     
