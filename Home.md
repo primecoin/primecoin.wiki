@@ -16,4 +16,4 @@ Primecoin is the first scientific computing cryptocurrency, a project derived fr
 
 ### [[Press]]
 
-### [World Records](https://bitcointalk.org/index.php?topic=253409.0)
+### [[World Records]]
