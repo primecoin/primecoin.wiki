@@ -1,12 +1,6 @@
-### Primecoin Milestones
-
-* 2013-JUL-07 Launch of Primecoin Network
-* 2013-JUL-20 Claims 11-primes record of simultaneous primes at block #71765 with 108-digit Cunningham chain of second kind
-* 2013-JUL-21 Claims 12-primes record of simultaneous primes at block #74722 with 97-digit Cunningham chain of second kind
-
 ### Current Records
 
-    Category      Length  Date         Block    Digits  Type
+    Category      Length  Date         Block    Digit  Type
     
     Simultaneous  12      2013-AUG-25  133522   100     Bi-Twin
     Simultaneous  11      2013-AUG-03   95569   140     Cunningham1
@@ -24,6 +18,19 @@
     Bi-Twin       10      2013-JUL-27   85429   138
     
     Cunningham2    9      2013-JUL-23   79349   167
+
+### Primecoin Milestones
+
+    Date         Achievement                   Block  Digit  Type
+
+    2013-JUL-07  Launch of Primecoin Network       1
+
+    2013-JUL-20  Simultaneous 11-primes        71765  108    Cunningham2
+    2013-JUL-20  Cunningham2  11-primes        71765  108
+    2013-JUL-21  Simultaneous 12-primes        74722   97    Cunningham2
+    2013-JUL-21  Cunningham2  12-primes        74722   97
+    2013-AUG-07  Bi-Twin      12-primes       104102   97 
+    2013-AUG-25  Cunningham1  12-primes       133627   97
 
 ### Resources
 
