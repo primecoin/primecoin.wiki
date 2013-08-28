@@ -45,7 +45,7 @@ To list records of length 10 prime chains of specific type in Primecoin:
 
 In the output of listprimerecords, it shows the date, block height, digits, origin and its primorial form of all the record prime chains in Primecoin block chain. There is also an 'ismine' field for each record, it would show value 'true' if the miner key belongs to your wallet.
 
-Refer to [[Primecoin Records]] for the current records and milestones achieved by Primecoin network.
+Refer to [[world records]] for the current records and milestones achieved by Primecoin network.
 
 The world records for simultaneous primes and prime chains are maintained at
 * [Largest Known Simultaneous Primes](http://users.cybercity.dk/~dsl522332/math/simultprime.htm) maintained by Jens Kruse Andersen
