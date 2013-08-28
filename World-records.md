@@ -19,7 +19,7 @@
     
     Cunningham2    9      2013-JUL-23   79349   167
 
-### Primecoin Milestones
+### Primecoin World Records Milestones
 
     Date         Achievement                   Block  Digit  Type
 
