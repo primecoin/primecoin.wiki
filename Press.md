@@ -1,4 +1,5 @@
 ### Press Mentions
+* [09-SEP-2013 - Let's Talk Bitcoin - The Opportunity of Alt-Coins](http://letstalkbitcoin.com/the-opportunity-of-alt-coins/)
 * [05-SEP-2013 - Let's Talk Bitcoin - Primecoin Primer](http://letstalkbitcoin.com/primecoin-primer/)
 * [26-AUG-2013 - Bitcoin Magazine - What Proof of Stake Is And Why It Matters](http://bitcoinmagazine.com/6528/what-proof-of-stake-is-and-why-it-matters/)
 * [23-AUG-2013 - Let's Talk Bitcoin - The Archetypes of Virtual Currency](http://letstalkbitcoin.com/the-archetypes-of-virtual-currency/)
