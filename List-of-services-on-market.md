@@ -33,7 +33,7 @@
 * [Primecoin XPM Block Crawler (with Primality Tests)](http://primeblock.kicks-ass.net/) by Petr1fied
 * [Crypto Expert Crawler](http://www2.crypto-expert.com/primecoin/) by Ahmed Bodiwala
 * [Primecoin Block Chain Viewer](http://primecoin.21stcenturymoneytalk.org/) by FuzzyBear
-* [Cryptocoin Explorer (testing)](http://cryptocoinexplorer2.com:5555/) by dreamwatcher
+* [Cryptocoin Explorer (testing)](http://xpm.cryptocoinexplorer.com/) by dreamwatcher
 * [Altcoin Explorer (under construction)](http://altcoinexp.com/index.php)
 * [Cryptocoin Charts](http://www.cryptocoincharts.info/) by Christian Eisenberg (xchrix)
 * [Cryptocurrency Market Capitalizations](http://coinmarketcap.com/) by Gliss
