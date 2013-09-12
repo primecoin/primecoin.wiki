@@ -48,4 +48,4 @@
 
 ### Charitable Organizations
 
-* [Seans's Outpost](http://seansoutpost.com/donate/)
+* [Sean's Outpost](http://seansoutpost.com/donate/)
