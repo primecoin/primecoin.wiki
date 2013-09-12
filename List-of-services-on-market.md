@@ -45,3 +45,7 @@
 * [CrypDough XPM Dice](http://xpmdice.crypdough.com/) by xcezzz
 * [Litehosting](http://www.litehosting.org/announcements/15/Now-accepting-Primecoin.html)
 * [DailyBit!](http://www.dailybit.net/)
+
+### Charitable Organizations
+
+* [Seans's Outpost](http://seansoutpost.com/donate/)
