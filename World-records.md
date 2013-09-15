@@ -2,10 +2,13 @@
 
     Category      Length  Date         Block    Digit  Type
     
+    Simultaneous  13      2013-SEP-10  159217    94    Cunningham2
     Simultaneous  12      2013-AUG-25  133522   100    Bi-Twin
     Simultaneous  11      2013-AUG-03   95569   140    Cunningham1
     Simultaneous  10      2013-AUG-03   95569   140    Cunningham1
     
+    Cunningham2   13      2013-SEP-10  159217    94
+
     Cunningham1   12      2013-AUG-25  133627    97
     Cunningham2   12      2013-JUL-21   74722    97
     Bi-Twin       12      2013-AUG-25  133522   100
@@ -37,6 +40,8 @@
     2013-JUL-21  Cunningham2  12-primes        74722   97
     2013-AUG-07  Bi-Twin      12-primes       104102   97 
     2013-AUG-25  Cunningham1  12-primes       133627   97
+    2013-SEP-10  Simultaneous 13-primes       159217   94    Cunningham2
+    2013-SEP-10  Cunningham2  13-primes       159217   94
 
 ### Resources
 
