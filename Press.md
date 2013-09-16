@@ -1,3 +1,6 @@
+### Press Releases
+* 16-SEP-2013 - [[Primecoin Reaches 13-Primes Milestone]]
+
 ### Press Mentions
 * [09-SEP-2013 - Let's Talk Bitcoin - The Opportunity of Alt-Coins](http://letstalkbitcoin.com/the-opportunity-of-alt-coins/)
 * [07-SEP-2013 - Bitcoin Magazine - In Defense of Alternative Cryptocurrencies](http://bitcoinmagazine.com/6926/in-defense-of-alternative-cryptocurrencies/)
