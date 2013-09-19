@@ -30,10 +30,10 @@
 
 ### Explorers, Charts, Rankings and Tickers
 
-* [Primecoin XPM Block Crawler (with Primality Tests)](http://primeblock.kicks-ass.net/) by Petr1fied
-* [Crypto Expert Crawler](http://www2.crypto-expert.com/primecoin/) by Ahmed Bodiwala
-* [Primecoin Block Chain Viewer](http://primecoin.21stcenturymoneytalk.org/) by FuzzyBear
+* [Primecoin Block Chain Viewer (with Primality Tests)](http://primecoin.21stcenturymoneytalk.org/) by FuzzyBear and twobits
 * [Cryptocoin Explorer (testing)](http://xpm.cryptocoinexplorer.com/) by dreamwatcher
+* [Crypto Expert Crawler](http://www2.crypto-expert.com/primecoin/) by Ahmed Bodiwala
+* [Primecoin XPM Block Crawler (with Primality Tests) (Down)](http://primeblock.kicks-ass.net/) by Petr1fied
 * [Altcoin Explorer (under construction)](http://altcoinexp.com/index.php)
 * [Cryptocoin Charts](http://www.cryptocoincharts.info/) by Christian Eisenberg (xchrix)
 * [Cryptocurrency Market Capitalizations](http://coinmarketcap.com/) by Gliss
