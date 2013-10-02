@@ -7,9 +7,8 @@
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [Bter(比特儿)](http://bter.com/trade/xpm_btc)
 * btc38(比特时代) [CNY](http://www.btc38.com/trade.html?btc38_trade_coin_name=xpm)
-* btcltc(比特莱) [CNY](https://btcltc.com/home/index/xpm_cny)
+* [btcltc(比特莱)](https://btcltc.com/)
 * [CoinEx](https://coinex.pw/trade/xpm_btc)
-* [PhenixEx](https://phenixex.com/)
 * [Gatecoin (Under Development)](http://gatecoin.com/)
 
 ### Payment Processors
