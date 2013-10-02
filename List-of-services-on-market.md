@@ -1,8 +1,8 @@
 ### Exchanges
 
 * [mcxNOW](https://mcxnow.com/exchange/XPM) by realsolid
-* Crypto-Trade [USD](https://www.crypto-trade.com/trade/xpm_usd) [BTC](https://www.crypto-trade.com/trade/xpm_btc) [PPC](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
 * Cryptsy [BTC](https://www.cryptsy.com/markets/view/63) [LTC](https://www.cryptsy.com/markets/view/106) with XPM Market Section by BitJohn and bigvern
+* Crypto-Trade [USD](https://www.crypto-trade.com/trade/xpm_usd) [BTC](https://www.crypto-trade.com/trade/xpm_btc) [PPC](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
 * Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=xpm) [EUR](https://vircurex.com/welcome/index?base=eur&alt=xpm) [BTC](https://vircurex.com/welcome/index?base=btc&alt=xpm) [PPC](https://vircurex.com/welcome/index?base=ppc&alt=xpm)
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [Bter(比特儿)](http://bter.com/trade/xpm_btc)
