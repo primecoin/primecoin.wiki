@@ -2,6 +2,7 @@
 * 16-SEP-2013 - [[Primecoin Reaches 13-Primes Milestone]]
 
 ### Press Mentions
+* [03-OCT-2013 - The Bitcoin Bubble Bursts](http://www.futureworld.org/PublicZone/MindBullets/MindBulletsDetails.aspx?MindBulletID=676) (satire)
 * [09-SEP-2013 - Let's Talk Bitcoin - The Opportunity of Alt-Coins](http://letstalkbitcoin.com/the-opportunity-of-alt-coins/)
 * [07-SEP-2013 - Bitcoin Magazine - In Defense of Alternative Cryptocurrencies](http://bitcoinmagazine.com/6926/in-defense-of-alternative-cryptocurrencies/)
 * [05-SEP-2013 - Let's Talk Bitcoin - Primecoin Primer](http://letstalkbitcoin.com/primecoin-primer/)
