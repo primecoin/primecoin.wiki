@@ -32,6 +32,7 @@
 ### Explorers, Charts, Rankings and Tickers
 
 * [Primecoin Block Chain Viewer (with Primality Tests)](http://primecoin.21stcenturymoneytalk.org/) by FuzzyBear and twobits
+* [Coinplorer](http://coinplorer.com/XPM)
 * [Cryptocoin Explorer (testing)](http://xpm.cryptocoinexplorer.com/) by dreamwatcher
 * [Prime Chain Viewer](http://www.primecoinchains.com/)
 * [Crypto Expert Crawler](http://www2.crypto-expert.com/primecoin/) by Ahmed Bodiwala (Down)
