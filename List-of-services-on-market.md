@@ -50,6 +50,10 @@
 * [DailyBit!](http://www.dailybit.net/)
 * [Lucky Sum](https://www.lucky-sum.com/)
 
+### Nonprofit Educational Organizations
+
+* [ReadLiberty](http:www.readliberty.org/)
+
 ### Charitable Organizations
 
 * [Sean's Outpost](http://seansoutpost.com/donate/)
