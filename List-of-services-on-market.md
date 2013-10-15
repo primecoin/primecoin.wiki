@@ -52,7 +52,7 @@
 
 ### Nonprofit Educational Organizations
 
-* [ReadLiberty](http:www.readliberty.org/)
+* [ReadLiberty](http://www.readliberty.org/)
 
 ### Charitable Organizations
 
