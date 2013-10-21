@@ -3,6 +3,7 @@
 
 ### Press Mentions
 * [03-OCT-2013 - MindBullets - The Bitcoin Bubble Bursts](http://www.futureworld.org/PublicZone/MindBullets/MindBulletsDetails.aspx?MindBulletID=676) (satire)
+* [27-SEP-2013 - 比特时代 (btc38) - 网友点评分析：虚拟货币“八大金刚”排座次](http://www.btc38.com/altcoin/general/285.html)
 * [09-SEP-2013 - Let's Talk Bitcoin - The Opportunity of Alt-Coins](http://letstalkbitcoin.com/the-opportunity-of-alt-coins/)
 * [07-SEP-2013 - Bitcoin Magazine - In Defense of Alternative Cryptocurrencies](http://bitcoinmagazine.com/6926/in-defense-of-alternative-cryptocurrencies/)
 * [05-SEP-2013 - Let's Talk Bitcoin - Primecoin Primer](http://letstalkbitcoin.com/primecoin-primer/)
