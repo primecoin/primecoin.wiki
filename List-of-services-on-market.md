@@ -7,7 +7,7 @@
 * Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=xpm) [EUR](https://vircurex.com/welcome/index?base=eur&alt=xpm) [BTC](https://vircurex.com/welcome/index?base=btc&alt=xpm) [PPC](https://vircurex.com/welcome/index?base=ppc&alt=xpm)
 * [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
 * [Coinmkt](https://coinmkt.com/)
-* [Bter(比特儿)](http://bter.com/trade/xpm_btc)
+* Bter(比特儿) [CNY](http://bter.com/trade/xpm_btc) [BTC](http://bter.com/trade/xpm_cny)
 * btc38(比特时代) [CNY](http://www.btc38.com/trade.html?btc38_trade_coin_name=xpm)
 * [btcltc(比特莱)](https://btcltc.com/)
 * [CoinEx](https://coinex.pw/trade/xpm_btc)
