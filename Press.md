@@ -2,6 +2,7 @@
 * 16-SEP-2013 - [[Primecoin Reaches 13-Primes Milestone]]
 
 ### Press Mentions
+* [20-NOV-2013 - Forbes - So What's So Special About Bitcoin?](http://www.forbes.com/sites/karlwhelan/2013/11/20/so-whats-so-special-about-bitcoin-2/)
 * [18-NOV-2013 - GeoffTalk - Crytocurrencies and Hayek’s Competing Currencies Have Come to Life](http://geofftalk.com/?p=5595)
 * [03-OCT-2013 - MindBullets - The Bitcoin Bubble Bursts](http://www.futureworld.org/PublicZone/MindBullets/MindBulletsDetails.aspx?MindBulletID=676) (satire)
 * [27-SEP-2013 - 比特时代 (btc38) - 网友点评分析：虚拟货币“八大金刚”排座次](http://www.btc38.com/altcoin/general/285.html)
