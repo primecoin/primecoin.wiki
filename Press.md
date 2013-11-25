@@ -2,6 +2,7 @@
 * 16-SEP-2013 - [[Primecoin Reaches 13-Primes Milestone]]
 
 ### Press Mentions
+* [24-NOV-2013 - New York Times - In Bitcoin’s Orbit: Rival Virtual Currencies Vie for Acceptance](http://dealbook.nytimes.com/2013/11/24/in-bitcoins-orbit-rival-virtual-currencies-vie-for-acceptance/?_r=1&)
 * [20-NOV-2013 - Forbes - So What's So Special About Bitcoin?](http://www.forbes.com/sites/karlwhelan/2013/11/20/so-whats-so-special-about-bitcoin-2/)
 * [19-NOV-2013 - Resium - Primecoin Mining on DigitalOcean Postmortem](http://resium.com/primecoin-mining-post-mortem/)
 * [18-NOV-2013 - GeoffTalk - Crytocurrencies and Hayek’s Competing Currencies Have Come to Life](http://geofftalk.com/?p=5595)
