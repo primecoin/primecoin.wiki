@@ -44,6 +44,7 @@
 * [Cryptocoin Charts](http://www.cryptocoincharts.info/) by Christian Eisenberg (xchrix)
 * [Cryptocurrency Market Capitalizations](http://coinmarketcap.com/) by Gliss
 * [Crypto Meter](http://cryptometer.org/) by canoe
+* [Primecoin Live](http://xpm.8coin.org/)
 
 ### Shops and Other Retail Products and Services
 
