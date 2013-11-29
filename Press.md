@@ -2,6 +2,7 @@
 * 16-SEP-2013 - [[Primecoin Reaches 13-Primes Milestone]]
 
 ### Press Mentions
+* [29-NOV-2013 - HITC - Nine bitcoin alternatives for future currency investments](http://hereisthecity.com/en-gb/2013/11/29/nine-bitcoin-alternatives-for-future-currency-investments/)
 * [29-NOV-2013 - VICE Motherboard - Beyond Bitcoin: A Guide to the Most Promising Cryptocurrencies](http://motherboard.vice.com/blog/beyond-bitcoin-a-guide-to-the-most-promising-cryptocurrencies)
 * [24-NOV-2013 - New York Times - In Bitcoin’s Orbit: Rival Virtual Currencies Vie for Acceptance](http://dealbook.nytimes.com/2013/11/24/in-bitcoins-orbit-rival-virtual-currencies-vie-for-acceptance/?_r=1&)
 * [20-NOV-2013 - Forbes - So What's So Special About Bitcoin?](http://www.forbes.com/sites/karlwhelan/2013/11/20/so-whats-so-special-about-bitcoin-2/)
