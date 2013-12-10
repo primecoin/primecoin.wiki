@@ -33,6 +33,8 @@
 
 ### Explorers, Charts, Rankings and Tickers
 
+* [Primecoin Mining Hardware Comparison](http://anty.info/primecoin-hardware/)
+* [Primecoin Mining Profitability Calculator](http://anty.info/primecoin-hardware/)
 * [Primecoin Block Chain Viewer (with Primality Tests)](http://primecoin.21stcenturymoneytalk.org/) by FuzzyBear and twobits
 * [Cryptocoin Explorer (testing)](http://xpm.cryptocoinexplorer.com/) by dreamwatcher
 * [Coinplorer](http://coinplorer.com/XPM) (beta)
