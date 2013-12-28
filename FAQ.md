@@ -18,7 +18,7 @@ References on the purpose of searching for primes and prime patterns in general:
 
 ### What does the Primecoin Currency Symbol Represent?
 
-The currency symbol of primecoin is the greek letter psi. This letter is chosen as a tribute to Riemann, as its shape symbolizes the Riemann zeta function (there is a graphical rendering used in Primecoin-Qt Windows setup screen). The horizontal bar not only standardizes to currency symbol convention, but also symbolizes one of the highest jewels of math - Riemann hypothesis.
+The currency symbol of primecoin is the greek letter psi (Ψ). This letter is chosen as a tribute to Riemann, as its shape symbolizes the Riemann zeta function (there is a graphical rendering used in Primecoin-Qt Windows setup screen). The horizontal bar not only standardizes to currency symbol convention, but also symbolizes one of the highest jewels of math - Riemann hypothesis.
 
 ### How Do I Check the Primes in the Block Chain?
 
