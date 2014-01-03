@@ -24,13 +24,13 @@ cd ~/Downloads
 Extract the tar.gz
 
 ```
-tar -xzvf primecoin-*-linux.tar.gz /primecoin
+tar -xzvf primecoin-*-linux.tar.gz 
 ```
 
 Install the client.
 
 ```
-sudo mv primecoin/bin/primecoind/[architecture]/primecoind /usr/local/bin/primecoind
+sudo cp primecoin*/bin/[architecture]/primecoind /usr/local/bin/primecoind
 ```
 
 Replace **[architecture]** with 32 or 64 depending on whether you have a 32-bit or 64-bit system.
