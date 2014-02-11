@@ -7,6 +7,7 @@
     Simultaneous  11      2013-AUG-03   95569   140    Cunningham1
     Simultaneous  10      2013-SEP-27  182690   146    Cunningham1
     
+    Cunningham1   13      2014-JAN-20  368051   107
     Cunningham2   13      2013-SEP-10  159217    94
 
     Cunningham1   12      2013-NOV-02  239833   110
