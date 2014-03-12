@@ -56,7 +56,7 @@
 * [Litehosting](http://www.litehosting.org/announcements/15/Now-accepting-Primecoin.html)
 * [DailyBit!](http://www.dailybit.net/)
 * [Lucky Sum](https://www.lucky-sum.com/)
-* [Lucid Posters & Prints](http://LucidPosters.com/)
+* [Lucid Posters & Prints](http://LucidPosters.com/) Custom prints on a variety of media in a huge range of sizes from small to giant. Choose or print your own.
 
 ### Nonprofit Educational Organizations
 
