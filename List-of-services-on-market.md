@@ -56,6 +56,7 @@
 * [Litehosting](http://www.litehosting.org/announcements/15/Now-accepting-Primecoin.html)
 * [DailyBit!](http://www.dailybit.net/)
 * [Lucky Sum](https://www.lucky-sum.com/)
+* [Lucid Posters & Prints](http://LucidPosters.com/)
 
 ### Nonprofit Educational Organizations
 
