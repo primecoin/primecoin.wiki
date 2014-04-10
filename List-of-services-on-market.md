@@ -9,6 +9,7 @@
 * [Coinmkt](https://coinmkt.com/)
 * btc38(比特时代) [CNY](http://www.btc38.com/trade.html?btc38_trade_coin_name=xpm)
 * Bter(比特儿) [CNY](http://bter.com/trade/xpm_btc) [BTC](http://bter.com/trade/xpm_cny)
+* [eCUREX](https://www.ecurex.com/) 1st legally authorised crypto-currency market in Switzerland
 * [btcltc(比特莱)](https://btcltc.com/)
 * [CoinEx](https://coinex.pw/trade/xpm_btc)
 * [Gatecoin (Under Development)](http://gatecoin.com/)
