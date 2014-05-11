@@ -2,6 +2,7 @@
 * 16-SEP-2013 - [[Primecoin Reaches 13-Primes Milestone]]
 
 ### Press Mentions
+* [29-APR-2014 - Scientific American - Bitcoin Vies with New Cryptocurrencies as coin of the Cyber Realm](http://www.scientificamerican.com/article/bitcoin-vies-with-new-cryptocurrencies-as-coin-of-the-cyber-realm/?page=3)
 * [05-DEC-2013 - BitcoinExaminer - Primecoin: the quickly risen coin that’s serving science [infographic]](http://bitcoinexaminer.org/primecoin-the-quickly-risen-coin-thats-serving-science-infographic/)
 * [03-DEC-2013 - CloudSigma - Is Primecoin the next big thing after Bitcoin](http://www.cloudsigma.com/2013/12/03/is-primecoin-the-next-big-thing-after-bitcoin/)
 * [29-NOV-2013 - HITC - Nine bitcoin alternatives for future currency investments](http://hereisthecity.com/en-gb/2013/11/29/nine-bitcoin-alternatives-for-future-currency-investments/)
