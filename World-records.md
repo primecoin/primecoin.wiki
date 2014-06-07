@@ -2,24 +2,27 @@
 
     Category      Length  Date         Block    Digit  Type
     
+    Simultaneous  14      2014-MAY-16  547276   100    Cunningham2
     Simultaneous  13      2014-JAN-20  368051   107    Cunningham1
-    Simultaneous  12      2013-NOV-02  239833   110    Cunningham1
+    Simultaneous  12      2014-APR-05  476538   118    Bi-Twin
     Simultaneous  11      2013-AUG-03   95569   140    Cunningham1
     Simultaneous  10      2013-SEP-27  182690   146    Cunningham1
+
+    Cunningham2   14      2014-MAY-16  547276   100
     
     Cunningham1   13      2014-JAN-20  368051   107
-    Cunningham2   13      2013-SEP-10  159217    94
+    Cunningham2   13      2014-MAY-12  539977   101
 
-    Cunningham1   12      2013-NOV-02  239833   110
-    Cunningham2   12      2013-OCT-12  206383    97
-    Bi-Twin       12      2013-OCT-16  212935   103
+    Cunningham1   12      2014-MAY-23  558800   113
+    Cunningham2   12      2013-DEC-21  323183   109
+    Bi-Twin       12      2014-APR-05  476538   118
     
     Cunningham1   11      2013-AUG-03   95569   140
-    Cunningham2   11      2013-AUG-11  112258   116
+    Cunningham2   11      2014-JAN-18  365304   127
     
     Cunningham1   10      2013-SEP-27  182690   146
-    Cunningham2   10      2013-AUG-20  125775   137
-    Bi-Twin       10      2013-JUL-27   85429   138
+    Cunningham2   10      2014-MAY-01  519253   145
+    Bi-Twin       10      2014-APR-07  479357   138
     
     Cunningham2    9      2013-JUL-23   79349   167
 
