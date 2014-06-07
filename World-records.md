@@ -47,6 +47,8 @@
     2013-SEP-10  Simultaneous 13-primes       159217   94    Cunningham2
     2013-SEP-10  Cunningham2  13-primes       159217   94
     2014-JAN-20  Cunningham1  13-primes       368051  107
+    2014-MAY-16  Simultaneous 14-primes       547276  100    Cunningham2
+    2014-MAY-16  Cunningham2  14-primes       547276  100
 
 ### Resources
 
