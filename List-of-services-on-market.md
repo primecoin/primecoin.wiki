@@ -32,6 +32,7 @@
 
 ### Wallet Tools and Software
 
+* [Offline Paper Wallet](http://wallet.primecointalk.org/) by Fuzzybear
 * [Offline Paper Wallet Using LaTeX (Use XPM Branch)](https://bitcointalk.org/index.php?topic=213946.0) by xeroc
 
 ### Explorers, Charts, Rankings and Tickers
