@@ -54,6 +54,6 @@ In the output of listprimerecords, it shows the date, block height, digits, orig
 Refer to [[world records]] for the current records and milestones achieved by Primecoin network.
 
 The world records for simultaneous primes and prime chains are maintained at
-* [Largest known simultaneous primes](http://users.cybercity.dk/~dsl522332/math/simultprime.htm) maintained by Jens Kruse Andersen
-* [Cunningham chain records](http://users.cybercity.dk/~dsl522332/math/Cunningham_Chain_records.htm) maintained by Dirk Augustin
+* [Largest known simultaneous primes](http://primerecords.dk/simultprime.htm) maintained by Jens Kruse Andersen
+* [Cunningham chain records](http://primerecords.dk/Cunningham_Chain_records.htm) maintained by Dirk Augustin
 * [Bi-twin chain record](http://www.primenumbers.net/Henri/fr-us/BiTwinRec.htm) maintained by Henri Lifchitz
