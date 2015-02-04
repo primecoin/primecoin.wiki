@@ -2,6 +2,7 @@
 * 16-SEP-2013 - [[Primecoin Reaches 13-Primes Milestone]]
 
 ### Press Mentions
+* [10-DEC-2014 - Investopedia - The 5 Most Important Virtual Currencies Other Than Bitcoin](http://www.investopedia.com/articles/investing/121014/5-most-important-virtual-currencies-other-bitcoin.asp)
 * [03-JUL-2014 - Coin Desk - 5 Global Problems Bitcoin’s Proof of Work Can Help Solve](http://www.coindesk.com/5-global-problems-bitcoins-proof-work-can-help-solve/)
 * [29-APR-2014 - Scientific American - Bitcoin Vies with New Cryptocurrencies as coin of the Cyber Realm](http://www.scientificamerican.com/article/bitcoin-vies-with-new-cryptocurrencies-as-coin-of-the-cyber-realm/?page=3)
 * [05-DEC-2013 - BitcoinExaminer - Primecoin: the quickly risen coin that’s serving science [infographic]](http://bitcoinexaminer.org/primecoin-the-quickly-risen-coin-thats-serving-science-infographic/)
