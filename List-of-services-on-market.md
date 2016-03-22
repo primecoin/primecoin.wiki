@@ -18,13 +18,13 @@
 
 * [Coin Payments](https://coinpayments.net/) by pr0d1gy
 
-### Mining Pools and Software
+### Mining Pools
 
-* [yPool](http://ypool.net/)
-* [Beeeer](http://beeeeer.org/)
-* [RPool](http://rpool.net/)
-* [RapidPrime](http://rapidprime.com)
-* [Joe's Pool (Under Testing)](http://pool.cr.rs/primewinning.php)
+* [xpmforall](http://xpmforall.org/)
+* [pool-prime](http://pool-prime.net/)
+
+### Mining Software
+
 * [mikaelh's high performance build of primecoin](https://bitcointalk.org/index.php?topic=255782.0)
 * [jhPrimeminer for yPool](https://bitcointalk.org/index.php?topic=257623.0)
 * [CloudSigma primecoin mining](http://www.cloudsigma.com/2013/12/03/is-primecoin-the-next-big-thing-after-bitcoin/)
