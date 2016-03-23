@@ -2,7 +2,7 @@
 * Vircurex [BTC](https://vircurex.com/welcome/index?alt=btc&base=xpm)
 * Poloniex [BTC] (https://poloniex.com/exchange#btc_xpm)
 * Coinbroker.io [BTC] (https://coinbroker.io/trade/?symbol=XPM.BTC)
-* Bter(比特儿) [BTC](http://bter.com/trade/xpm_btc) [BTC](http://bter.com/trade/xpm_cny)
+* Bter(比特儿) [BTC](http://bter.com/trade/xpm_btc) [CNY](http://bter.com/trade/xpm_cny)
 * btc38(比特时代) [CNY](http://www.btc38.com/trade.html?btc38_trade_coin_name=xpm)
 
 * Cryptsy [BTC](https://www.cryptsy.com/markets/view/63) [LTC](https://www.cryptsy.com/markets/view/106) with XPM Market Section by BitJohn and bigvern (WARNING: seems dead)
