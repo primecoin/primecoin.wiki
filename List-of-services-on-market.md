@@ -1,18 +1,11 @@
 ### Exchanges
-
-* [mcxNOW](https://mcxnow.com/exchange/XPM) by realsolid
-* [btc-e](https://btc-e.com/exchange/xpm_btc)
-* Cryptsy [BTC](https://www.cryptsy.com/markets/view/63) [LTC](https://www.cryptsy.com/markets/view/106) with XPM Market Section by BitJohn and bigvern
-* Crypto-Trade [USD](https://www.crypto-trade.com/trade/xpm_usd) [BTC](https://www.crypto-trade.com/trade/xpm_btc) [PPC](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
-* Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=xpm) [EUR](https://vircurex.com/welcome/index?base=eur&alt=xpm) [BTC](https://vircurex.com/welcome/index?base=btc&alt=xpm) [PPC](https://vircurex.com/welcome/index?base=ppc&alt=xpm)
-* [Coins-E](http://www.coins-e.com/exchange/XPM_BTC/) by minus
-* [Coinmkt](https://coinmkt.com/)
+* Vircurex [BTC](https://vircurex.com/welcome/index?alt=btc&base=xpm)
+* Poloniex [BTC] (https://poloniex.com/exchange#btc_xpm)
+* Coinbroker.io [BTC] (https://coinbroker.io/trade/?symbol=XPM.BTC)
+* Bter(比特儿) [BTC](http://bter.com/trade/xpm_btc) [BTC](http://bter.com/trade/xpm_cny)
 * btc38(比特时代) [CNY](http://www.btc38.com/trade.html?btc38_trade_coin_name=xpm)
-* Bter(比特儿) [CNY](http://bter.com/trade/xpm_btc) [BTC](http://bter.com/trade/xpm_cny)
-* [eCUREX](https://www.ecurex.com/) 1st authorised crypto-currency market in Switzerland
-* [btcltc(比特莱)](https://btcltc.com/)
-* [CoinEx](https://coinex.pw/trade/xpm_btc)
-* [Gatecoin (Under Development)](http://gatecoin.com/)
+
+* Cryptsy [BTC](https://www.cryptsy.com/markets/view/63) [LTC](https://www.cryptsy.com/markets/view/106) with XPM Market Section by BitJohn and bigvern (WARNING: seems dead)
 
 ### Payment Processors
 
@@ -37,7 +30,6 @@
 
 ### Explorers, Charts, Rankings and Tickers
 
-* [Primecoin Mining Hardware Comparison](http://anty.info/primecoin-hardware/)
 * [Primecoin Mining Profitability Calculator](http://anty.info/primecoin-calculator/)
 * [Primecoin Block Chain Viewer (with Primality Tests)](http://primecoin.21stcenturymoneytalk.org/) by FuzzyBear and twobits
 * [Cryptocoin Explorer (testing)](http://xpm.cryptocoinexplorer.com/) by dreamwatcher
