@@ -55,7 +55,7 @@
 
 ### Promote Primecoin
 
-* [prime4commit](http://prime4commit.com/) Get paid to contribute to this project ![prime4commit](http://prime4commit.com/projects/2.svg)
+* [prime4commit](http://prime4commit.com/projects/2) Get paid to contribute to this project ![prime4commit](http://prime4commit.com/projects/2.svg)
 
 ### Nonprofit Educational Organizations
 
