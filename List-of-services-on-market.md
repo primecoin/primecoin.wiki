@@ -53,6 +53,10 @@
 * [Lucky Sum](https://www.lucky-sum.com/)
 * [Lucid Posters & Prints](http://LucidPosters.com/) Custom prints on a variety of media in a huge range of sizes from small to giant. Choose or print your own.
 
+### Promote Primecoin
+
+* [prime4commit](http://prime4commit.com/) Get paid to contribute to this project ![prime4commit](http://prime4commit.com/projects/2.svg)
+
 ### Nonprofit Educational Organizations
 
 * [ReadLiberty](http://www.readliberty.org/)
