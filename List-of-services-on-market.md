@@ -14,7 +14,6 @@
 ### Mining Pools
 
 * [xpmforall](http://xpmforall.org/)
-* [pool-prime](http://pool-prime.net/)
 
 ### Mining Software
 
