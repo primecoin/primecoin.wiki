@@ -149,6 +149,4 @@ A GPU miner is being worked on [here](https://bitcointalk.org/index.php?topic=27
 
 Weekly updates on Primecoin development are [here](https://bitcointalk.org/index.php?topic=114994.40).
 
-You can exchange Primecoin for prepaid debit cards [here](http://www.visa4crypto.com/).
-
-Participate on the official forum [here](http://www.ppcointalk.org/).
+Participate on the official forum [here](https://talk.peercoin.net/c/altcoins/primecoin).
