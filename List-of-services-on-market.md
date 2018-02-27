@@ -25,6 +25,7 @@
 
 ### Explorers, Charts, Rankings and Tickers
 
+* [Primes.zone Explorer with primality proof from Wolfram Alpha](https://primes.zone) by Suki
 * [Primecoin Mining Profitability Calculator](http://anty.info/primecoin-calculator/)
 * [Coinplorer](http://coinplorer.com/XPM) (beta)
 * [Primecoin Network Charts](http://xpm.muuttuja.org/charts/) by mikaelh
