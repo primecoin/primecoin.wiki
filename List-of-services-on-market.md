@@ -1,6 +1,7 @@
 ### Exchanges
 * Vircurex [BTC](https://vircurex.com/welcome/index?alt=btc&base=xpm)
 * Poloniex [BTC] (https://poloniex.com/exchange#btc_xpm)
+* Cryptopia [BTC] (https://www.cryptopia.co.nz/Exchange/?market=XPM_BTC)
 * Bter(比特儿) [BTC](http://bter.com/trade/xpm_btc) [CNY](https://bter.com/trade/xpm_cny)
 * btc38(比特时代) [CNY](http://www.btc38.com/trade.html?btc38_trade_coin_name=xpm)
 
