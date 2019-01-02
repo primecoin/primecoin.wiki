@@ -40,7 +40,7 @@ Then start Primecoin with
 To run Primecoin, enter the following command, which will run the Primecoin daemon in the background and have it running after you exit the terminal.
 
 ```
-./primecoind --daemon
+./primecoind -daemon
 ```
 
 To get a list of commands type:
@@ -113,7 +113,7 @@ make
 #### Starting Primecoin service
 Then start Primecoin with
 ```sh
-cd src
+cd primecoin/src
 ./primecoind -daemon
 ```
 
@@ -122,7 +122,7 @@ cd src
 To run Primecoin, enter the following command, which will run the Primecoin daemon in the background and have it running after you exit the terminal.
 
 ```
-./primecoind --daemon
+./primecoind -daemon
 ```
 
 To get a list of commands type:
