@@ -1,0 +1,1 @@
+This document is a guide to build Primecoin from source (branch master and dev0.16) on Ubuntu16.04. 
