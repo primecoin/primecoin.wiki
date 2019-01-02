@@ -86,3 +86,60 @@ For example:
 ### Build from branch dev0.16
 
 #### Install dependencies
+
+```sh
+sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3
+sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev
+sudo apt-get install libboost-all-dev
+```
+```
+sudo apt-get install software-properties-common
+sudo add-apt-repository ppa:bitcoin/bitcoin
+sudo apt-get update
+sudo apt-get install libdb4.8-dev libdb4.8++-dev
+```
+
+#### To build
+After successfully installing all dependencies:
+
+```sh
+git checkout dev0.16
+# switch to branch dev0.16
+./autogen.sh
+./configure
+make
+```
+
+#### Starting Primecoin service
+Then start Primecoin with
+```sh
+cd src
+./primecoind -daemon
+```
+
+#### Some commands you may use
+
+To run Primecoin, enter the following command, which will run the Primecoin daemon in the background and have it running after you exit the terminal.
+
+```
+./primecoind --daemon
+```
+
+To get a list of commands type:
+```
+./primecoin-cli help
+```
+To get help with a command type:
+```
+./primecoin-cli help [command]
+```
+
+To stop the daemon type:
+```
+./primecoin-cli stop
+```
+
+To get block info:
+```
+./primecoin-cli getblockchaininfo
+```
