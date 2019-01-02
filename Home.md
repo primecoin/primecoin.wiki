@@ -23,4 +23,4 @@ Primecoin network searches for special prime number chains known as Cunningham c
 
 ### [[World Records]]
 
-### [[Build from Source(Ubuntu16.04)]]
+### [[Build from Source]]
