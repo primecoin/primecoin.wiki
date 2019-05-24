@@ -228,6 +228,9 @@ primecoin-cli searchrawtransactions <address>
 To accept non-local client access from Internet via jsonrpc, append to the configuration file as the following. Open incoming port 9912 on firewall if needed.
 
 ```
+# First stop the running daemon
+primecoin-cli stop
+
 cd primecoin
 share/rpcauth/rpcauth.py xpm
 # The above generates the rpcauth configuration with user name 'xpm' and a randomly generated password
@@ -238,6 +241,7 @@ cat >> ~/.primecoin/bitcoin.conf <<EOF
 > rpcauth=<from-output-of-rpcauth-tool-above>
 >EOF
 
+# Start daemon now with both indexes
 primecoind -daemon -txindex -addrindex
 ```
 
