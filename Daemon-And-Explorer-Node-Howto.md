@@ -238,6 +238,7 @@ share/rpcauth/rpcauth.py xpm
 # configuration file below
 
 cat >> ~/.primecoin/bitcoin.conf <<EOF
+>
 > rpcallowip=0.0.0.0/0
 > rpcauth=<from-output-of-rpcauth-tool-above>
 >EOF
