@@ -1,4 +1,4 @@
-This document is a guide to build Primecoin from source (branch master and dev0.16) on Ubuntu.
+This document is a guide to build and operate primecoin daemon from source code (branch master and dev0.16) on Ubuntu.
 
 ### Build from branch master (Ubuntu 16.04)
 
@@ -207,4 +207,27 @@ To stop the daemon type:
 To get block info:
 ```
 ./primecoin-cli getblockchaininfo
+```
+
+### Operating Primecoin Explorer Nodes
+
+Primecoin daemon can operate as a light-weight explorer node answering transaction history queries. In dev0.16 branch the rpc command `searchrawtransactions` has been enabled for this feature. The branch is still in development and testing as of May 2019, so please refrain from using it for production purposes.
+
+First build the daemon according to the instructions with dev0.16 branch.
+
+```
+cd primecoin
+share/rpcauth/rpcauth.py xpm
+```
+
+This will generate a `rpcauth` configuration setting containing the username `xpm` and a randomly generated password for your configuration file. The configuration file currently is still `bitcoin.conf` (yes this will be fixed) in the data directory (default $HOME/.primecoin).
+
+```
+primecoind -daemon -txindex -addrindex
+```
+
+This starts the daemon in the explorer mode. Note you need to redownload blockchain from start to build the indexes. You can query transaction history via:
+
+```
+primecoin-cli searchrawtransaction <address>
 ```
