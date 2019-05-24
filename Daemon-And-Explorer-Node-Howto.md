@@ -231,3 +231,12 @@ This starts the daemon in the explorer mode. Note you need to redownload blockch
 ```
 primecoin-cli searchrawtransaction <address>
 ```
+
+To accept non-local client access from Internet via jsonrpc, add `rpcallowip=0.0.0.0/0` to the configuration file and restart daemon with both indexes. Open incoming port 9912 on firewall if needed.
+
+You can test the jsonrpc http connection e.g.
+
+```
+curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "searchrawtransactions", "params": ["<address>"] }' -H 'content-type: text/plain;' http://<ip>:9912
+```
+```
