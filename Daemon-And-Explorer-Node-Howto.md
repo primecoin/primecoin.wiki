@@ -233,8 +233,9 @@ primecoin-cli stop
 
 cd primecoin
 share/rpcauth/rpcauth.py xpm
-# The above generates the rpcauth configuration with user name 'xpm' and a randomly generated password
-# the line starts with 'rpcauth=...' should be copied into the configuration file below
+# The above generates the rpcauth configuration with user name 'xpm' and a randomly
+# generated password the line starts with 'rpcauth=...' should be copied into the
+# configuration file below
 
 cat >> ~/.primecoin/bitcoin.conf <<EOF
 > rpcallowip=0.0.0.0/0
