@@ -216,13 +216,6 @@ Primecoin daemon can operate as a light-weight explorer node answering transacti
 First build the daemon according to the instructions with dev0.16 branch.
 
 ```
-cd primecoin
-share/rpcauth/rpcauth.py xpm
-```
-
-This will generate a `rpcauth` configuration setting containing the username `xpm` and a randomly generated password for your configuration file. The configuration file currently is still `bitcoin.conf` (yes this will be fixed) in the data directory (default `$HOME/.primecoin`).
-
-```
 primecoind -daemon -txindex -addrindex
 ```
 
@@ -232,11 +225,25 @@ This starts the daemon in the explorer mode. Note you need to redownload blockch
 primecoin-cli searchrawtransactions <address>
 ```
 
-To accept non-local client access from Internet via jsonrpc, add `rpcallowip=0.0.0.0/0` to the configuration file and restart daemon with both indexes. Open incoming port 9912 on firewall if needed.
+To accept non-local client access from Internet via jsonrpc, add `` to the configuration fi. Open incoming port 9912 on firewall if needed.
+```
+cd primecoin
+share/rpcauth/rpcauth.py xpm
+# The above generates the rpcauth configuration with user name 'xpm' and a randomly generated password
+# the line starts with 'rpcauth=...' should be copied into the configuration file below
+
+cat >> ~/.primecoin/bitcoin.conf <<EOF
+> rpcallowip=0.0.0.0/0
+> rpcauth=<from-output-of-rpcauth-tool-above>
+>EOF
+
+primecoind -daemon -txindex -addrindex
+```
+
+These steps generate a `rpcauth` configuration setting containing the username `xpm` and a randomly generated password for your configuration file. The configuration file currently is still `bitcoin.conf` (yes this will be fixed) in the data directory (default `$HOME/.primecoin`).
 
 You can test the jsonrpc http connection e.g.
 
 ```
 curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "searchrawtransactions", "params": ["<address>"] }' -H 'content-type: text/plain;' http://<ip>:9912
-```
 ```
