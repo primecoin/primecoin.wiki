@@ -220,7 +220,7 @@ cd primecoin
 share/rpcauth/rpcauth.py xpm
 ```
 
-This will generate a `rpcauth` configuration setting containing the username `xpm` and a randomly generated password for your configuration file. The configuration file currently is still `bitcoin.conf` (yes this will be fixed) in the data directory (default $HOME/.primecoin).
+This will generate a `rpcauth` configuration setting containing the username `xpm` and a randomly generated password for your configuration file. The configuration file currently is still `bitcoin.conf` (yes this will be fixed) in the data directory (default `$HOME/.primecoin`).
 
 ```
 primecoind -daemon -txindex -addrindex
@@ -229,7 +229,7 @@ primecoind -daemon -txindex -addrindex
 This starts the daemon in the explorer mode. Note you need to redownload blockchain from start to build the indexes. You can query transaction history via:
 
 ```
-primecoin-cli searchrawtransaction <address>
+primecoin-cli searchrawtransactions <address>
 ```
 
 To accept non-local client access from Internet via jsonrpc, add `rpcallowip=0.0.0.0/0` to the configuration file and restart daemon with both indexes. Open incoming port 9912 on firewall if needed.
