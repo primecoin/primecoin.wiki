@@ -209,7 +209,7 @@ To get block info:
 ./primecoin-cli getblockchaininfo
 ```
 
-### Operating Primecoin Explorer Nodes (branch dev0.16 only)
+### Operating primecoin explorer nodes (branch dev0.16 only)
 
 Primecoin daemon can operate as a light-weight explorer node answering transaction history queries. In dev0.16 branch the rpc command `searchrawtransactions` has been enabled for this feature. The branch is still in development and testing as of May 2019, so please refrain from using it for production purposes.
 
