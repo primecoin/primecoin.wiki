@@ -211,7 +211,7 @@ To get block info:
 
 ### Operating primecoin explorer nodes (branch dev0.16 only)
 
-Primecoin daemon can operate as a light-weight explorer node answering transaction history queries. In dev0.16 branch the rpc command `searchrawtransactions` has been enabled for this feature. The branch is still in development and testing as of May 2019, so please refrain from using it for production purposes.
+Primecoin daemon can operate as a light-weight explorer node answering transaction history queries. In dev0.16 branch the rpc command `searchrawtransactions` and `getaddressbalance` has been enabled for this feature. The branch is still in development and testing as of May 2019, so please refrain from using it for production purposes.
 
 First build the daemon according to the instructions with dev0.16 branch.
 
@@ -219,10 +219,11 @@ First build the daemon according to the instructions with dev0.16 branch.
 primecoind -daemon -txindex -addrindex
 ```
 
-This starts the daemon in the explorer mode. Note you need to redownload blockchain from start to build the indexes. You can query transaction history via:
+This starts the daemon in the explorer mode. Note you need to redownload blockchain from start to build the indexes. You can query transaction history and balance of any given address via:
 
 ```
 primecoin-cli searchrawtransactions <address>
+primecoin-cli getaddressbalance '{"addresses": [<address>]}'
 ```
 
 To accept non-local client access from Internet via jsonrpc, append to the configuration file as the following. Open incoming port 9912 on firewall if needed.
@@ -253,4 +254,5 @@ You can test the jsonrpc http connection e.g.
 
 ```
 curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "searchrawtransactions", "params": ["<address>"] }' -H 'content-type: text/plain;' http://<ip>:9912
+curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "getaddressbalance", "params": ["{\"addresses\": [<address>]}"] }' -H 'content-type: text/plain;' http://<ip>:9912
 ```
