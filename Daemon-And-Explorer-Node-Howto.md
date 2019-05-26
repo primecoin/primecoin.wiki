@@ -254,5 +254,5 @@ You can test the jsonrpc http connection e.g.
 
 ```
 curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "searchrawtransactions", "params": ["<address>"] }' -H 'content-type: text/plain;' http://<ip>:9912
-curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "getaddressbalance", "params": ["{\"addresses\": [<address>]}"] }' -H 'content-type: text/plain;' http://<ip>:9912
+curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "getaddressbalance", "params": ["{\"addresses\": [\"<address>\"]}"] }' -H 'content-type: text/plain;' http://<ip>:9912
 ```
