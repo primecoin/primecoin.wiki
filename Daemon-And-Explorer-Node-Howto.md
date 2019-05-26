@@ -211,7 +211,7 @@ To get block info:
 
 ### Operating primecoin explorer nodes (branch dev0.16 only)
 
-Primecoin daemon can operate as a light-weight explorer node answering transaction history queries. In dev0.16 branch the rpc command `searchrawtransactions` and `getaddressbalance` has been enabled for this feature. The branch is still in development and testing as of May 2019, so please refrain from using it for production purposes.
+Primecoin daemon can operate as a light-weight explorer node answering transaction history queries. In dev0.16 branch the rpc commands `searchrawtransactions` and `getaddressbalance` have been enabled for this feature. The branch is still in development and testing as of May 2019, so please refrain from using it for production purposes.
 
 First build the daemon according to the instructions with dev0.16 branch.
 
