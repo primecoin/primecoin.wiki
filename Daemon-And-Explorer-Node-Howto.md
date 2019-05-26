@@ -223,7 +223,7 @@ This starts the daemon in the explorer mode. Note you need to redownload blockch
 
 ```
 primecoin-cli searchrawtransactions <address>
-primecoin-cli getaddressbalance '{"addresses": [<address>]}'
+primecoin-cli getaddressbalance '{"addresses": ["<address>"]}'
 ```
 
 To accept non-local client access from Internet via jsonrpc, append to the configuration file as the following. Open incoming port 9912 on firewall if needed.
