@@ -13,6 +13,7 @@
 ### Mining Pools
 
 * [xpmforall](http://xpmforall.org/)
+* [coinsforall](http://coinsforall.io/#!/coin/XPM)
 
 ### Mining Software
 
