@@ -1,3 +1,12 @@
+### Mining Software
+
+* madPrime pool miner [THREAD](https://bitcointalk.org/index.php?topic=831708.0) [SOURCE](https://github.com/eXtremal-ik7/xpmclient)
+* eXtremal's solo miner cpu/gpu [SOURCE](https://github.com/eXtremal-ik7/xpmminer)
+* mikaelh's high performance build of primecoin [THREAD](https://bitcointalk.org/index.php?topic=255782.0) [SOURCE](https://github.com/mikaelh2/primecoin)
+* jhPrimeminer for yPool [THREAD](https://bitcointalk.org/index.php?topic=257623.0)
+* claymore gpu miner [THREAD](https://bitcointalk.org/index.php?topic=693680.0)
+* [CloudSigma primecoin mining](http://www.cloudsigma.com/2013/12/03/is-primecoin-the-next-big-thing-after-bitcoin/)
+
 ### Exchanges
 
 * [Poloniex/BTC](https://poloniex.com/exchange#btc_xpm)
@@ -14,15 +23,6 @@
 
 * [xpmforall](http://xpmforall.org/)
 * [coinsforall](http://coinsforall.io/#!/coin/XPM)
-
-### Mining Software
-
-* madPrime pool miner [SOURCE](https://github.com/eXtremal-ik7/xpmclient)
-* eXtremal's solo miner cpu/gpu [SOURCE](https://github.com/eXtremal-ik7/xpmminer)
-* mikaelh's high performance build of primecoin [THREAD](https://bitcointalk.org/index.php?topic=255782.0) [SOURCE](https://github.com/mikaelh2/primecoin)
-* jhPrimeminer for yPool [THREAD](https://bitcointalk.org/index.php?topic=257623.0)
-* claymore gpu miner [THREAD](https://bitcointalk.org/index.php?topic=693680.0)
-* [CloudSigma primecoin mining](http://www.cloudsigma.com/2013/12/03/is-primecoin-the-next-big-thing-after-bitcoin/)
 
 ### Wallet Tools and Software
 
