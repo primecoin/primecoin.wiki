@@ -17,10 +17,10 @@
 
 ### Mining Software
 
-* [madPrime pool miner](https://github.com/eXtremal-ik7/xpmclient)
-* [eXtremal's solo miner cpu/gpu](https://github.com/eXtremal-ik7/xpmminer)
-* [mikaelh's high performance build of primecoin](https://bitcointalk.org/index.php?topic=255782.0)
-* [jhPrimeminer for yPool](https://bitcointalk.org/index.php?topic=257623.0)
+* madPrime pool miner [SOURCE](https://github.com/eXtremal-ik7/xpmclient)
+* eXtremal's solo miner cpu/gpu [SOURCE](https://github.com/eXtremal-ik7/xpmminer)
+* mikaelh's high performance build of primecoin [THREAD](https://bitcointalk.org/index.php?topic=255782.0) [SOURCE](https://github.com/mikaelh2/primecoin)
+* jhPrimeminer for yPool [THREAD](https://bitcointalk.org/index.php?topic=257623.0)
 * [CloudSigma primecoin mining](http://www.cloudsigma.com/2013/12/03/is-primecoin-the-next-big-thing-after-bitcoin/)
 
 ### Wallet Tools and Software
