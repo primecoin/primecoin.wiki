@@ -97,7 +97,7 @@ For example:
 primecoind sendtoaddress AGx4qUkpKGLtBAib7AwzMyvRRFWChfnSdC 1 "Thanks for your help with setting up Primecoin"
 ```
 
-### Mining
+### Mining (mining with built-in reference CPU miner has been long obsolete, this is for testing purpose only)
 
 #### Windows
 
