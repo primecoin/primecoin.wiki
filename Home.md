@@ -9,7 +9,9 @@ The innovative prime proof-of-work in Primecoin not only provides security and m
 Primecoin network searches for special prime number chains known as Cunningham chains and bi-twin chains. The distribution of these prime chains are not well-understood currently as even for its simplest case twin primes their infinite existence is not proven.
 
 
-### [[Installation and Mining]]
+### [[Installation]]
+
+### [[Mining]]
 
 ### [[FAQ]]
 
