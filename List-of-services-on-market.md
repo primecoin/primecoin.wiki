@@ -2,6 +2,8 @@
 
 * madPrime pool miner [THREAD](https://bitcointalk.org/index.php?topic=831708.0) [SOURCE](https://github.com/eXtremal-ik7/xpmclient)
 * eXtremal's solo miner cpu/gpu [SOURCE](https://github.com/eXtremal-ik7/xpmminer)
+* madPrime solo server [SOURCE](https://github.com/madMAx43v3r/xpmserver) now in official repo [SOURCE](https://github.com/primecoin/primecoin/tree/madsolo)
+* madPrime pool [SOURCE](https://github.com/madMAx43v3r/xpmpool)
 * mikaelh's high performance build of primecoin [THREAD](https://bitcointalk.org/index.php?topic=255782.0) [SOURCE](https://github.com/mikaelh2/primecoin)
 * jhPrimeminer for yPool [THREAD](https://bitcointalk.org/index.php?topic=257623.0)
 * claymore gpu miner [THREAD](https://bitcointalk.org/index.php?topic=693680.0)
