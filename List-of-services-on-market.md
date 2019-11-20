@@ -35,8 +35,10 @@
 
 ### Explorers, Charts, Rankings and Tickers
 
-* [Primecommunity.org Explorer](http://explorer.primecommunity.org/) by James
 * [Primes.zone Explorer with primality proof from Wolfram Alpha](https://www.primes.zone) by Suki
+* [Primecoin.net Explorer](http://explorer.primecoin.net/) by Sunny
+* [Primecoin.net Testnet Explorer](http://testexplorer.primecoin.net/) by Sunny
+* [Primecommunity.org Explorer](http://explorer.primecommunity.org/) by James
 * [Primecoin Mining Profitability Calculator](http://anty.info/primecoin-calculator/)
 * [Coinplorer](http://coinplorer.com/XPM) (beta)
 * [Primecoin Network Charts](http://xpm.muuttuja.org/charts/) by mikaelh
