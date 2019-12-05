@@ -13,7 +13,7 @@
 ### Exchanges
 
 * [Poloniex/BTC](https://poloniex.com/exchange#btc_xpm)
-* [AEX/BTC (formerly known as btc38/比特时代)](https://www.aex.com/page/trade.html?mk_type=BTC&trade_coin_name=XPM)
+* [AEX/BTC (formerly known as btc38/比特时代)](https://www.aex.com/page/trade.html#/?symbol=XPM_BTC)
 * [Southxchange/BTC](https://www.southxchange.com/Market/Book/XPM/BTC)
 * Cryptopia (in liquidation) [BTC](https://www.cryptopia.co.nz/Exchange/?market=XPM_BTC)
 * Bter(比特儿)(defunct) [BTC](http://bter.com/trade/xpm_btc) [CNY](https://bter.com/trade/xpm_cny)
