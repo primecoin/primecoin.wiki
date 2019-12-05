@@ -36,7 +36,7 @@
 ### Explorers, Charts, Rankings and Tickers
 
 * [Primes.zone Explorer with prime chains](https://www.primes.zone) by Suki
-* [Primecoin.net Explorer with prime chains:](https://explorer.primecoin.net/) [MAINNET](https://explorer.primecoin.net/) [TESTNET](https://testexplorer.primecoin.net/) by Sunny
+* [Primecoin.net Explorer with prime chains:](https://explorer.primecoin.net/) [MAINNET](https://explorer.primecoin.net/) [TESTNET](https://testexplorer.primecoin.net/) by Sunny, supports [Primer Android Wallet](https://github.com/primecoin/primer-android/releases/latest)
 * [Primecommunity.org Explorer](http://explorer.primecommunity.org/) by James
 * [Primecoin Mining Profitability Calculator](http://anty.info/primecoin-calculator/)
 * [Coinplorer](http://coinplorer.com/XPM) (beta)
