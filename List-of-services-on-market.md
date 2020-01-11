@@ -13,6 +13,7 @@
 ### Exchanges
 
 * [Southxchange/BTC](https://www.southxchange.com/Market/Book/XPM/BTC)
+* [Coinsbit/BTC](https://coinsbit.io/trade/XPM_BTC)
 * [AEX/BTC (formerly known as btc38/比特时代)](https://www.aex.com/page/trade.html#/?symbol=XPM_BTC)
 * [CoinEgg/BTC](https://trade.coinegg.com/trade/xpm_btc) (down)
 * [Poloniex/BTC](https://poloniex.com/exchange#btc_xpm) (closed as of DEC 30, 2019)
