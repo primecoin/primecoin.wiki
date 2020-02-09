@@ -50,8 +50,9 @@
 
 ### Rankings and Tickers
 
-* [Cryptocurrency Market Capitalizations](https://coinmarketcap.com/) by Gliss
-* [xplorenow](http://144.202.84.145/) by clockuniverse
+* [CoinMarketcap](https://coinmarketcap.com/currencies/primecoin/) by Gliss
+* [CoinGecko](https://www.coingecko.com/en/coins/primecoin)
+* [Xplorenow](http://144.202.84.145/) by clockuniverse
 
 ### Shops and Other Retail Products and Services
 
