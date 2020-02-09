@@ -37,17 +37,21 @@
 * [Offline Paper Wallet](http://wallet.primecointalk.org/) by Fuzzybear
 * [Offline Paper Wallet Using LaTeX (Use XPM Branch)](https://bitcointalk.org/index.php?topic=213946.0) by xeroc
 
-### Explorers, Charts, Rankings and Tickers
+### Explorers and Charts
 
-* [Primes.zone Explorer](https://www.primes.zone) by Suki, with primes
 * [Primecoin.dev Explorer](https://explorer.primecoin.dev/) by James
 * [Primecoin.net Explorer:](https://explorer.primecoin.net/) [MAINNET](https://explorer.primecoin.net/) [TESTNET](https://testexplorer.primecoin.net/) by Sunny, with [Primer Android](https://github.com/primecoin/primer-android/releases/latest) support
+* [Primes.zone Explorer](https://www.primes.zone) by Suki, with primes
+* [Primecoin Network Charts](http://xpm.muuttuja.org/charts/) by mikaelh
 * [Primecoin Mining Profitability Calculator](http://anty.info/primecoin-calculator/)
 * [Coinplorer](http://coinplorer.com/XPM) (beta)
-* [Primecoin Network Charts](http://xpm.muuttuja.org/charts/) by mikaelh
 * [Cryptocoin Charts](https://www.cryptocoincharts.info/) by Christian Eisenberg (xchrix)
-* [Cryptocurrency Market Capitalizations](https://coinmarketcap.com/) by Gliss
 * [Crypto Meter](http://cryptometer.org/) by canoe
+
+### Rankings and Tickers
+
+* [Cryptocurrency Market Capitalizations](https://coinmarketcap.com/) by Gliss
+* [xplorenow](http://144.202.84.145/) by clockuniverse
 
 ### Shops and Other Retail Products and Services
 
