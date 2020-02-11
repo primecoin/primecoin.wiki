@@ -52,7 +52,7 @@
 
 * [CoinMarketcap](https://coinmarketcap.com/currencies/primecoin/) by Gliss
 * [CoinGecko](https://www.coingecko.com/en/coins/primecoin)
-* [Coinpaprika] (https://coinpaprika.com/coin/xpm-primecoin/)
+* [Coinpaprika](https://coinpaprika.com/coin/xpm-primecoin/)
 * [Xplorenow](http://144.202.84.145/crypto/primecoin) by clockuniverse
 
 ### Shops and Other Retail Products and Services
