@@ -39,6 +39,7 @@
 
 ### Explorers and Charts
 
+* [Blockseek Primecoin Explorer](https://www.blockseek.io/xpm)
 * [Primecoin.dev Explorer](https://explorer.primecoin.dev/) by James
 * [Primecoin.net Explorer:](https://explorer.primecoin.net/) [MAINNET](https://explorer.primecoin.net/) [TESTNET](https://testexplorer.primecoin.net/) by Sunny, with [Primer Android](https://github.com/primecoin/primer-android/releases/latest) support
 * [Primes.zone Explorer](https://www.primes.zone) by Suki, with primes
