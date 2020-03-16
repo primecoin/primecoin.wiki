@@ -34,6 +34,7 @@
 ### Wallet Tools and Software
 
 * [Primer Android Hot/Cold Wallet](https://github.com/primecoin/primer-android/releases/latest)
+* [Electrum Wallet](https://github.com/justjamesdev/electrum-xpm/releases) by justjamesdev
 * [Offline Paper Wallet](http://wallet.primecointalk.org/) by Fuzzybear
 * [Offline Paper Wallet Using LaTeX (Use XPM Branch)](https://bitcointalk.org/index.php?topic=213946.0) by xeroc
 
