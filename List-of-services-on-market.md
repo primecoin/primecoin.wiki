@@ -30,6 +30,7 @@
 
 * [xpmforall](http://xpmforall.org/)
 * [coinsforall](http://coinsforall.io/#!/coin/XPM)
+* [bexcrypto](https://www.bexcrypto.com/product/prime-software/) mining contract by Benjamin
 
 ### Wallet Tools and Software
 
