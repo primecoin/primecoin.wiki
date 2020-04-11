@@ -58,6 +58,8 @@
 * [Coinpaprika](https://coinpaprika.com/coin/xpm-primecoin/)
 * [Xplorenow](http://144.202.84.145/crypto/primecoin) by clockuniverse
 * [EWMCI matrix](https://api.tipsy.rocks/ewmci) by auscoi
+* [CoinSight](https://cryptocollider.com/coinsight/) by CJ
+
 ### Shops and Other Retail Products and Services
 
 * [Satoshi Roulette](http://satoshiroulette.com/index2.php?mode=XPM)
