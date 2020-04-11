@@ -62,6 +62,7 @@
 
 ### Shops and Other Retail Products and Services
 
+* [CryptoCollider](https://cryptocollider.com/) by CJ
 * [Satoshi Roulette](http://satoshiroulette.com/index2.php?mode=XPM)
 
 ### Promote Primecoin
