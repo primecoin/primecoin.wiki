@@ -35,14 +35,12 @@
 ### Wallet Tools and Software
 
 * [Primer Android Hot/Cold Wallet](https://github.com/primecoin/primer-android/releases/latest)
-* [Electrum Wallet](https://github.com/justjamesdev/electrum-xpm) by justjamesdev
 * [Offline Paper Wallet](http://wallet.primecointalk.org/) by Fuzzybear
 * [Offline Paper Wallet Using LaTeX (Use XPM Branch)](https://bitcointalk.org/index.php?topic=213946.0) by xeroc
 
 ### Explorers and Charts
 
 * [Blockseek Primecoin Explorer](https://www.blockseek.io/xpm)
-* [Primecoin.dev Explorer](https://explorer.primecoin.dev/) by James
 * [Primecoin.net Explorer:](https://explorer.primecoin.net/) [MAINNET](https://explorer.primecoin.net/) [TESTNET](https://testexplorer.primecoin.net/) by Sunny, with [Primer Android](https://github.com/primecoin/primer-android/releases/latest) support
 * [Primes.zone Explorer](https://www.primes.zone) by Suki, with primes
 * [Primecoin Network Charts](http://xpm.muuttuja.org/charts/) by mikaelh
