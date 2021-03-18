@@ -1,8 +1,54 @@
 This document is a guide to build and operate primecoin daemon from source code (branch master and dev0.16) on Ubuntu.
 
-### Build from branch master (Ubuntu 16.04)
 
-#### Install dependencies
+### Build from branch master
+
+#### Install dependencies - Ubuntu 20.04/FocalFossa
+```sh
+# OpenSSL
+# Use libssl1.0-dev instead of libssl-dev
+echo "deb http://security.ubuntu.com/ubuntu bionic-security main" | sudo tee -a /etc/apt/sources.list.d/bionic.list
+sudo apt update
+sudo apt install libssl1.0-dev
+```
+```sh
+# Berkeley DB 4.8
+cd ~/Downloads
+wget -N http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
+tar zxvf db-4.8.30.NC.tar.gz
+cd db-4.8.30.NC
+# Patch Berkeley DB 4.8
+sed -i s/__atomic_compare_exchange/__atomic_compare_exchange_db/g ../dbinc/atomic.h
+sed -i s/atomic_init/atomic_init_db/g dbinc/atomic.h mp/mp_region.c mp/mp_mvcc.c mp/mp_fget.c mutex/mut_method.c mutex/mut_tas.c
+cd build_unix
+mkdir -p build
+BDB_PREFIX=/usr/local
+../dist/configure --enable-cxx --prefix=$BDB_PREFIX
+make
+sudo make install
+```
+```sh
+# Boost < 1.70 - FocalFossa has boost 1.71 which is incompatible
+cd ~/Downloads
+wget https://dl.bintray.com/boostorg/release/1.64.0/source/boost_1_64_0.tar.gz
+tar zxvf boost_1_64_0.tar.gz
+cd boost_1_64_0
+./bootstrap.sh --prefix=install
+./b2 install
+# Remember to set BOOST_INCLUDE_PATH and BOOST_LIB_PATH before making primecoind
+# Replace "/home/ubuntu" with your own home directory as needed
+export BOOST_LIB_PATH=/home/ubuntu/Downloads/boost_1_64_0/install/lib
+export BOOST_INCLUDE_PATH=/home/ubuntu/Downloads/boost_1_64_0/install/include
+```
+
+#### Install dependencies - Ubuntu 18.04/BionicBeaver
+```sh
+# install libssl1.0-dev instead of libssl-dev
+sudo apt install libssl1.0-dev
+```
+Rest see below.
+
+#### Install dependencies - Ubuntu 16.04/XenialXerus
 
 ```
 sudo apt-get install build-essential
