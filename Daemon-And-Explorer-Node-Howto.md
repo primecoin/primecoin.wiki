@@ -21,7 +21,7 @@ wget -N http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
 tar zxvf db-4.8.30.NC.tar.gz
 cd db-4.8.30.NC
 # Patch Berkeley DB 4.8
-sed -i s/__atomic_compare_exchange/__atomic_compare_exchange_db/g ../dbinc/atomic.h
+sed -i s/__atomic_compare_exchange/__atomic_compare_exchange_db/g dbinc/atomic.h
 sed -i s/atomic_init/atomic_init_db/g dbinc/atomic.h mp/mp_region.c mp/mp_mvcc.c mp/mp_fget.c mutex/mut_method.c mutex/mut_tas.c
 cd build_unix
 mkdir -p build
