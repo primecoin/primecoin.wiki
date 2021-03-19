@@ -40,9 +40,8 @@ cd boost_1_64_0
 ./b2
 sudo ./b2 install
 # Remember to set BOOST_INCLUDE_PATH and BOOST_LIB_PATH before making primecoind
-# Replace "/home/ubuntu" with your own home directory as needed
-export BOOST_LIB_PATH=/home/ubuntu/Downloads/boost_1_64_0/install/lib
-export BOOST_INCLUDE_PATH=/home/ubuntu/Downloads/boost_1_64_0/install/include
+export BOOST_LIB_PATH=/usr/local/lib
+export BOOST_INCLUDE_PATH=/usr/local/include
 ```
 
 #### Install dependencies - Ubuntu 18.04/BionicBeaver
