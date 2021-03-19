@@ -36,8 +36,9 @@ cd ~/Downloads
 wget https://dl.bintray.com/boostorg/release/1.64.0/source/boost_1_64_0.tar.gz
 tar zxvf boost_1_64_0.tar.gz
 cd boost_1_64_0
-./bootstrap.sh --prefix=install
-./b2 install
+./bootstrap.sh --prefix=/usr/local
+./b2
+sudo ./b2 install
 # Remember to set BOOST_INCLUDE_PATH and BOOST_LIB_PATH before making primecoind
 # Replace "/home/ubuntu" with your own home directory as needed
 export BOOST_LIB_PATH=/home/ubuntu/Downloads/boost_1_64_0/install/lib
