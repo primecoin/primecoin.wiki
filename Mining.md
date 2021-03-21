@@ -142,8 +142,11 @@ git clone https://github.com/eXtremal-ik7/xpmminer
 cd xpmminer
 # Install dependencies
 sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev
-# Install libssl
-
+# 18.04 BionicBeaver can install libssl1.0-dev directly
+# Workaround for 20.04 FocalFossa:
+echo "deb http://security.ubuntu.com/ubuntu bionic-security main" | sudo tee -a /etc/apt/sources.list.d/bionic.list
+sudo apt update
+sudo apt install libssl1.0-dev
 ```
 
 Patch cmake to disable opencl build:
