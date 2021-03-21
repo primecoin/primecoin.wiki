@@ -134,3 +134,14 @@ cp /usr/local/cuda-11.2/lib64/nvrtc-prev/libnvrtc-builtins.so.11.2 .
 cd ..
 tar -czf xpmclient-cuda-$VERSION-linux.tar.gz xpmclient-cuda-$VERSION-linux
 ```
+
+### How to Build xpmcpuminer - Ubuntu 20.04 FocalFossa
+
+```sh
+git clone https://github.com/eXtremal-ik7/xpmminer
+cd xpmminer
+# Install dependencies
+sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev
+# Install libssl
+
+```
