@@ -32,7 +32,7 @@ nvcc --version
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
 
 ### How to build xpmclient
-This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/blob/master/contrib/build.sh and has been tested in Ubuntu 18.04 with Tesla T4 GPU
+This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/blob/master/contrib/build.sh and has been tested in Ubuntu 18.04 with nVidia Tesla T4 GPU
 
 1, install depends
 ```
