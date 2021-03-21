@@ -188,3 +188,8 @@ cd build
 cmake -DCMAKE_BUILD_TYPE=Release ../src
 make
 ```
+
+To mine via a primecoin mainnet/testnet node:
+```sh
+CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-password> --wallet <miner-address>
+```
