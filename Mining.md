@@ -47,6 +47,7 @@ wget https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/protob
 wget https://developer.download.nvidia.com/compute/cuda/11.2.0/local_installers/cuda_11.2.0_460.27.04_linux.run
 git clone https://github.com/CLRX/CLRX-mirror.git
 make build
+cd build
 export DEPENDS=`pwd`
 cd ..
 ```
