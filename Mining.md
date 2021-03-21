@@ -145,3 +145,35 @@ sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev
 # Install libssl
 
 ```
+
+Patch cmake to disable opencl build:
+```
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index 5b4cc6f..dd373ec 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -6,12 +6,10 @@ set (CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH}
+ 
+ find_package(OpenSSL REQUIRED)
+ 
+-include(FindOpenCL)
+ include(FindDependencies)
+ include(TestBigEndian)
+ include(CheckTypeSize)
+ 
+-option(DEBUG_MINING_AMD_OPENCL "Print performance counters")
+ 
+ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++0x")
+ 
+@@ -53,10 +51,8 @@ include_directories(
+   ${CMAKE_SOURCE_DIR}/include
+   ${CMAKE_BINARY_DIR}/include
+   ${CMAKE_SOURCE_DIR}/blkmaker
+-  ${OPENCL_INCLUDE_DIRS}
+ )
+ 
+ add_subdirectory(blkmaker)
+ add_subdirectory(common)
+ add_subdirectory(CPU)
+-add_subdirectory(OpenCL)
+```
