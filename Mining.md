@@ -177,3 +177,11 @@ index 5b4cc6f..dd373ec 100644
  add_subdirectory(CPU)
 -add_subdirectory(OpenCL)
 ```
+
+Then build xpmcpuminer:
+```sh
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release ../src
+make
+```
