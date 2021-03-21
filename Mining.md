@@ -34,7 +34,7 @@ Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0
 ### How to build xpmclient
 This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/blob/master/contrib/build.sh and has been tested in Ubuntu 18.04 with nVidia Tesla T4 GPU
 
-1, install depends
+1, build depends
 ```
 sudo apt install lzip
 sudo apt-get install m4
@@ -104,7 +104,7 @@ export LD_LIBRARY_PATH=$DEPENDS/toolkit/lib64:$LD_LIBRARY_PATH
 export C_INCLUDE_PATH=$C_INCLUDE_PATH:$DEPENDS/include
 export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:$DEPENDS/include
 ```
-2, install xpmclient
+2, build xpmclient
 ```
 git clone https://github.com/eXtremal-ik7/xpmclient.git
 cd xpmclient
