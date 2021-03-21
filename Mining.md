@@ -30,3 +30,5 @@ nvcc --version
 ```
 
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
+
+### Build instructions 
