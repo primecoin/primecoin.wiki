@@ -94,4 +94,41 @@ cmake ../ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEPENDS
 make
 make install
 rm $DEPENDS/lib64/libCLRX*.so*
+cd ..
+#cuda
+sudo sh cuda_11.2.2_460.32.03_linux.run --toolkit --toolkitpath=$DEPENDS/toolkit --samples --samplespath=$DEPENDS/samples --tmpdir=$DEPENDS/tmp --silent
+
+export PATH=$DEPENDS/bin:$DEPENDS/toolkit/bin:$PATH
+export LD_LIBRARY_PATH=$DEPENDS/toolkit/lib64:$LD_LIBRARY_PATH
+export C_INCLUDE_PATH=$C_INCLUDE_PATH:$DEPENDS/include
+export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:$DEPENDS/include
+```
+2, install xpmclient
+```
+git clone https://github.com/eXtremal-ik7/xpmclient.git
+cd xpmclient
+mkdir build
+cd  build
+cmake ../src -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEPENDS -DSTATIC_BUILD=ON -DOpenCL_INCLUDE_DIR=$DEPENDS/toolkit/include -DOpenCL_LIBRARY=$DEPENDS/toolkit/lib64/libOpenCL.so  -DCUDA_driver_LIBRARY=$DEPENDS/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEPENDS/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEPENDS/toolkit/lib64/libnvrtc.so
+make -j`nproc`
+strip xpmclient
+strip xpmclientnv
+```
+3, build a package
+```
+# make NVidia distr
+mkdir xpmclient-cuda-11-linux
+cd xpmclient-cuda-11-linux
+cp ../xpmclientnv ./miner
+echo "#/bin/bash" > xpmclientnv
+echo "DIR=\$(dirname \"\$0\")" >> xpmclientnv
+echo "LD_LIBRARY_PATH=\$DIR/. ./miner \$@" >> xpmclientnv
+chmod +x xpmclientnv
+cp ../../src/xpm/cuda/config.txt .
+mkdir -p xpm/cuda
+cp ../../src/xpm/cuda/*.cu xpm/cuda
+cp $DEPENDS/toolkit/lib64/nvrtc-prev/libnvrtc.so.11.2 .
+cp /usr/local/cuda-11.2/lib64/nvrtc-prev/libnvrtc-builtins.so.11.2 .
+cd ..
+tar -czf xpmclient-cuda-$VERSION-linux.tar.gz xpmclient-cuda-$VERSION-linux
 ```
