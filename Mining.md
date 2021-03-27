@@ -107,7 +107,7 @@ cd ../../
 sudo sh cuda_11.2.0_460.27.04_linux.run --toolkit --toolkitpath=$DEPENDS/toolkit --samples --samplespath=$DEPENDS/samples --tmpdir=$DEPENDS/tmp --silent
 
 export PATH=$DEPENDS/bin:$DEPENDS/toolkit/bin:$PATH
-export LD_LIBRARY_PATH=$DEPENDS/toolkit/lib64:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=$DEPENDS/toolkit/lib64:$DEPENDS/toolkit/lib64/stubs:$DEPENDS/toolkit/lib64/nvrtc-prev:$LD_LIBRARY_PATH
 export C_INCLUDE_PATH=$C_INCLUDE_PATH:$DEPENDS/include
 export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:$DEPENDS/include
 cd ..
