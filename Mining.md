@@ -1,6 +1,6 @@
 ### Pool Mining with Mad Prime Miner - Ubuntu 20.04 FocalFossa
 
-Ubuntu 20.04 instructions (verified on nVidia Tesla T4):
+Ubuntu 20.04 instructions (verified on nVidia Tesla T4):  
 Ubuntu 18.04 instructions (verified on nVidia Tesla M60):
 
 `lspci` command can confirm graphics hardware:
