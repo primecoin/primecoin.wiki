@@ -34,11 +34,12 @@ Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0
 ### How to Build xpmclient - Ubuntu 18.04 BionicBeaver
 
 This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/blob/master/contrib/build.sh and has been tested in Ubuntu 18.04 with nVidia Tesla T4 GPU
+
 1, build depends
+```
 Install GPU driver
 sudo apt install nvidia-driver-460
 then reboot system
-```
 sudo apt-get update
 sudo apt-get install build-essential
 sudo apt  install cmake
