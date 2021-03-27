@@ -9,8 +9,9 @@ lspci | grep -i nvidia
 
 The easiest way to install drivers is probably this:
 
-```
-sudo add-apt-repository ppa:graphics-drivers/ppa
+```sh
+# ppa was needed for 18.04 BionicBeaver, but not 20.04 FocalFossa
+# sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install ubuntu-drivers-common
 sudo ubuntu-drivers autoinstall
