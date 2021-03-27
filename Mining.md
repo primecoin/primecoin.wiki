@@ -37,9 +37,8 @@ This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/blo
 
 1, build depends
 ```
-Install GPU driver
 sudo apt install nvidia-driver-460
-then reboot system
+(reboot system)
 sudo apt-get update
 sudo apt-get install build-essential
 sudo apt  install cmake
