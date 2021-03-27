@@ -39,6 +39,7 @@ This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/blo
 ```
 sudo apt-get update
 sudo apt-get install build-essential
+sudo apt  install cmake
 sudo apt install lzip
 sudo apt-get install m4
 mkdir depends
@@ -52,6 +53,9 @@ git clone https://github.com/CLRX/CLRX-mirror.git
 mkdir build
 cd build
 export DEPENDS=`pwd`
+mkdir tmp
+mkdir toolkit
+mkdir samples
 cd ..
 ```
 run commands in contrib/build.sh, 
@@ -73,7 +77,7 @@ make install
 cd ..
 
 # zmq
-tar -xzf ../zeromq-4.3.1.tar.gz
+tar -xzf zeromq-4.3.1.tar.gz
 cd zeromq-4.3.1
 # disable glibc 2.25 'getrandom' usage for compatibility
 sed -i 's/libzmq_cv_getrandom=\"yes\"/libzmq_cv_getrandom=\"no\"/' configure
@@ -98,14 +102,15 @@ cmake ../ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEPENDS
 make
 make install
 rm $DEPENDS/lib64/libCLRX*.so*
-cd ..
+cd ../../
 #cuda
-sudo sh cuda_11.2.2_460.32.03_linux.run --toolkit --toolkitpath=$DEPENDS/toolkit --samples --samplespath=$DEPENDS/samples --tmpdir=$DEPENDS/tmp --silent
+sudo sh cuda_11.2.0_460.27.04_linux.run --toolkit --toolkitpath=$DEPENDS/toolkit --samples --samplespath=$DEPENDS/samples --tmpdir=$DEPENDS/tmp --silent
 
 export PATH=$DEPENDS/bin:$DEPENDS/toolkit/bin:$PATH
 export LD_LIBRARY_PATH=$DEPENDS/toolkit/lib64:$LD_LIBRARY_PATH
 export C_INCLUDE_PATH=$C_INCLUDE_PATH:$DEPENDS/include
 export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:$DEPENDS/include
+cd ..
 ```
 2, build xpmclient
 ```
@@ -114,7 +119,7 @@ cd xpmclient
 mkdir build
 cd  build
 cmake ../src -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEPENDS -DSTATIC_BUILD=ON -DOpenCL_INCLUDE_DIR=$DEPENDS/toolkit/include -DOpenCL_LIBRARY=$DEPENDS/toolkit/lib64/libOpenCL.so  -DCUDA_driver_LIBRARY=$DEPENDS/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEPENDS/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEPENDS/toolkit/lib64/libnvrtc.so
-make -j`nproc`
+make
 strip xpmclient
 strip xpmclientnv
 ```
@@ -132,9 +137,9 @@ cp ../../src/xpm/cuda/config.txt .
 mkdir -p xpm/cuda
 cp ../../src/xpm/cuda/*.cu xpm/cuda
 cp $DEPENDS/toolkit/lib64/nvrtc-prev/libnvrtc.so.11.2 .
-cp /usr/local/cuda-11.2/lib64/nvrtc-prev/libnvrtc-builtins.so.11.2 .
+cp $DEPENDS/toolkit/lib64/nvrtc-prev/libnvrtc-builtins.so.11.2 .
 cd ..
-tar -czf xpmclient-cuda-$VERSION-linux.tar.gz xpmclient-cuda-$VERSION-linux
+tar -czf xpmclient-cuda-11-linux.tar.gz xpmclient-cuda-11-linux
 ```
 
 ### How to Build xpmcpuminer - Ubuntu 20.04 FocalFossa
