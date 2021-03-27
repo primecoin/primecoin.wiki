@@ -26,7 +26,7 @@ sudo shutdown -r now
 
 After reboot:
 
-```
+```sh
 # 18.04 BionicBeaver
 # sudo apt install gcc-6
 sudo apt install nvidia-cuda-toolkit
