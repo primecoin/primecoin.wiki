@@ -1,5 +1,6 @@
-### Pool Mining with Mad Prime Miner - Ubuntu 18.04 BionicBeaver
+### Pool Mining with Mad Prime Miner - Ubuntu 20.04 FocalFossa
 
+Ubuntu 20.04 instructions (verified on nVidia Tesla T4):
 Ubuntu 18.04 instructions (verified on nVidia Tesla M60):
 
 `lspci` command can confirm graphics hardware:
@@ -26,7 +27,9 @@ sudo shutdown -r now
 After reboot:
 
 ```
-sudo apt install nvidia-cuda-toolkit gcc-6
+# 18.04 BionicBeaver
+# sudo apt install gcc-6
+sudo apt install nvidia-cuda-toolkit
 nvcc --version
 ```
 
