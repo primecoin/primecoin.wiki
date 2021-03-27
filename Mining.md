@@ -37,6 +37,8 @@ This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/blo
 
 1, build depends
 ```
+sudo apt-get update
+sudo apt-get install build-essential
 sudo apt install lzip
 sudo apt-get install m4
 mkdir depends
