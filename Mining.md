@@ -37,7 +37,7 @@ Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0
 
 ### How to Build xpmclient - Ubuntu 18.04 BionicBeaver, Ubuntu 20.04 FocalFossa
 
-This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/tree/master/contrib and has been tested in Ubuntu 18.04 and Ubuntu 20.04. To build xpmclient, a GPU is unnecessary.
+This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/tree/master/contrib and has been tested in Ubuntu 18.04 and Ubuntu 20.04. To build xpmclient, you don't need a GPU in your machine.
 
 1, Install docker (on Windows 10 also needed msys2 or different bash terminal)
 
