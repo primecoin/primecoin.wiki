@@ -37,118 +37,15 @@ Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0
 
 ### How to Build xpmclient - Ubuntu 18.04 BionicBeaver
 
-This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/blob/master/contrib/build.sh and has been tested in Ubuntu 18.04 with nVidia Tesla T4 GPU
+This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/tree/master/contrib and has been tested in Ubuntu 18.04 with nVidia Tesla T4 GPU
 
-1, build depends
-```
-sudo apt install nvidia-driver-460
-(reboot system)
-sudo apt-get update
-sudo apt-get install build-essential
-sudo apt  install cmake
-sudo apt install lzip
-sudo apt-get install m4
-mkdir depends
-cd depends
-wget https://ftp.gnu.org/gnu/gmp/gmp-6.1.2.tar.lz
-wget https://download.libsodium.org/libsodium/releases/libsodium-1.0.17.tar.gz
-wget https://github.com/zeromq/libzmq/releases/download/v4.3.1/zeromq-4.3.1.tar.gz
-wget https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/protobuf-cpp-3.6.1.tar.gz
-wget https://developer.download.nvidia.com/compute/cuda/11.2.0/local_installers/cuda_11.2.0_460.27.04_linux.run
-git clone https://github.com/CLRX/CLRX-mirror.git
-mkdir build
-cd build
-export DEPENDS=`pwd`
-mkdir tmp
-mkdir toolkit
-mkdir samples
-cd ..
-```
-run commands in contrib/build.sh, 
-```
-# gmp
-tar --lzip -xvf gmp-6.1.2.tar.lz
-cd gmp-6.1.2
-./configure --prefix=$DEPENDS --enable-cxx --enable-static --disable-shared 
-make 
-make install
-cd ..
+1, Install docker (on Windows 10 also needed msys2 or different bash terminal)
+2, Download latest CUDA 10 for Windows: https://developer.nvidia.com/cuda-downloads and put it to contrib directory
+Setup CUDA10_INSTALLER variable in deploy.sh file:
+```CUDA10_INSTALLER="cuda_11.2.2_461.33_win10.exe"```
 
-# sodium
-tar -xzf libsodium-1.0.17.tar.gz
-cd libsodium-1.0.17
-./configure --prefix=$DEPENDS --enable-static --disable-shared 
-make 
-make install
-cd ..
-
-# zmq
-tar -xzf zeromq-4.3.1.tar.gz
-cd zeromq-4.3.1
-# disable glibc 2.25 'getrandom' usage for compatibility
-sed -i 's/libzmq_cv_getrandom=\"yes\"/libzmq_cv_getrandom=\"no\"/' configure
-./configure --prefix=$DEPENDS --enable-static --disable-shared 
-make 
-make install
-cd ..
-
-# protobuf
-tar -xzf protobuf-cpp-3.6.1.tar.gz
-cd protobuf-3.6.1
-./configure --prefix=$DEPENDS --enable-static --disable-shared
-make 
-make install
-cd ..
-
-# CLRX
-cd CLRX-mirror
-mkdir build
-cd build
-cmake ../ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEPENDS
-make
-make install
-rm $DEPENDS/lib64/libCLRX*.so*
-cd ../../
-#cuda
-sudo sh cuda_11.2.0_460.27.04_linux.run --toolkit --toolkitpath=$DEPENDS/toolkit --samples --samplespath=$DEPENDS/samples --tmpdir=$DEPENDS/tmp --silent
-
-export PATH=$DEPENDS/bin:$DEPENDS/toolkit/bin:$PATH
-export LD_LIBRARY_PATH=$DEPENDS/toolkit/lib64:$DEPENDS/toolkit/lib64/stubs:$DEPENDS/toolkit/lib64/nvrtc-prev:$LD_LIBRARY_PATH
-export C_INCLUDE_PATH=$C_INCLUDE_PATH:$DEPENDS/include
-export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:$DEPENDS/include
-cd ..
-```
-2, build xpmclient
-```
-git clone https://github.com/eXtremal-ik7/xpmclient.git
-cd xpmclient
-mkdir build
-cd  build
-cmake ../src -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEPENDS -DSTATIC_BUILD=ON -DOpenCL_INCLUDE_DIR=$DEPENDS/toolkit/include -DOpenCL_LIBRARY=$DEPENDS/toolkit/lib64/libOpenCL.so
-possibly another choice is
-(cmake ../src -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEPENDS -DSTATIC_BUILD=ON -DOpenCL_INCLUDE_DIR=$DEPENDS/toolkit/include -DOpenCL_LIBRARY=$DEPENDS/toolkit/lib64/libOpenCL.so  -DCUDA_driver_LIBRARY=$DEPENDS/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEPENDS/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEPENDS/toolkit/lib64/libnvrtc.so)
-make
-strip xpmclient
-strip xpmclientnv
-```
-3, build a package
-```
-# make NVidia distr
-mkdir xpmclient-cuda-11-linux
-cd xpmclient-cuda-11-linux
-cp ../xpmclientnv ./miner
-echo "#/bin/bash" > xpmclientnv
-echo "DIR=\$(dirname \"\$0\")" >> xpmclientnv
-echo "LD_LIBRARY_PATH=\$DIR/. ./miner \$@" >> xpmclientnv
-chmod +x xpmclientnv
-cp ../../src/xpm/cuda/config.txt .
-mkdir -p xpm/cuda
-cp ../../src/xpm/cuda/*.cu xpm/cuda
-cp $DEPENDS/toolkit/lib64/nvrtc-prev/libnvrtc.so.11.2 .
-cp $DEPENDS/toolkit/lib64/nvrtc-prev/libnvrtc-builtins.so.11.2 .
-cd ..
-tar -czf xpmclient-cuda-11-linux.tar.gz xpmclient-cuda-11-linux
-```
+3, ```cd contrib
+sudo bash deploy.sh```
 
 ### How to Build xpmcpuminer - Ubuntu 20.04 FocalFossa
 
