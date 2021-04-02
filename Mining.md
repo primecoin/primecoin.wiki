@@ -45,8 +45,11 @@ This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/tre
 Setup CUDA10_INSTALLER variable in deploy.sh file:
 ```CUDA10_INSTALLER="cuda_11.2.2_461.33_win10.exe"```
 
-3, ```cd contrib
-sudo bash deploy.sh```
+3, 
+```
+cd contrib
+sudo bash deploy.sh
+```
 
 ### How to Build xpmcpuminer - Ubuntu 20.04 FocalFossa
 
