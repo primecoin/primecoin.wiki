@@ -35,11 +35,12 @@ nvcc --version
 
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
 
-### How to Build xpmclient - Ubuntu 18.04 BionicBeaver
+### How to Build xpmclient - Ubuntu 18.04 BionicBeaver, Ubuntu 20.04 FocalFossa
 
 This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/tree/master/contrib and has been tested in Ubuntu 18.04 with nVidia Tesla T4 GPU
 
 1, Install docker (on Windows 10 also needed msys2 or different bash terminal)
+
 2, Download latest CUDA 10 for Windows: https://developer.nvidia.com/cuda-downloads and put it to contrib directory
 Setup CUDA10_INSTALLER variable in deploy.sh file:
 ```CUDA10_INSTALLER="cuda_11.2.2_461.33_win10.exe"```
