@@ -113,7 +113,7 @@ To mine via a primecoin mainnet/testnet node:
 CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-password> --wallet <miner-address>
 ```
 
-Build CUDA version xpmminer
+### How to Build xpmcudaminer - Ubuntu 20.04 FocalFossa
 
 build cuda toolkit
 ```
@@ -126,17 +126,18 @@ wget https://developer.download.nvidia.com/compute/cuda/11.3.0/local_installers/
 cuda_11.2.2_460.32.03_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
 ```
 
-cd xpmminer/src/Cuda
 ```
+cd xpmminer/src/Cuda
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEP  -DSTATIC_BUILD=ON -DOpenCL_INCLUDE_DIR=$DEP/toolkit/include -DOpenCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so  -DCUDA_driver_LIBRARY=$DEP/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEP/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEP/toolkit/lib64/libnvrtc.so  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit
 ```
 to run
+
+1. copy `libnvrtc.so.11.2` `libnvrtc-builtins.so.11.2` to running directory
+2. `mkdir -p xpm/cuda`
+3. `cp ../*cu xpm/cuda/`
+4. create run.sh:
 ```
-1, copy libnvrtc.so.11.2 libnvrtc-builtins.so.11.2 to running directory
-2, mkdir -p xpm/cuda
-3, cp ../*cu xpm/cuda/
-4, creat run.sh
 #/bin/bash
 DIR=$(dirname "$0")
 LD_LIBRARY_PATH=$DIR/. ./xpmclientnv $@
