@@ -114,9 +114,10 @@ CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-passwo
 ```
 
 Build CUDA version xpmminer
+
 build cuda toolkit
 ```mkdir depends && cd depends``` 
-```DEP=`pwd````
+```DEP=\`pwd\````
 ```mkdir toolkit```
 ```mkdir samples```
 ```mkdir tmp```
