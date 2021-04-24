@@ -14,7 +14,7 @@ The easiest way to install drivers is probably this:
 # ppa was needed for 18.04 BionicBeaver, but not 20.04 FocalFossa
 # sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install ubuntu-drivers-common
+sudo apt install ubuntu-drivers-common -y
 sudo ubuntu-drivers autoinstall
 ```
 
@@ -27,9 +27,9 @@ sudo shutdown -r now
 After reboot:
 
 ```sh
-# 18.04 BionicBeaver
+# If on 18.04 BionicBeaver:
 # sudo apt install gcc-6
-sudo apt install nvidia-cuda-toolkit
+sudo apt install nvidia-cuda-toolkit -y
 nvcc --version
 ```
 
