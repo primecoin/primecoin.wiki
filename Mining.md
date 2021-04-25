@@ -135,7 +135,7 @@ to run, `cd Cuda`
 
 1. copy `libnvrtc.so.11.2` `libnvrtc-builtins.so.11.2` to running directory
 2. `mkdir -p xpm/cuda`
-3. `cp ../src/Cuda/*cu xpm/cuda/`
+3. `cp ../../src/Cuda/*cu xpm/cuda/`
 4. create run.sh:
 ```
 #/bin/bash
