@@ -123,22 +123,22 @@ mkdir toolkit
 mkdir samples
 mkdir tmp
 wget https://developer.download.nvidia.com/compute/cuda/11.3.0/local_installers/cuda_11.3.0_465.19.01_linux.run
-cuda_11.2.2_460.32.03_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
+cuda_11.3.0_465.19.01_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
 ```
 
 ```
-cd xpmminer/src/Cuda
+cd xpmminer
 mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEP  -DSTATIC_BUILD=ON -DOpenCL_INCLUDE_DIR=$DEP/toolkit/include -DOpenCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so  -DCUDA_driver_LIBRARY=$DEP/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEP/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEP/toolkit/lib64/libnvrtc.so  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit
+cmake ../src/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEP  -DSTATIC_BUILD=ON -DOpenCL_INCLUDE_DIR=$DEP/toolkit/include -DOpenCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so  -DCUDA_driver_LIBRARY=$DEP/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEP/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEP/toolkit/lib64/libnvrtc.so  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit -DBUILDCUDAMINER=ON
 ```
-to run
+to run, `cd Cuda`
 
 1. copy `libnvrtc.so.11.2` `libnvrtc-builtins.so.11.2` to running directory
 2. `mkdir -p xpm/cuda`
-3. `cp ../*cu xpm/cuda/`
+3. `cp ../src/Cuda/*cu xpm/cuda/`
 4. create run.sh:
 ```
 #/bin/bash
 DIR=$(dirname "$0")
-LD_LIBRARY_PATH=$DIR/. ./xpmclientnv $@
+LD_LIBRARY_PATH=$DIR/. ./xpmcuda $@
 ```
