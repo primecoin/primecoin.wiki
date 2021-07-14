@@ -33,6 +33,11 @@ sudo apt install nvidia-cuda-toolkit -y
 nvcc --version
 ```
 
+AWS Ubuntu 18.04 instructions (verified on AMD):
+
+[Please follow the article here to install driver.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-amd-driver.html)
+
+
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
 
 ### How to Build xpmclient - Ubuntu 18.04 BionicBeaver, Ubuntu 20.04 FocalFossa
@@ -60,7 +65,7 @@ Sometimes, you need to remove
 git clone https://github.com/eXtremal-ik7/xpmminer
 cd xpmminer
 # Install dependencies
-sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev
+sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev
 # 18.04 BionicBeaver can install libssl1.0-dev directly
 # Workaround for 20.04 FocalFossa:
 echo "deb http://security.ubuntu.com/ubuntu bionic-security main" | sudo tee -a /etc/apt/sources.list.d/bionic.list
@@ -142,3 +147,36 @@ to run, `cd Cuda`
 DIR=$(dirname "$0")
 LD_LIBRARY_PATH=$DIR/. ./xpmcuda $@
 ```
+
+### How to build xpmclminner - Ubuntu 18.04 Bionic with AMD GPU(Experimental)
+
+```sh
+git clone https://github.com/eXtremal-ik7/xpmminer
+cd xpmminer
+# Install dependencies
+sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev ocl-icd-opencl-dev libssl-dev
+```
+
+Fix functional error:
+```
+vi ./src/OpenCL/utils.cpp 
+```
+Add `#include <functional>` at the head of the file.
+
+
+Then build miner:
+```sh
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release ../src
+make
+```
+
+And in the end there will be openssl linking problem. It can fixed by execute this command:
+
+```
+cd ./OpenCL
+/usr/bin/c++   -std=c++0x -O3 -DNDEBUG  -rdynamic CMakeFiles/xpmclminer.dir/xpmclminer.cpp.o CMakeFiles/xpmclminer.dir/benchmarks.cpp.o CMakeFiles/xpmclminer.dir/utils.cpp.o  -o xpmclminer ../common/libcommon.a ../blkmaker/libblkmaker.a -lgmp -lgmpxx -lcurl -ljansson -lOpenCL -lncurses -lpthread -lssl -lcrypto
+```
+Note that the linking problem is fixed because adding **-lssl -lcrypto** to the end.
+Now you can double verify if the minner built successfully by `make` again and the executable `xpmclminer` should be in the directory.
