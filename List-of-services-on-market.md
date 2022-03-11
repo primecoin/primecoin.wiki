@@ -13,14 +13,10 @@
 ### Exchanges
 
 * [Southxchange/BTC](https://www.southxchange.com/Market/Book/XPM/BTC)
-* [Coinsbit/BTC](https://coinsbit.io/trade/XPM_BTC)
-* [AEX/BTC (formerly known as btc38/比特时代)](https://www.aex.com/page/trade.html#/?symbol=XPM_BTC)
-* [CoinEgg/BTC](https://trade.coinegg.com/trade/xpm_btc)
-* [NLExch/BTC](https://www.nlexch.com/markets/xpmbtc)
-* [Poloniex/BTC](https://poloniex.com/exchange#btc_xpm) (closed as of DEC 30, 2019)
-* Cryptopia [BTC](https://www.cryptopia.co.nz/Exchange/?market=XPM_BTC) (in liquidation)
-* Bter(比特儿)(defunct) [BTC](http://bter.com/trade/xpm_btc) [CNY](https://bter.com/trade/xpm_cny)
-* btc38(比特时代)(defunct) [CNY](http://www.btc38.com/trade.html?btc38_trade_coin_name=xpm)
+* [Unnamed](https://www.unnamed.exchange/Exchange?market=XPM_BTC)
+* [Freiexchange](https://freiexchange.com/market/XPM/BTC)
+* [C-Patex](https://www.c-patex.com/markets/xpmbtc)
+* [Cryptopia (defunct)](https://www.cryptopia.co.nz/Exchange/?market=XPM_BTC) (in liquidation)
 
 ### Payment Processors
 
