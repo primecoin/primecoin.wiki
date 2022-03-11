@@ -12,7 +12,7 @@
 
 ### Exchanges
 
-* [Southxchange/BTC](https://www.southxchange.com/Market/Book/XPM/BTC)
+* [Southxchange](https://www.southxchange.com/Market/Book/XPM/BTC)
 * [Freiexchange](https://freiexchange.com/market/XPM/BTC)
 * [Unnamed](https://www.unnamed.exchange/Exchange?market=XPM_BTC)
 * [C-Patex](https://www.c-patex.com/markets/xpmbtc)
