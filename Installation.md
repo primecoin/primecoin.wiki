@@ -2,7 +2,7 @@ This is a guide to the downloading, installation, running and mining of Primecoi
 
 ### Downloading & Installation
 
-To download the latest Primecoin client, go to [our SourceForge files](http://sourceforge.net/projects/primecoin/files/) and navigate to the latest (generally "highest") version. Once you are within this folder, do either of the following:
+To download the latest Primecoin client, go to [our SourceForge files](https://bit.ly/3Ixs7jn) and navigate to the latest (generally "highest") version. Once you are within this folder, do either of the following:
 
 1. If you are **Windows**, download the win32 setup executable.
 2. If you are on a **Linux**-based distribution, download the .tar.gz. The Linux version **does** contain 32-bit and 64-bit binaries, as well as the source in the event you wish to compile.
