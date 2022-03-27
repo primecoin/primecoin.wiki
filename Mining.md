@@ -25,6 +25,8 @@ The easiest way to install drivers is probably this:
 # sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install ubuntu-drivers-common -y
+#Issues: https://www.nemotos.net/?p=5061
+sudo apt install alsa-base
 sudo ubuntu-drivers autoinstall
 ```
 
