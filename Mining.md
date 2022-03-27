@@ -1,6 +1,11 @@
 ### Pool Mining with Mad Prime Miner
 
+[Configuration instructions of xpmclient](https://bitcointalk.org/index.php?topic=831708.0)
+
+Mining Pools :
+
 [coinsforall](http://coinsforall.io/#!/coin/XPM)
+
 [xpmforall](http://xpmforall.org/)
 
 ### Pool Mining - Ubuntu 20.04 FocalFossa
