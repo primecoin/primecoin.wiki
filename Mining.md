@@ -1,7 +1,7 @@
 ### Pool Mining with Mad Prime Miner
 
-coinsforall
-xpmforall
+[coinsforall](http://coinsforall.io/#!/coin/XPM)
+[xpmforall](http://xpmforall.org/)
 
 ### Pool Mining - Ubuntu 20.04 FocalFossa
 
