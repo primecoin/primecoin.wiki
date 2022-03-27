@@ -1,4 +1,9 @@
-### Pool Mining with Mad Prime Miner - Ubuntu 20.04 FocalFossa
+### Pool Mining with Mad Prime Miner
+
+coinsforall
+xpmforall
+
+### Pool Mining - Ubuntu 20.04 FocalFossa
 
 Ubuntu 20.04 instructions (verified on nVidia Tesla T4):  
 Ubuntu 18.04 instructions (verified on nVidia Tesla M60):
