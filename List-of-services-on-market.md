@@ -56,8 +56,9 @@
 * [EWMCI matrix](https://api.tipsy.rocks/ewmci) by auscoi
 * [CoinSight](https://cryptocollider.com/coinsight/) by CJ
 
-### Shops and Other Retail Products and Services
+### Games and Other Services
 
+* [Professor Prime](https://www.primeplay.io/game/professor-prime/index.html) by Cryptobeast
 * [CryptoCollider](https://cryptocollider.com/) by CJ
 * [Satoshi Roulette](http://satoshiroulette.com/index2.php?mode=XPM)
 
