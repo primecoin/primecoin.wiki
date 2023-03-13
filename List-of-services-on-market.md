@@ -16,9 +16,6 @@
 * [Freiexchange](https://freiexchange.com/market/XPM/BTC)
 * [Xeggex](https://xeggex.com/market/XPM_BTC)
 * [Unnamed](https://www.unnamed.exchange/Exchange?market=XPM_BTC)
-* [C-Patex](https://www.c-patex.com/markets/xpmbtc)
-* [Bexcrypto mining contract USD/Paypal/Retail](https://www.bexcrypto.com/product/prime-software/) by Benjamin
-* [Cryptopia (defunct)](https://www.cryptopia.co.nz/Exchange/?market=XPM_BTC) (in liquidation)
 
 ### Payment Processors
 
