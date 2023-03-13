@@ -17,15 +17,15 @@
 * [Xeggex](https://xeggex.com/market/XPM_BTC)
 * [Unnamed](https://www.unnamed.exchange/Exchange?market=XPM_BTC)
 
-### Payment Processors
-
-* [Coin Payments](https://coinpayments.net/) by pr0d1gy
-
 ### Mining Pools
 
 * [xpmforall](http://xpmforall.org/)
 * [coinsforall](http://coinsforall.io/#!/coin/XPM)
 * [bexcrypto](https://www.bexcrypto.com/product/prime-software/) mining contract by Benjamin
+
+### Payment Processors
+
+* [Coin Payments](https://coinpayments.net/) by pr0d1gy
 
 ### Wallet Tools and Software
 
