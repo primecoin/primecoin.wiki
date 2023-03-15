@@ -16,7 +16,11 @@
 * [Freiexchange](https://freiexchange.com/market/XPM/BTC) since _JAN 2021_ 
 * [Xeggex](https://xeggex.com/market/XPM_BTC) since _MAR 2023_
 * [Unnamed](https://www.unnamed.exchange/Exchange?market=XPM_BTC) since _APR 2021_
-* _MARKET SUMMARIES_ [coincodex](https://coincodex.com/crypto/primecoin/exchanges/) [coinpaprika](https://coinpaprika.com/coin/xpm-primecoin/#!exchanges) [CoinGecko](https://www.coingecko.com/en/coins/primecoin#markets) [CoinMarketCap](https://coinmarketcap.com/currencies/primecoin/markets/)
+* Market Summaries
+  * [coincodex](https://coincodex.com/crypto/primecoin/exchanges/)
+  * [coinpaprika](https://coinpaprika.com/coin/xpm-primecoin/#!exchanges)
+  * [CoinGecko](https://www.coingecko.com/en/coins/primecoin#markets)
+  * [CoinMarketCap](https://coinmarketcap.com/currencies/primecoin/markets/)
 
 ### Mining Pools
 
