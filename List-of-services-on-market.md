@@ -12,7 +12,7 @@
 
 ### Exchanges
 
-* [Southxchange](https://www.southxchange.com/Market/Book/XPM/BTC) since _OCT 2019_
+* [Southxchange](https://market.southxchange.com/Market/Book/XPM/BTC) since _OCT 2019_
 * [Freiexchange](https://freiexchange.com/market/XPM/BTC) since _JAN 2021_ 
 * [Xeggex](https://xeggex.com/market/XPM_BTC) since _MAR 2023_
 * [Unnamed](https://www.unnamed.exchange/Exchange?market=XPM_BTC) since _APR 2021_
