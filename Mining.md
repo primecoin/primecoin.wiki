@@ -52,7 +52,7 @@ AWS Ubuntu 18.04 instructions (verified on AMD):
 
 AMD Ubuntu 22.04 instructions (verified on AMD ryzen 7 4800u):
 
-```
+```sh
 # Download latest radeon driver for ubuntu 22.04 from https://www.amd.com/en/support/linux-drivers
 sudo dpkg -i amdgpu-install_5.4.50403-1_all.deb # this is the 24FEB2023 version
 sudo amdgpu-install --usecase=workstation,rocm,opencl --opencl=rocr,legacy --vulkan=pro --accept-eula
