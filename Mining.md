@@ -61,7 +61,8 @@ sudo adduser $USER render # add to render group
 
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
 
-### How to Build xpmclient - Ubuntu 18.04 BionicBeaver, Ubuntu 20.04 FocalFossa
+### Solo Mining (WIP developer only)
+## How to Build xpmclient - Ubuntu 18.04 BionicBeaver, Ubuntu 20.04 FocalFossa
 
 This build instruction is based on https://github.com/eXtremal-ik7/xpmclient/tree/master/contrib and has been tested in Ubuntu 18.04 and Ubuntu 20.04. To build xpmclient, you don't need a GPU in your machine.
 
@@ -80,7 +81,7 @@ Sometimes, you need to remove
 ```docker exec $CONTAINER chmod +x /home/user/build/build.sh``` in deploy.sh
 
 
-### How to Build xpmcpuminer - Ubuntu 20.04 FocalFossa
+## How to Build xpmcpuminer - Ubuntu 20.04 FocalFossa
 
 ```sh
 git clone https://github.com/eXtremal-ik7/xpmminer
@@ -139,7 +140,7 @@ To mine via a primecoin mainnet/testnet node:
 CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-password> --wallet <miner-address>
 ```
 
-### How to Build xpmcudaminer - Ubuntu 20.04 FocalFossa
+## How to Build xpmcudaminer - Ubuntu 20.04 FocalFossa
 
 build cuda toolkit
 ```
@@ -169,7 +170,7 @@ DIR=$(dirname "$0")
 LD_LIBRARY_PATH=$DIR/. ./xpmcuda $@
 ```
 
-### How to build xpmclminer - Ubuntu 18.04 Bionic with AMD GPU(Experimental)
+## How to build xpmclminer - Ubuntu 18.04 Bionic with AMD GPU(Experimental)
 
 ```sh
 git clone https://github.com/eXtremal-ik7/xpmminer
