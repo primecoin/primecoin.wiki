@@ -50,7 +50,7 @@ AWS Ubuntu 18.04 instructions (verified on AMD):
 
 [Please follow the article here to install driver.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-amd-driver.html)
 
-AMD Ubuntu 22.04 instructions (verified on AMD ryzen 7 4800u):
+AMD Ubuntu 22.04 JammyJellyfish instructions (verified on AMD ryzen 7 4800u):
 
 ```sh
 # Download latest radeon driver for ubuntu 22.04 from https://www.amd.com/en/support/linux-drivers
