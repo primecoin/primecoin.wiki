@@ -49,6 +49,15 @@ AWS Ubuntu 18.04 instructions (verified on AMD):
 
 [Please follow the article here to install driver.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-amd-driver.html)
 
+AMD Ubuntu 22.04 instructions (verified on AMD ryzen 7 4800u):
+
+```
+# Download latest radeon driver for ubuntu 22.04 from https://www.amd.com/en/support/linux-drivers
+sudo dpkg -i amdgpu-install_5.4.50403-1_all.deb # this is the 24FEB2023 version
+amdgpu-install --usecase=workstation,rocm,opencl --opencl=rocr,legacy --vulkan=pro --accept-eula
+sudo adduser $USER render # add to render group
+# Reboot then clinfo should show the amd gpu
+```
 
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
 
@@ -160,7 +169,7 @@ DIR=$(dirname "$0")
 LD_LIBRARY_PATH=$DIR/. ./xpmcuda $@
 ```
 
-### How to build xpmclminner - Ubuntu 18.04 Bionic with AMD GPU(Experimental)
+### How to build xpmclminer - Ubuntu 18.04 Bionic with AMD GPU(Experimental)
 
 ```sh
 git clone https://github.com/eXtremal-ik7/xpmminer
@@ -191,4 +200,4 @@ cd ./OpenCL
 /usr/bin/c++   -std=c++0x -O3 -DNDEBUG  -rdynamic CMakeFiles/xpmclminer.dir/xpmclminer.cpp.o CMakeFiles/xpmclminer.dir/benchmarks.cpp.o CMakeFiles/xpmclminer.dir/utils.cpp.o  -o xpmclminer ../common/libcommon.a ../blkmaker/libblkmaker.a -lgmp -lgmpxx -lcurl -ljansson -lOpenCL -lncurses -lpthread -lssl -lcrypto
 ```
 Note that the linking problem is fixed because adding **-lssl -lcrypto** to the end.
-Now you can double verify if the minner built successfully by `make` again and the executable `xpmclminer` should be in the directory.
+Now you can double verify if the miner built successfully by `make` again and the executable `xpmclminer` should be in the directory.
