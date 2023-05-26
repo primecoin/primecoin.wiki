@@ -263,11 +263,11 @@ curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "
 
 #### Install dependencies
 ```
-# Boost 1.69
+# Boost 1.60
 nix-env -qaP boost
 nix-env -iA boost169
-# boost <1.70 should be compatible
-export BOOST_INCLUDE_PATH=/nix/store/iljsvbwnd6y9r2cz9zyrrrgk33nfjkx4-boost-1.69.0-dev/include
+# boost <=1.64 should be compatible, >=1.68 not compatible
+export BOOST_INCLUDE_PATH=/nix/store/0zn3zax1mp62d2al0sqphlswzlr5v88r-boost-1.60.0-dev/include
 ```
 
 ```
