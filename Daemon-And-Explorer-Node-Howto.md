@@ -308,6 +308,9 @@ export OPENSSL_LIB_PATH=~/.local/lib
 nix-env -iA nixos.db4
 export BDB_INCLUDE_PATH=/nix/store/fhx8glcbkwys1mvadpp3xx8bbnri7ill-db-4.8.30-dev/include
 export BDB_LIB_PATH=/nix/store/2hl7x7m06qqni73awwmqvw0cggg288kz-db-4.8.30/lib
+export BDB_LIB_PATH=/nix/store/cr8hkp5lgmsf82x6db3zxxv2sm00by5n-db-4.8.30/lib
+# Found two builds on nixos? since there were two patches,
+# can try the alternative build from source to make sure. 
 ```
 
 ```sh
