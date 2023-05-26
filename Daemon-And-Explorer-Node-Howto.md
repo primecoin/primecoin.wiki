@@ -277,10 +277,12 @@ git checkout OpenSSL_1_0_2u
 ./config --prefix=~/.local --openssldir=~/.local/openssl
 make
 make install
+export OPENSSL_INCLUDE_PATH=~/.local/include
 ```
 
 #### build primecoind
 ```
 git clone https://github.com/primecoin/primecoin
 cd primecoin/src
-export OPENSSL_INCLUDE_PATH=~/.local/include
+make primecoind -f makefile.unix
+```
