@@ -291,7 +291,7 @@ export OPENSSL_LIB_PATH=/nix/store/jnj160kffn2vm55vcw35i1dpky0rb0m1-openssl-1.0.
 ```
 
 ```sh
-# Openssl 1.0.2 from github, in case not available from nixos
+# Openssl 1.0.2 from github source (alternative way)
 cd ~/Downloads
 git clone https://github.com/openssl/openssl
 cd openssl
@@ -304,7 +304,14 @@ export OPENSSL_LIB_PATH=~/.local/lib
 ```
 
 ```sh
-# Berkeley DB 4.8
+# Berkeley DB 4.8.30
+nix-env -iA nixos.db4
+export BDB_INCLUDE_PATH=/nix/store/fhx8glcbkwys1mvadpp3xx8bbnri7ill-db-4.8.30-dev/include
+export BDB_LIB_PATH=/nix/store/2hl7x7m06qqni73awwmqvw0cggg288kz-db-4.8.30/lib
+```
+
+```sh
+# Berkeley DB 4.8.30 from oracle source (alternative way)
 cd ~/Downloads
 wget -N http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
 tar zxvf db-4.8.30.NC.tar.gz
