@@ -284,6 +284,14 @@ export BOOST_LIB_PATH=/nix/store/rd73nzv3bxwz9pn9qr9xg3kb7ss3k52x-boost-1.60.0/l
 
 ```sh
 # Openssl 1.0.2
+export NIXPKGS_ALLOW_INSECURE=1
+nix-env -iA openssl_1_0_2 -f https://github.com/NixOS/nixpkgs/archive/d1c3fea7ecbed758168787fe4e4a3157e52bc808.tar.gz
+export OPENSSL_INCLUDE_PATH=/nix/store/zamp51kqhy9n2n8ka8gqx3vnd01ilww9-openssl-1.0.2u-dev/include
+export OPENSSL_LIB_PATH=/nix/store/jnj160kffn2vm55vcw35i1dpky0rb0m1-openssl-1.0.2u/lib
+```
+
+```sh
+# Openssl 1.0.2 from github, in case not available from nixos
 cd ~/Downloads
 git clone https://github.com/openssl/openssl
 cd openssl
