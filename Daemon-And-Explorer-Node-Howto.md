@@ -261,6 +261,19 @@ curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "
 
 ### Build primecoind on NixOS
 
+#### Install toolchain
+```sh
+nix-env -iA gcc
+
+$ gcc --version
+gcc (GCC) 11.3.0
+
+nix-env -iA gnumake
+
+$ make --version
+GNU Make 4.3
+```
+
 #### Install dependencies
 ```sh
 # Boost 1.60
