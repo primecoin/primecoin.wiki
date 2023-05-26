@@ -263,12 +263,10 @@ curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "
 
 #### Install toolchain
 ```sh
-nix-env -iA gcc
+nix-env -iA gcc gnumake
 
 $ gcc --version
 gcc (GCC) 11.3.0
-
-nix-env -iA gnumake
 
 $ make --version
 GNU Make 4.3
