@@ -305,6 +305,7 @@ export OPENSSL_LIB_PATH=~/.local/lib
 
 ```sh
 # Berkeley DB 4.8.30
+# nix-env -iA db4 -f https://github.com/NixOS/nixpkgs/archive/6adf48f53d819a7b6e15672817fa1e78e5f4e84f.tar.gz
 nix-env -iA nixos.db4
 export BDB_INCLUDE_PATH=/nix/store/fhx8glcbkwys1mvadpp3xx8bbnri7ill-db-4.8.30-dev/include
 export BDB_LIB_PATH=/nix/store/2hl7x7m06qqni73awwmqvw0cggg288kz-db-4.8.30/lib
