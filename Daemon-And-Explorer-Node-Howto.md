@@ -259,9 +259,9 @@ curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "
 curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "getaddressbalance", "params": ["{\"addresses\": [\"<address>\"]}"] }' -H 'content-type: text/plain;' http://<ip>:9912
 ```
 
-## Build primecoind on NixOS
+### Build primecoind on NixOS
 
-# openssl installation
+#### openssl installation
 ```
 git clone https://github.com/openssl/openssl
 cd openssl
