@@ -262,7 +262,7 @@ curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "
 ### Build primecoind on NixOS
 
 #### Install dependencies
-```
+```sh
 # Boost 1.60
 nix-env -qaP boost
 nix-env -iA boost169
@@ -271,7 +271,7 @@ export BOOST_INCLUDE_PATH=/nix/store/0zn3zax1mp62d2al0sqphlswzlr5v88r-boost-1.60
 export BOOST_LIB_PATH=/nix/store/rd73nzv3bxwz9pn9qr9xg3kb7ss3k52x-boost-1.60.0/lib
 ```
 
-```
+```sh
 # Openssl 1.0.2
 cd ~/Downloads
 git clone https://github.com/openssl/openssl
@@ -284,7 +284,7 @@ export OPENSSL_INCLUDE_PATH=~/.local/include
 export OPENSSL_LIB_PATH=~/.local/lib
 ```
 
-```
+```sh
 # Berkeley DB 4.8
 cd ~/Downloads
 wget -N http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
@@ -302,8 +302,8 @@ make install
 export BDB_INCLUDE_PATH=~/.local/include
 ```
 
-```
-# zlib
+```sh
+# Zlib
 nix-env -iA zlib
 export ZLIB_LIB_PATH=/nix/store/4xqki8nyafl26w2p71w988djvfmfz4x1-zlib-1.2.13/lib
 ```
@@ -315,5 +315,6 @@ git clone https://github.com/primecoin/primecoin
 cd primecoin/src
 # Patch makefile for zlib
 sed -i "s/\$(OPENSSL_LIB_PATH)/\$(OPENSSL_LIB_PATH) \$(ZLIB_LIB_PATH)/g" makefile.unix
+# Build
 make primecoind -f makefile.unix USE_UPNP=
 ```
