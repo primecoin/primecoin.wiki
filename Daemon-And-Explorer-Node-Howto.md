@@ -261,16 +261,17 @@ curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "
 
 ### Build primecoind on NixOS
 
-#### boost installation
+#### dependencies
 ```
+# Boost 1.69
 nix-env -qaP boost
 nix-env -iA boost169
 # boost <1.70 should be compatible
 export BOOST_INCLUDE_PATH=/nix/store/iljsvbwnd6y9r2cz9zyrrrgk33nfjkx4-boost-1.69.0-dev/include
 ```
 
-#### openssl installation
 ```
+# Openssl 1.0.2
 git clone https://github.com/openssl/openssl
 cd openssl
 git checkout OpenSSL_1_0_2u
@@ -278,6 +279,23 @@ git checkout OpenSSL_1_0_2u
 make
 make install
 export OPENSSL_INCLUDE_PATH=~/.local/include
+```
+
+```
+# Berkeley DB 4.8
+cd ~/Downloads
+wget -N http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
+tar zxvf db-4.8.30.NC.tar.gz
+cd db-4.8.30.NC
+# Patch Berkeley DB 4.8
+sed -i s/__atomic_compare_exchange/__atomic_compare_exchange_db/g dbinc/atomic.h
+sed -i s/atomic_init/atomic_init_db/g dbinc/atomic.h mp/mp_region.c mp/mp_mvcc.c mp/mp_fget.c mutex/mut_method.c mutex/mut_tas.c
+cd build_unix
+mkdir -p build
+BDB_PREFIX=~/.local
+../dist/configure --enable-cxx --prefix=$BDB_PREFIX
+make
+make install
 ```
 
 #### build primecoind
