@@ -321,7 +321,7 @@ export ZLIB_LIB_PATH=/nix/store/4xqki8nyafl26w2p71w988djvfmfz4x1-zlib-1.2.13/lib
 ```
 
 #### Build primecoind
-```
+```sh
 cd ~/Downloads
 git clone https://github.com/primecoin/primecoin
 cd primecoin/src
