@@ -276,7 +276,7 @@ GNU Make 4.3
 ```sh
 # Boost 1.60
 nix-env -qaP boost
-nix-env -iA boost169
+nix-env -iA boost160
 # boost <=1.64 should be compatible, >=1.68 not compatible
 export BOOST_INCLUDE_PATH=/nix/store/0zn3zax1mp62d2al0sqphlswzlr5v88r-boost-1.60.0-dev/include
 export BOOST_LIB_PATH=/nix/store/rd73nzv3bxwz9pn9qr9xg3kb7ss3k52x-boost-1.60.0/lib
