@@ -296,11 +296,12 @@ BDB_PREFIX=~/.local
 ../dist/configure --enable-cxx --prefix=$BDB_PREFIX
 make
 make install
+export BDB_INCLUDE_PATH=~/.local/include
 ```
 
 #### build primecoind
 ```
 git clone https://github.com/primecoin/primecoin
 cd primecoin/src
-make primecoind -f makefile.unix
+make primecoind -f makefile.unix USE_UPNP=
 ```
