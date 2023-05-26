@@ -302,10 +302,18 @@ make install
 export BDB_INCLUDE_PATH=~/.local/include
 ```
 
+```
+# zlib
+nix-env -iA zlib
+export ZLIB_LIB_PATH=/nix/store/4xqki8nyafl26w2p71w988djvfmfz4x1-zlib-1.2.13/lib
+```
+
 #### Build primecoind
 ```
 cd ~/Downloads
 git clone https://github.com/primecoin/primecoin
 cd primecoin/src
+# Patch makefile for zlib
+sed -i "s/\$(OPENSSL_LIB_PATH)/\$(OPENSSL_LIB_PATH) \$(ZLIB_LIB_PATH)/g" makefile.unix
 make primecoind -f makefile.unix USE_UPNP=
 ```
