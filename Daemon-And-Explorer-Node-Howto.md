@@ -261,6 +261,14 @@ curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "
 
 ### Build primecoind on NixOS
 
+#### boost installation
+```
+nix-env -qaP boost
+nix-env -iA boost169
+# boost <1.70 should be compatible
+export BOOST_INCLUDE_PATH=/nix/store/iljsvbwnd6y9r2cz9zyrrrgk33nfjkx4-boost-1.69.0-dev/include
+```
+
 #### openssl installation
 ```
 git clone https://github.com/openssl/openssl
@@ -270,3 +278,9 @@ git checkout OpenSSL_1_0_2u
 make
 make install
 ```
+
+#### build primecoind
+```
+git clone https://github.com/primecoin/primecoin
+cd primecoin/src
+export OPENSSL_INCLUDE_PATH=~/.local/include
