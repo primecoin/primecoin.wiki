@@ -268,6 +268,7 @@ nix-env -qaP boost
 nix-env -iA boost169
 # boost <=1.64 should be compatible, >=1.68 not compatible
 export BOOST_INCLUDE_PATH=/nix/store/0zn3zax1mp62d2al0sqphlswzlr5v88r-boost-1.60.0-dev/include
+export BOOST_LIB_PATH=/nix/store/rd73nzv3bxwz9pn9qr9xg3kb7ss3k52x-boost-1.60.0/lib
 ```
 
 ```
@@ -280,6 +281,7 @@ git checkout OpenSSL_1_0_2u
 make
 make install
 export OPENSSL_INCLUDE_PATH=~/.local/include
+export OPENSSL_LIB_PATH=~/.local/lib
 ```
 
 ```
