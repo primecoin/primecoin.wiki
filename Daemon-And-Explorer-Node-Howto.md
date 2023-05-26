@@ -258,3 +258,15 @@ You can test the jsonrpc http connection e.g.
 curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "searchrawtransactions", "params": ["<address>"] }' -H 'content-type: text/plain;' http://<ip>:9912
 curl --user xpm:<password> --data-binary '{"jsonrpc": "1.0", "id": "curltext", "method": "getaddressbalance", "params": ["{\"addresses\": [\"<address>\"]}"] }' -H 'content-type: text/plain;' http://<ip>:9912
 ```
+
+## Build primecoind on NixOS
+
+# openssl installation
+```
+git clone https://github.com/openssl/openssl
+cd openssl
+git checkout OpenSSL_1_0_2u
+./config --prefix=~/.local --openssldir=~/.local/openssl
+make
+make install
+```
