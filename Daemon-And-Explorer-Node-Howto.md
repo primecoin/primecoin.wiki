@@ -300,6 +300,7 @@ BDB_PREFIX=~/.local
 make
 make install
 export BDB_INCLUDE_PATH=~/.local/include
+export BDB_LIB_PATH=~/.local/lib
 ```
 
 ```sh
