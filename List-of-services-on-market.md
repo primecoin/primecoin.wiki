@@ -62,6 +62,9 @@
 
 ### Games and Other Services
 
+* [Primea](https://github.com/primecoin/primea/wiki)
+* [Valory Go](https://github.com/primecoin/valory/releases/latest)
+* [Cryptomark TwinSeeker](https://github.com/primecoin/cryptomark/releases/latest)
 * [Professor Prime](https://www.primeplay.io/game/professor-prime/index.html) by Cryptobeast
 * [CryptoCollider](https://cryptocollider.com/) by CJ
 * [Satoshi Roulette](http://satoshiroulette.com/index2.php?mode=XPM)
