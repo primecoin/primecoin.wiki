@@ -88,14 +88,15 @@ Sometimes, you need to remove
 git clone https://github.com/primecoin/xpmminer
 cd xpmminer
 # Install dependencies
-sudo apt install build-essential libgmp-dev libjansson-dev libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev
+sudo apt install build-essential cmake libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev
+sudo apt install libgmp-dev libjansson-dev 
 # libssl 3 seems okay with xpmcpuminer
 sudo apt install libssl-dev
 # 18.04 BionicBeaver can install libssl1.0-dev directly
 # Workaround for 20.04 FocalFossa:
-echo "deb http://security.ubuntu.com/ubuntu bionic-security main" | sudo tee -a /etc/apt/sources.list.d/bionic.list
-sudo apt update
-sudo apt install libssl1.0-dev
+# echo "deb http://security.ubuntu.com/ubuntu bionic-security main" | sudo tee -a /etc/apt/sources.list.d/bionic.list
+# sudo apt update
+# sudo apt install libssl1.0-dev
 ```
 
 Then build xpmcpuminer:
