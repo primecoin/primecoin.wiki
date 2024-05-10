@@ -107,11 +107,11 @@ cmake -DCMAKE_BUILD_TYPE=Release -DBUILDOPENCLMINER=OFF -DBUILDCUDAMINER=OFF ../
 make
 ```
 
-To mine via a primecoin mainnet/testnet node:
+Mining with xpmcpuminer (not recommended for mainnet as less efficient compared to GPU mining, good for testnet):
 ```sh
-# Authenticated node RPC
+# Authenticated daemon/node RPC
 CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-password> --wallet <miner-address>
-# Unauthenticated node RPC or solo pool JSONRPC passthrough
+# Unauthenticated daemon/node RPC or solo pool JSONRPC passthrough
 CPU/xpmcpuminer --url <rpc-url> --wallet <miner-address>
 ```
 
