@@ -82,13 +82,15 @@ Sometimes, you need to remove
 ```docker exec $CONTAINER chmod +x /home/user/build/build.sh``` in deploy.sh
 
 
-### How to Build xpmcpuminer - Ubuntu 20.04 FocalFossa
+### How to Build xpmcpuminer - Ubuntu 22.04 Jammy Jellyfish
 
 ```sh
-git clone https://github.com/eXtremal-ik7/xpmminer
+git clone https://github.com/primecoin/xpmminer
 cd xpmminer
 # Install dependencies
-sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev
+sudo apt install build-essential libgmp-dev libjansson-dev libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev
+# libssl 3 seems okay with xpmcpuminer
+sudo apt install libssl-dev
 # 18.04 BionicBeaver can install libssl1.0-dev directly
 # Workaround for 20.04 FocalFossa:
 echo "deb http://security.ubuntu.com/ubuntu bionic-security main" | sudo tee -a /etc/apt/sources.list.d/bionic.list
@@ -96,49 +98,20 @@ sudo apt update
 sudo apt install libssl1.0-dev
 ```
 
-Patch cmake to disable opencl build:
-```
-diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
-index 5b4cc6f..dd373ec 100644
---- a/src/CMakeLists.txt
-+++ b/src/CMakeLists.txt
-@@ -6,12 +6,10 @@ set (CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH}
- 
- find_package(OpenSSL REQUIRED)
- 
--include(FindOpenCL)
- include(FindDependencies)
- include(TestBigEndian)
- include(CheckTypeSize)
- 
--option(DEBUG_MINING_AMD_OPENCL "Print performance counters")
- 
- set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++0x")
- 
-@@ -53,10 +51,8 @@ include_directories(
-   ${CMAKE_SOURCE_DIR}/include
-   ${CMAKE_BINARY_DIR}/include
-   ${CMAKE_SOURCE_DIR}/blkmaker
--  ${OPENCL_INCLUDE_DIRS}
- )
- 
- add_subdirectory(blkmaker)
- add_subdirectory(common)
- add_subdirectory(CPU)
--add_subdirectory(OpenCL)
-```
-
 Then build xpmcpuminer:
 ```sh
 mkdir build
 cd build
-cmake -DCMAKE_BUILD_TYPE=Release ../src
+cmake -DCMAKE_BUILD_TYPE=Release -DBUILDOPENCLMINER=OFF -DBUILDCUDAMINER=OFF ../src
 make
 ```
 
 To mine via a primecoin mainnet/testnet node:
 ```sh
+# Authenticated node RPC
 CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-password> --wallet <miner-address>
+# Unauthenticated node RPC or solo pool JSONRPC passthrough
+CPU/xpmcpuminer --url <rpc-url> --wallet <miner-address>
 ```
 
 ### How to Build xpmcudaminer - Ubuntu 20.04 FocalFossa
