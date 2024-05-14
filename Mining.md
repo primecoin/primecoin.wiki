@@ -82,7 +82,7 @@ Sometimes, you need to remove
 ```docker exec $CONTAINER chmod +x /home/user/build/build.sh``` in deploy.sh
 
 
-### How to Build xpmcpuminer - Ubuntu 22.04 Jammy Jellyfish
+### How to Build xpmcpuminer - Ubuntu 24.04 Noble Numbat, 22.04 Jammy Jellyfish
 
 ```sh
 git clone https://github.com/primecoin/xpmminer
