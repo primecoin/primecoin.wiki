@@ -11,7 +11,7 @@ Mining Pools :
 
 ### Pool Mining - Ubuntu 24.04 Noble Numbat
 
-Ubuntu 24.04 instructions (verified on nVidia GeForce GTX 1060)
+Ubuntu 24.04 instructions (verified on nVidia GeForce GTX 1060):  
 Ubuntu 20.04 instructions (verified on nVidia Tesla T4):  
 Ubuntu 18.04 instructions (verified on nVidia Tesla M60):
 
