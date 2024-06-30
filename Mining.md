@@ -83,11 +83,15 @@ Sometimes, you need to remove
 ```docker exec $CONTAINER chmod +x /home/user/build/build.sh``` in deploy.sh
 
 
-### How to Build xpmcpuminer - Ubuntu 24.04 Noble Numbat, 22.04 Jammy Jellyfish
+### How to Build xpmcpuminer on Ubuntu/NixOS
 
 ```sh
 git clone https://github.com/primecoin/xpmminer
 cd xpmminer
+```
+
+```sh
+# Ubuntu 24.04 Noble Numbat, 22.04 Jammy Jellyfish
 # Install dependencies
 sudo apt install build-essential cmake libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev
 sudo apt install libgmp-dev libjansson-dev 
@@ -98,6 +102,11 @@ sudo apt install libssl-dev
 # echo "deb http://security.ubuntu.com/ubuntu bionic-security main" | sudo tee -a /etc/apt/sources.list.d/bionic.list
 # sudo apt update
 # sudo apt install libssl1.0-dev
+```
+
+```sh
+# NixOS 23.05 Stoat
+nix-shell -p cmake openssl jansson gmp5 curl
 ```
 
 Then build xpmcpuminer:
