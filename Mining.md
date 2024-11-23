@@ -47,6 +47,11 @@ sudo apt install nvidia-cuda-toolkit -y
 nvcc --version
 ```
 
+WSL Ubuntu on Windows (verified on Windows 10 w/ GTX 1060):
+* [Install the latest nVidia Game Ready driver for Windows](https://www.nvidia.com/Download/index.aspx)
+* [Install WSL Ubuntu for Windows](https://learn.microsoft.com/en-us/windows/wsl/install)
+* [Install CUDA for WSL Ubuntu](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=WSL-Ubuntu&target_version=2.0&target_type=deb_network)
+
 AWS Ubuntu 18.04 instructions (verified on AMD):
 
 [Please follow the article here to install driver.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-amd-driver.html)
