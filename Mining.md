@@ -52,11 +52,13 @@ WSL Ubuntu on Windows (verified on Windows 10 w/ GTX 1060):
 * [Install WSL Ubuntu for Windows](https://learn.microsoft.com/en-us/windows/wsl/install)
 * [Install CUDA for WSL Ubuntu](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=WSL-Ubuntu&target_version=2.0&target_type=deb_network)
 
+AMD ROCm Ubuntu native tutorial is [here](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/native-install/ubuntu.html).
+
 AWS Ubuntu 18.04 instructions (verified on AMD):
 
 [Please follow the article here to install driver.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-amd-driver.html)
 
-AMD Ubuntu 22.04 JammyJellyfish instructions (verified on AMD ryzen 7 4800u):
+AMD Ubuntu 22.04 JammyJellyfish instructions (verified on AMD ryzen 7 4800u though xpmclient crashes. Still crashes with ROCm 6.2.4. mixbench opencl works though):
 
 ```sh
 # Download latest radeon driver for ubuntu 22.04 from https://www.amd.com/en/support/linux-drivers
