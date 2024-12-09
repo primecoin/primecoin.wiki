@@ -135,7 +135,7 @@ CPU/xpmcpuminer --url <rpc-url> --wallet <miner-address>
 ### How to Build xpmcudaminer - Ubuntu 20.04 FocalFossa
 
 build cuda toolkit
-```
+```sh
 mkdir depends && cd depends
 DEP=`pwd`
 mkdir toolkit
@@ -152,7 +152,7 @@ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
 ./cuda_11.3.0_465.19.01_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
 ```
 
-```
+```sh
 cd xpmminer
 mkdir build && cd build
 cmake ../src/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEP  -DSTATIC_BUILD=ON -DOpenCL_INCLUDE_DIR=$DEP/toolkit/include -DOpenCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so  -DCUDA_driver_LIBRARY=$DEP/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEP/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEP/toolkit/lib64/libnvrtc.so  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit -DBUILDCUDAMINER=ON
@@ -163,7 +163,7 @@ to run, `cd Cuda`
 2. `mkdir -p xpm/cuda`
 3. `cp ../../src/Cuda/*cu xpm/cuda/`
 4. create run.sh:
-```
+```sh
 #/bin/bash
 DIR=$(dirname "$0")
 LD_LIBRARY_PATH=$DIR/. ./xpmcuda $@
