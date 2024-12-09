@@ -142,7 +142,8 @@ mkdir toolkit
 mkdir samples
 mkdir tmp
 wget https://developer.download.nvidia.com/compute/cuda/11.3.0/local_installers/cuda_11.3.0_465.19.01_linux.run
-cuda_11.3.0_465.19.01_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
+chmod u+x cuda_11.3.0_465.19.01_linux.run
+./cuda_11.3.0_465.19.01_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
 ```
 
 ```
