@@ -155,7 +155,7 @@ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
 ```sh
 cd xpmminer
 mkdir build && cd build
-cmake ../src/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEP  -DSTATIC_BUILD=ON -DOPENCL_INCLUDE_DIR=$DEP/toolkit/include -DOPENCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so  -DCUDA_DRIVER_LIBRARY=$DEP/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEP/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEP/toolkit/lib64/libnvrtc.so  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit -DBUILDCUDAMINER=ON
+cmake ../src/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEP  -DSTATIC_BUILD=ON -DOPENCL_INCLUDE_DIR=$DEP/toolkit/include -DOPENCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so  -DCUDA_DRIVER_LIBRARY=$DEP/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEP/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEP/toolkit/lib64/libnvrtc.so  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit -DBUILDCUDAMINER=ON -DBUILDOPENCLMINER=OFF
 ```
 to run, `cd Cuda`
 
