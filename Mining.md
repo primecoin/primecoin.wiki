@@ -134,7 +134,16 @@ CPU/xpmcpuminer --url <rpc-url> --wallet <miner-address>
 
 ### How to Build xpmcudaminer - Ubuntu 22.04/JammyJellyfish 20.04/FocalFossa
 
-First install dependencies as in the case of cpu miner above. Then:
+First install dependencies as in the case of cpu miner above.
+
+```sh
+# ubuntu 22.04 jammy jellyfish requires gcc10
+sudo apt install gcc-10 g++-10
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
+```
+
+To build cuda miner we need a local installation of cuda toolkit 11.3:
 
 ```sh
 cd xpmminer
@@ -148,10 +157,6 @@ mkdir tmp
 # Download cuda toolkit 11.3
 wget https://developer.download.nvidia.com/compute/cuda/11.3.0/local_installers/cuda_11.3.0_465.19.01_linux.run
 chmod u+x cuda_11.3.0_465.19.01_linux.run
-# ubuntu 22.04 jammy jellyfish requires gcc10
-sudo apt install gcc-10 g++-10
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
 # Install cuda toolkit to local directories
 ./cuda_11.3.0_465.19.01_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
 # Now ready to build
