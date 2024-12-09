@@ -134,8 +134,12 @@ CPU/xpmcpuminer --url <rpc-url> --wallet <miner-address>
 
 ### How to Build xpmcudaminer - Ubuntu 20.04 FocalFossa
 
-build cuda toolkit
+First install dependencies as in the case of cpu miner above. Then:
+
 ```sh
+cd xpmminer
+mkdir build && cd build
+# Do local installation of cuda toolkit
 mkdir depends && cd depends
 DEP=`pwd`
 mkdir toolkit
@@ -150,13 +154,13 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
 sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
 # Install cuda toolkit to local directories
 ./cuda_11.3.0_465.19.01_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
+# Now ready to build
+cd .. # back to build directory
+cmake ../src/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEP  -DSTATIC_BUILD=ON -DOPENCL_INCLUDE_DIR=$DEP/toolkit/include -DOPENCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so  -DCUDA_DRIVER_LIBRARY=$DEP/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEP/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEP/toolkit/lib64/libnvrtc.so  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit -DBUILDCUDAMINER=ON -DBUILDOPENCLMINER=OFF
+make
+# Both cpuminer and cudaminer should have been built.
 ```
 
-```sh
-cd xpmminer
-mkdir build && cd build
-cmake ../src/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEP  -DSTATIC_BUILD=ON -DOPENCL_INCLUDE_DIR=$DEP/toolkit/include -DOPENCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so  -DCUDA_DRIVER_LIBRARY=$DEP/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEP/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEP/toolkit/lib64/libnvrtc.so  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit -DBUILDCUDAMINER=ON -DBUILDOPENCLMINER=OFF
-```
 to run, `cd Cuda`
 
 1. copy `libnvrtc.so.11.2` `libnvrtc-builtins.so.11.2` to running directory
