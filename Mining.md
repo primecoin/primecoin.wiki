@@ -132,12 +132,12 @@ CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-passwo
 CPU/xpmcpuminer --url <rpc-url> --wallet <miner-address>
 ```
 
-### How to Build xpmcudaminer - Ubuntu 22.04/JammyJellyfish 20.04/FocalFossa
+### How to Build xpmcudaminer - Ubuntu 24.04/NobleNumbat 22.04/JammyJellyfish 20.04/FocalFossa
 
 First install dependencies as in the case of cpu miner above.
 
 ```sh
-# ubuntu 22.04 jammy jellyfish requires gcc10
+# ubuntu 22.04+ requires gcc10
 sudo apt install gcc-10 g++-10
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
 sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
