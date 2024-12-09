@@ -132,7 +132,7 @@ CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-passwo
 CPU/xpmcpuminer --url <rpc-url> --wallet <miner-address>
 ```
 
-### How to Build xpmcudaminer - Ubuntu 20.04 FocalFossa
+### How to Build xpmcudaminer - Ubuntu 22.04/JammyJellyfish 20.04/FocalFossa
 
 First install dependencies as in the case of cpu miner above. Then:
 
