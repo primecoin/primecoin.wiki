@@ -144,7 +144,7 @@ mkdir tmp
 # Download cuda toolkit 11.3
 wget https://developer.download.nvidia.com/compute/cuda/11.3.0/local_installers/cuda_11.3.0_465.19.01_linux.run
 chmod u+x cuda_11.3.0_465.19.01_linux.run
-# GCC 10
+# ubuntu 22.04 jammy jellyfish requires gcc10
 sudo apt install gcc-10 g++-10
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
 sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
