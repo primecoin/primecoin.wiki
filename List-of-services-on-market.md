@@ -1,7 +1,7 @@
 ### Wallets
 
-* [Core](https://github.com/primecoin/primecoin/releases)
-* [Gemmer](https://github.com/primecoin/gemmer/releases)
+* [Core - desktop](https://github.com/primecoin/primecoin/releases)
+* [Gemmer - mobile/android](https://github.com/primecoin/gemmer/releases)
 * [Komodo](https://komodoplatform.com/en/wallet/)
 
 ### Mining Software
