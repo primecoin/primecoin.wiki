@@ -1,3 +1,9 @@
+### Wallets
+
+* [Core](https://github.com/primecoin/primecoin/releases)
+* [Gemmer](https://github.com/primecoin/gemmer/releases)
+* [Komodo](https://komodoplatform.com/en/wallet/)
+
 ### Mining Software
 
 * madPrime pool miner [THREAD](https://bitcointalk.org/index.php?topic=831708.0) [SOURCE](https://github.com/eXtremal-ik7/xpmclient)
