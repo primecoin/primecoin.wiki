@@ -193,7 +193,7 @@ LD_LIBRARY_PATH=$DIR/. ./xpmcuda $@
 ### How to build xpmclminer - Ubuntu 18.04 Bionic with AMD GPU(Experimental)
 
 ```sh
-git clone https://github.com/eXtremal-ik7/xpmminer
+git clone https://github.com/primecoin/xpmminer.git
 cd xpmminer
 # Install dependencies
 sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev ocl-icd-opencl-dev libssl-dev
@@ -203,7 +203,7 @@ Fix functional error:
 ```
 vi ./src/OpenCL/utils.cpp 
 ```
-Add `#include <functional>` at the head of the file.
+#Add `#include <functional>` at the head of the file.
 
 
 Then build miner:
@@ -212,7 +212,6 @@ mkdir build
 cd build
 cmake -DCMAKE_BUILD_TYPE=Release ../src
 make
-make install
 ```
 
 And in the end there will be openssl linking problem. It can fixed by execute this command:
