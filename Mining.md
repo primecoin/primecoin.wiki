@@ -70,6 +70,18 @@ sudo adduser $USER render # add to render group
 
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
 
+AMD Ubuntu 24.04 (verified on AMD Ryzen™ 5 PRO 8500GE though xpmclient crashes. Still crashes with ROCm 6.3.3. mixbench opencl works though):
+```sh
+sudo apt update
+sudo apt install "linux-headers-$(uname -r)" "linux-modules-extra-$(uname -r)"
+sudo apt install python3-setuptools python3-wheel
+sudo usermod -a -G render,video $LOGNAME # Add the current user to the render and video groups
+wget https://repo.radeon.com/amdgpu-install/6.3.3/ubuntu/noble/amdgpu-install_6.3.60303-1_all.deb
+sudo apt install ./amdgpu-install_6.3.60303-1_all.deb
+sudo apt update
+sudo apt install amdgpu-dkms rocm
+```
+
 ## Solo Mining (work in progess, for developers only)
 ### How to Build xpmclient - Ubuntu 18.04 BionicBeaver, Ubuntu 20.04 FocalFossa
 
