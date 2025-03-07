@@ -212,6 +212,7 @@ mkdir build
 cd build
 cmake -DCMAKE_BUILD_TYPE=Release ../src
 make
+make install
 ```
 
 And in the end there will be openssl linking problem. It can fixed by execute this command:
