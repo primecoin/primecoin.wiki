@@ -193,7 +193,7 @@ LD_LIBRARY_PATH=$DIR/. ./xpmcuda $@
 ### How to build xpmclminer - Ubuntu 18.04 Bionic with AMD GPU(Experimental)
 
 ```sh
-git clone https://github.com/primecoin/xpmminer.git
+git clone https://github.com/eXtremal-ik7/xpmminer.git
 cd xpmminer
 # Install dependencies
 sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev ocl-icd-opencl-dev libssl-dev
@@ -222,3 +222,20 @@ cd ./OpenCL
 ```
 Note that the linking problem is fixed because adding **-lssl -lcrypto** to the end.
 Now you can double verify if the miner built successfully by `make` again and the executable `xpmclminer` should be in the directory.
+
+### How to build xpmclminer - Ubuntu 24.04 Bionic with AMD GPU(Experimental)
+
+```sh
+git clone https://github.com/primecoin/xpmminer.git
+cd xpmminer
+# Install dependencies
+sudo apt install libgmp-dev libjansson-dev libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev ocl-icd-opencl-dev libssl-dev
+```
+
+Then build miner:
+```sh
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release ../src
+make
+```
