@@ -80,6 +80,7 @@ wget https://repo.radeon.com/amdgpu-install/6.3.3/ubuntu/noble/amdgpu-install_6.
 sudo apt install ./amdgpu-install_6.3.60303-1_all.deb
 sudo apt update
 sudo apt install amdgpu-dkms rocm
+# To apply all settings, reboot your system
 ```
 
 ## Solo Mining (work in progess, for developers only)
