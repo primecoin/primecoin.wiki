@@ -352,7 +352,7 @@ make primecoind -f makefile.unix USE_UPNP=
 
 ## Build the branch primecoin-0.16.3 in Ubuntu24.04
 
-### Install dependencies - Ubuntu 20.04/FocalFossa
+### Install dependencies - Ubuntu 24.04
 
 ```sh
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3
@@ -392,6 +392,7 @@ export BOOST_INCLUDE_PATH=/usr/local/include
 ```
 
 ```sh
+# Openssl 1.0.2
 wget https://github.com/openssl/openssl/releases/download/OpenSSL_1_0_2u/openssl-1.0.2u.tar.gz
 tar xzvf openssl-1.0.2u.tar.gz
 cd openssl-1.0.2u
