@@ -33,7 +33,7 @@ sudo make install
 ```sh
 # Boost < 1.70 - FocalFossa has boost 1.71 which is incompatible
 cd ~/Downloads
-wget https://boostorg.jfrog.io/artifactory/main/release/1.64.0/source/boost_1_64_0.tar.gz
+wget https://cyfuture.dl.sourceforge.net/project/boost/boost/1.64.0/boost_1_64_0.tar.gz
 tar zxvf boost_1_64_0.tar.gz
 cd boost_1_64_0
 ./bootstrap.sh --prefix=/usr/local
@@ -380,7 +380,7 @@ sudo make install
 ```sh
 # Boost < 1.70 - FocalFossa has boost 1.71 which is incompatible
 cd ~/Downloads
-wget https://boostorg.jfrog.io/artifactory/main/release/1.64.0/source/boost_1_64_0.tar.gz
+wget https://cyfuture.dl.sourceforge.net/project/boost/boost/1.64.0/boost_1_64_0.tar.gz
 tar zxvf boost_1_64_0.tar.gz
 cd boost_1_64_0
 ./bootstrap.sh --prefix=/usr/local
