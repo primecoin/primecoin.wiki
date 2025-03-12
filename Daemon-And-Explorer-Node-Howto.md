@@ -349,3 +349,76 @@ sed -i "s/\$(OPENSSL_LIB_PATH)/\$(OPENSSL_LIB_PATH) \$(ZLIB_LIB_PATH)/g" makefil
 # Build
 make primecoind -f makefile.unix USE_UPNP=
 ```
+
+## Build the branch primecoin-0.16.3 in Ubuntu24.04
+
+### Install dependencies - Ubuntu 20.04/FocalFossa
+
+```sh
+sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3
+sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev
+sudo apt-get install libboost-all-dev
+```
+
+```sh
+# Berkeley DB 4.8
+cd ~/Downloads
+wget -N http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
+tar zxvf db-4.8.30.NC.tar.gz
+cd db-4.8.30.NC
+# Patch Berkeley DB 4.8
+sed -i s/__atomic_compare_exchange/__atomic_compare_exchange_db/g dbinc/atomic.h
+sed -i s/atomic_init/atomic_init_db/g dbinc/atomic.h mp/mp_region.c mp/mp_mvcc.c mp/mp_fget.c mutex/mut_method.c mutex/mut_tas.c
+cd build_unix
+mkdir -p build
+BDB_PREFIX=/usr/local
+../dist/configure --enable-cxx --prefix=$BDB_PREFIX
+make
+sudo make install
+```
+
+```sh
+# Boost < 1.70 - FocalFossa has boost 1.71 which is incompatible
+cd ~/Downloads
+wget https://boostorg.jfrog.io/artifactory/main/release/1.64.0/source/boost_1_64_0.tar.gz
+tar zxvf boost_1_64_0.tar.gz
+cd boost_1_64_0
+./bootstrap.sh --prefix=/usr/local
+./b2
+sudo ./b2 install
+# Remember to set BOOST_INCLUDE_PATH and BOOST_LIB_PATH before making primecoind
+export BOOST_LIB_PATH=/usr/local/lib
+export BOOST_INCLUDE_PATH=/usr/local/include
+```
+
+```sh
+wget https://github.com/openssl/openssl/releases/download/OpenSSL_1_0_2u/openssl-1.0.2u.tar.gz
+tar xzvf openssl-1.0.2u.tar.gz
+cd openssl-1.0.2u
+sudo ./config --prefix=/usr/local/ssl --openssldir=/usr/local/ssl shared zlib
+sudo make
+sudo make test
+sudo make install_sw
+export PATH=/usr/local/ssl/bin:$PATH
+export LD_LIBRARY_PATH=/usr/local/ssl/lib:/usr/local/src/openssl-1.0.2u:$LD_LIBRARY_PATH
+export OPENSSL_CONF=/usr/local/ssl/lib/openssl.cnf
+```
+
+#### To build
+After successfully installing all dependencies:
+
+```sh
+git clone -b primecoin-0.16.3 https://github.com/primecoin/primecoin.git
+cd primecoin
+
+ ./autogen.sh LDFLAGS="-L$BOOST_LIB_PATH -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib"              CPPFLAGS="-I/usr/local/ssl/include -I$BOOST_INCLUDE_PATH"
+ 
+ ./configure CXXFLAGS="-I$BOOST_INCLUDE_PATH -I/usr/local/ssl/include"             LDFLAGS="-L$BOOST_LIB_PATH -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib"             CPPFLAGS="-I/usr/local/ssl/include"
+ 
+ make
+ 
+ #Create a soft connection to resolve the problem that libcrypto.so.1.0.0 cannot be found
+ 
+sudo ln -s /usr/local/ssl/lib/libcrypto.so.1.0.0 /usr/lib/x86_64-linux-gnu/libcrypto.so.1.0.0
+
+```
