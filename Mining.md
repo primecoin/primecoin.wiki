@@ -239,4 +239,5 @@ mkdir build
 cd build
 cmake -DCMAKE_BUILD_TYPE=Release ../src
 make
+#To bypass optimization issues, run the miner with the --disable-opt flag:
 ```
