@@ -393,6 +393,7 @@ export BOOST_INCLUDE_PATH=/usr/local/include
 
 ```sh
 # Openssl 1.0.2
+cd /usr/local/src/
 wget https://github.com/openssl/openssl/releases/download/OpenSSL_1_0_2u/openssl-1.0.2u.tar.gz
 tar xzvf openssl-1.0.2u.tar.gz
 cd openssl-1.0.2u
