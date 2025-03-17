@@ -407,10 +407,10 @@ export OPENSSL_CONF=/usr/local/ssl/lib/openssl.cnf
 ```
 
 #### To build
-#Pay attention to using gcc 10
 After successfully installing all dependencies:
 
 ```sh
+#Pay attention to using gcc 10
 git clone -b primecoin-0.16.3 https://github.com/primecoin/primecoin.git
 cd primecoin
 
