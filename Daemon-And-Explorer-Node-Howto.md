@@ -407,6 +407,7 @@ export OPENSSL_CONF=/usr/local/ssl/lib/openssl.cnf
 ```
 
 #### To build
+#Pay attention to using gcc 10
 After successfully installing all dependencies:
 
 ```sh
