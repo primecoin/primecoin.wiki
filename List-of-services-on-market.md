@@ -20,8 +20,9 @@
 
 * [Freiexchange](https://freiexchange.com/market/XPM/BTC) since _JAN 2021_ 
 * [Xeggex](https://xeggex.com/market/XPM_BTC) since _MAR 2023_
-* [Unnamed](https://www.unnamed.exchange/Exchange?market=XPM_BTC) since _APR 2021_
+* [XRedX](https://www.xredx.org/market/xpmbtc) since _MAR 2025_
 * [DogeCash](https://dogecash.net/) since _MAY 2024_
+* [Unnamed](https://www.unnamed.exchange/Exchange?market=XPM_BTC) _discontinued _APR 2021 - SEP 2023_
 * [Southxchange](https://market.southxchange.com/Market/Book/XPM/BTC) _discontinued OCT 2019 - JAN 2024_
 * Market Summaries
   * [coincodex](https://coincodex.com/crypto/primecoin/exchanges/)
