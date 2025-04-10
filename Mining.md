@@ -241,3 +241,49 @@ cmake -DCMAKE_BUILD_TYPE=Release ../src
 make
 #To bypass optimization issues, run the miner with the --disable-opt flag:
 ```
+
+### Building xpmclient (AMD OpenCL Version) on Ubuntu 20.04
+
+```sh
+# protobuf-3.6.1 
+ wget https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/protobuf-all-3.6.1.tar.gz
+tar -xzvf protobuf-all-3.6.1.tar.gz 
+cd protobuf-3.6.1/
+./configure --prefix=/usr/local/
+sudo make
+sudo make install
+```
+
+```sh
+# CLRX
+git clone https://github.com/CLRX/CLRX-mirror.git
+cd CLRX-mirror/
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux
+make
+make install
+```
+
+install ZeroMQ:
+```sh
+sudo apt-get update
+sudo apt-get install libzmq3-dev
+```
+
+Then build xpmclient:
+```sh
+git clone https://github.com/eXtremal-ik7/xpmclient.git
+cd xpmclient
+mkdir build && cd build
+cmake ../src \
+  -DCMAKE_BUILD_TYPE=Release \
+  -DSTATIC_BUILD=ON \
+  -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux \
+  -DCLRX_INCLUDE_DIRECTORY=$HOME/install/x86_64-Linux/include \
+  -DCLRX_CONFIG_INCLUDE_DIRECTORY=$HOME/install/x86_64-Linux/include \
+  -DCLRX_AMDASM_LIBRARY=$HOME/install/x86_64-Linux/lib64/libCLRXAmdAsm.a \
+  -DCLRX_AMDBIN_LIBRARY=$HOME/install/x86_64-Linux/lib64/libCLRXAmdBin.a \
+  -DCLRX_UTILS_LIBRARY=$HOME/install/x86_64-Linux/lib64/libCLRXUtils.a \
+  -DOpenCL_LIBRARY=/usr/lib/x86_64-linux-gnu/libOpenCL.so
+make -j$(nproc)
+```
