@@ -245,6 +245,15 @@ make
 ### Building xpmclient (AMD OpenCL Version) on Ubuntu 20.04
 
 ```sh
+#Switch to gcc10
+sudo apt install gcc-10 g++-10
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
+sudo update-alternatives --config gcc
+sudo update-alternatives --config g++
+```
+
+```sh
 # protobuf-3.6.1 
  wget https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/protobuf-all-3.6.1.tar.gz
 tar -xzvf protobuf-all-3.6.1.tar.gz 
@@ -272,7 +281,7 @@ sudo apt-get install libzmq3-dev
 
 Then build xpmclient:
 ```sh
-git clone https://github.com/eXtremal-ik7/xpmclient.git
+git clone https://github.com/primecoin/xpmclient.git
 cd xpmclient
 mkdir build && cd build
 cmake ../src \
