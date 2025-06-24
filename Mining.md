@@ -5,7 +5,7 @@
 
 Mining Pools :
 
-[coinsforall](http://coinsforall.io/#!/coin/XPM)
+[coinsforall](http://coinsforall.io/new/)
 
 [xpmforall](http://xpmforall.org/)
 
