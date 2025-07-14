@@ -296,3 +296,80 @@ cmake ../src \
   -DOpenCL_LIBRARY=/usr/lib/x86_64-linux-gnu/libOpenCL.so
 make -j$(nproc)
 ```
+
+### Building xpmclient (CUDA Version) on Ubuntu 24.04
+
+```sh
+#Switch to gcc10
+sudo apt install gcc-10 g++-10
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
+sudo update-alternatives --config gcc
+sudo update-alternatives --config g++
+```
+
+```sh
+# protobuf-3.6.1 
+ wget https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/protobuf-all-3.6.1.tar.gz
+tar -xzvf protobuf-all-3.6.1.tar.gz 
+cd protobuf-3.6.1/
+./configure --prefix=/usr/local/
+sudo make
+sudo make install
+```
+
+```sh
+# CLRX
+git clone https://github.com/CLRX/CLRX-mirror.git
+cd CLRX-mirror/
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux
+#If an error occurs
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux -DNO_CLWRAPPER=ON 
+make
+make install
+```
+
+install ZeroMQ:
+```sh
+sudo apt-get update
+sudo apt-get install libzmq3-dev
+```
+
+```sh
+# install CUDA
+mkdir cuda11.8 && cd cuda11.8
+DEP=`pwd`
+mkdir toolkit
+mkdir samples
+mkdir tmp
+wget https://developer.download.nvidia.com/compute/cuda/11.8.0/local_installers/cuda_11.8.0_520.61.05_linux.run
+chmod u+x cuda_11.8.0_520.61.05_linux.run
+./cuda_11.8.0_520.61.05_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
+```
+
+Then build xpmclient:
+```sh
+cmake ../src \
+  -DCMAKE_BUILD_TYPE=Release \
+  -DSTATIC_BUILD=ON \
+  -DCMAKE_BUILD_TYPE=Debug \
+  -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux \
+  -DOpenCL_INCLUDE_DIR=$DEP/toolkit/include \
+  -DOpenCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so \
+  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit
+
+make xpmclientnv
+ mkdir -p xpm/cuda
+ cp ../src/xpm/cuda/*.cu xpm/cuda
+ cp ~/cuda11.8/toolkit/lib64/libnvrtc.so.11.8.89 ./
+ cp ~/cuda11.8/toolkit/lib64/libnvrtc-builtins.so.11.8.* ./
+ mv libnvrtc.so.11.8.89 libnvrtc.so.11.2
+
+ echo "#/bin/bash" > run
+ echo "DIR=\$(dirname \"\$0\")" >> run
+ echo "LD_LIBRARY_PATH=\$DIR/. ./xpmclientnv \$@" >> run
+ chmod +x run 
+```
+
+
