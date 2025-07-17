@@ -401,9 +401,6 @@ sudo ./config --prefix=/usr/local/ssl --openssldir=/usr/local/ssl shared zlib
 sudo make
 sudo make test
 sudo make install_sw
-export PATH=/usr/local/ssl/bin:$PATH
-export LD_LIBRARY_PATH=/usr/local/ssl/lib:/usr/local/src/openssl-1.0.2u:$LD_LIBRARY_PATH
-export OPENSSL_CONF=/usr/local/ssl/lib/openssl.cnf
 ```
 
 #### To build
@@ -414,7 +411,7 @@ After successfully installing all dependencies:
 git clone -b primecoin-0.16.3 https://github.com/primecoin/primecoin.git
 cd primecoin
 
- ./autogen.sh LDFLAGS="-L$BOOST_LIB_PATH -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib"              CPPFLAGS="-I/usr/local/ssl/include -I$BOOST_INCLUDE_PATH"
+ ./autogen.sh 
  
  ./configure CXXFLAGS="-I$BOOST_INCLUDE_PATH -I/usr/local/ssl/include"             LDFLAGS="-L$BOOST_LIB_PATH -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib"             CPPFLAGS="-I/usr/local/ssl/include"
  
