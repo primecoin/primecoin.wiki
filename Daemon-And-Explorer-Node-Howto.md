@@ -423,7 +423,8 @@ sudo ln -s /usr/local/ssl/lib/libcrypto.so.1.0.0 /usr/lib/x86_64-linux-gnu/libcr
 
 ```
 
-##Notes on getting gitian builds up and running using Docker:
+
+## Notes on getting gitian builds up and running using Docker:
 
 These instructions distilled from:
   https://docs.docker.com/install/linux/docker-ce/ubuntu/
