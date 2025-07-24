@@ -460,6 +460,7 @@ index a0967ad..a636485 100755
    6, sudo apt-get install apt-cacher-ng
 6. Create VM (run from gitian-builder root directory): bin/make-base-vm --suite trusty --arch amd64 --docker
 7. Build primecoin (run from root build directory): primecoin/contrib/gitian-build.sh --build -c -j 8 -m 11000 eXtremal primecoin-0.16.3
-   Where is:
+   
+Where is:
    -j N: Parallel build using N threads
    -m M: Memory limit in megabytes
