@@ -244,6 +244,8 @@ make
 ### Building xpmclient (AMD OpenCL Version) on Ubuntu 20.04
 
 ```sh
+sudo apt update
+sudo apt install -y build-essential cmake pkg-config ocl-icd-opencl-dev opencl-headers libgmp-dev libjansson-dev libcurl4-openssl-dev libssl-dev
 #Switch to gcc10
 sudo apt install gcc-10 g++-10
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
