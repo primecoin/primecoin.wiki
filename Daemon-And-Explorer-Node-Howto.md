@@ -430,7 +430,7 @@ cd primecoin
 
  ./autogen.sh 
  
- ./configure CXXFLAGS="-I$BOOST_INCLUDE_PATH -I/usr/local/ssl/include"             LDFLAGS="-L$BOOST_LIB_PATH -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib"             CPPFLAGS="-I/usr/local/ssl/include --with-gui=qt5"
+ ./configure CXXFLAGS="-I$BOOST_INCLUDE_PATH -I/usr/local/ssl/include"             LDFLAGS="-L$BOOST_LIB_PATH -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib"             CPPFLAGS="-I/usr/local/ssl/include" --with-gui=qt5
 
 make -j$(nproc)
 ```
