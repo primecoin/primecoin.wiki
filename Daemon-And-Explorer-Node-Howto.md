@@ -422,7 +422,18 @@ cd primecoin
 sudo ln -s /usr/local/ssl/lib/libcrypto.so.1.0.0 /usr/lib/x86_64-linux-gnu/libcrypto.so.1.0.0
 
 ```
+#### build qt
+```sh
+sudo apt install -y qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools libqt5gui5t64 libqt5core5t64 libqt5dbus5t64 qttools5-dev qttools5-dev-tools libqt5network5t64 libqt5widgets5t64 libqt5test5t64
 
+cd primecoin
+
+ ./autogen.sh 
+ 
+ ./configure CXXFLAGS="-I$BOOST_INCLUDE_PATH -I/usr/local/ssl/include"             LDFLAGS="-L$BOOST_LIB_PATH -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib"             CPPFLAGS="-I/usr/local/ssl/include --with-gui=qt5"
+
+make -j$(nproc)
+```
 
 ## Notes on getting gitian builds up and running using Docker:
 
