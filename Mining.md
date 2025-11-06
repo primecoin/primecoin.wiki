@@ -249,6 +249,12 @@ make
 ```
 
 ### Building xpmclient (AMD OpenCL Version) on Ubuntu 24.04
+# 1. Install AMD GPU Driver
+
+Before building, make sure you have installed the AMD GPU driver.  
+You can follow the instructions here:  
+👉 [AMD GPU Driver Installation (Ubuntu 24.04)](https://github.com/primecoin/primecoin/wiki/Mining#amd-gpu-driver-installation-ubuntu-2404)
+
 
 ```sh
 sudo apt update
