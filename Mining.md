@@ -241,43 +241,90 @@ make
 #To bypass optimization issues, run the miner with the --disable-opt flag:
 ```
 
-### Building xpmclient (AMD OpenCL Version) on Ubuntu 20.04
+### Building xpmclient (AMD OpenCL Version) on Ubuntu 24.04
 
 ```sh
 sudo apt update
-sudo apt install -y build-essential cmake pkg-config ocl-icd-opencl-dev opencl-headers libgmp-dev libjansson-dev libcurl4-openssl-dev libssl-dev
-#Switch to gcc10
-sudo apt install gcc-10 g++-10
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
-sudo update-alternatives --config gcc
-sudo update-alternatives --config g++
-```
-
-```sh
-# protobuf-3.6.1 
- wget https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/protobuf-all-3.6.1.tar.gz
-tar -xzvf protobuf-all-3.6.1.tar.gz 
-cd protobuf-3.6.1/
-./configure --prefix=/usr/local/
-sudo make
-sudo make install
+sudo apt-get install libzmq3-dev
+sudo apt install -y protobuf-compiler libprotobuf-dev libcurl4-openssl-dev libgmp-dev libgmpxx4ldbl libjansson-dev ocl-icd-opencl-dev libssl-dev
 ```
 
 ```sh
 # CLRX
+cd $HOME
 git clone https://github.com/CLRX/CLRX-mirror.git
 cd CLRX-mirror/
+#Apply patch
+git apply clrx_compatibility_fix.patch
 mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux
-make
-make install
+cmake .. CMAKE_BUILD_TYPE=Release
+make -j$(nproc)
 ```
 
-install ZeroMQ:
+clrx_compatibility_fix.patch
 ```sh
-sudo apt-get update
-sudo apt-get install libzmq3-dev
+diff --git a/clwrapper/CLWrapper.h b/clwrapper/CLWrapper.h
+index 5d0eff90..b696e70b 100644
+--- a/clwrapper/CLWrapper.h
++++ b/clwrapper/CLWrapper.h
+@@ -1,3 +1,4 @@
++#include "cl_fix_compat.h"
+ /*
+  *  CLRadeonExtender - Unofficial OpenCL Radeon Extensions Library
+  *  Copyright (C) 2014-2018 Mateusz Szpakowski
+diff --git a/clwrapper/DispatchStruct.h b/clwrapper/DispatchStruct.h
+index 83a6c13f..21e59d23 100644
+--- a/clwrapper/DispatchStruct.h
++++ b/clwrapper/DispatchStruct.h
+@@ -1,3 +1,4 @@
++#include "cl_fix_compat.h"
+ /*
+  *  CLRadeonExtender - Unofficial OpenCL Radeon Extensions Library
+  *  Copyright (C) 2014-2018 Mateusz Szpakowski
+diff --git a/clwrapper/cl_fix_compat.h b/clwrapper/cl_fix_compat.h
+new file mode 100644
+index 00000000..b609a8cf
+--- /dev/null
++++ b/clwrapper/cl_fix_compat.h
+@@ -0,0 +1,38 @@
++#ifndef CLRX_CL_FIX_COMPAT_H
++#define CLRX_CL_FIX_COMPAT_H
++
++// ---- Compatibility shim for OpenCL 3.x headers ----
++// Adds missing macros from OpenCL 1.1/1.2 era that CLRX requires
++
++#ifndef CL_EXT_SUFFIX__VERSION_1_0_DEPRECATED
++#define CL_EXT_SUFFIX__VERSION_1_0_DEPRECATED
++#endif
++#ifndef CL_EXT_SUFFIX__VERSION_1_1_DEPRECATED
++#define CL_EXT_SUFFIX__VERSION_1_1_DEPRECATED
++#endif
++#ifndef CL_EXT_SUFFIX__VERSION_1_1
++#define CL_EXT_SUFFIX__VERSION_1_1
++#endif
++#ifndef CL_EXT_SUFFIX__VERSION_1_2
++#define CL_EXT_SUFFIX__VERSION_1_2
++#endif
++#ifndef CL_EXT_PREFIX__VERSION_1_0_DEPRECATED
++#define CL_EXT_PREFIX__VERSION_1_0_DEPRECATED
++#endif
++#ifndef CL_EXT_PREFIX__VERSION_1_1_DEPRECATED
++#define CL_EXT_PREFIX__VERSION_1_1_DEPRECATED
++#endif
++#ifndef CL_API_SUFFIX__VERSION_1_1
++#define CL_API_SUFFIX__VERSION_1_1
++#endif
++#ifndef CL_API_SUFFIX__VERSION_1_2
++#define CL_API_SUFFIX__VERSION_1_2
++#endif
++#ifndef CL_API_PREFIX__VERSION_1_1_DEPRECATED
++#define CL_API_PREFIX__VERSION_1_1_DEPRECATED
++#endif
++#ifndef CL_TARGET_OPENCL_VERSION
++#define CL_TARGET_OPENCL_VERSION 120
++#endif
++
++#endif // CLRX_CL_FIX_COMPAT_H
 ```
 
 Then build xpmclient:
@@ -285,92 +332,30 @@ Then build xpmclient:
 git clone https://github.com/primecoin/xpmclient.git
 cd xpmclient
 mkdir build && cd build
-cmake ../src \
-  -DCMAKE_BUILD_TYPE=Release \
-  -DSTATIC_BUILD=ON \
-  -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux \
-  -DCLRX_INCLUDE_DIRECTORY=$HOME/install/x86_64-Linux/include \
-  -DCLRX_CONFIG_INCLUDE_DIRECTORY=$HOME/install/x86_64-Linux/include \
-  -DCLRX_AMDASM_LIBRARY=$HOME/install/x86_64-Linux/lib64/libCLRXAmdAsm.a \
-  -DCLRX_AMDBIN_LIBRARY=$HOME/install/x86_64-Linux/lib64/libCLRXAmdBin.a \
-  -DCLRX_UTILS_LIBRARY=$HOME/install/x86_64-Linux/lib64/libCLRXUtils.a \
-  -DOpenCL_LIBRARY=/usr/lib/x86_64-linux-gnu/libOpenCL.so
+cmake ../src -DCMAKE_BUILD_TYPE=Release
 make -j$(nproc)
 ```
 
 ### Building xpmclient (CUDA Version) on Ubuntu 24.04
 
 ```sh
-#Switch to gcc10
-sudo apt install gcc-10 g++-10
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
-sudo update-alternatives --config gcc
-sudo update-alternatives --config g++
-```
-
-```sh
-# protobuf-3.6.1 
- wget https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/protobuf-all-3.6.1.tar.gz
-tar -xzvf protobuf-all-3.6.1.tar.gz 
-cd protobuf-3.6.1/
-./configure --prefix=/usr/local/
-sudo make
-sudo make install
-```
-
-```sh
-# CLRX
-git clone https://github.com/CLRX/CLRX-mirror.git
-cd CLRX-mirror/
-mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux
-#If an error occurs
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux -DNO_CLWRAPPER=ON 
-make
-make install
-```
-
-install ZeroMQ:
-```sh
-sudo apt-get update
+sudo apt update
 sudo apt-get install libzmq3-dev
+sudo apt install -y protobuf-compiler libprotobuf-dev libcurl4-openssl-dev libgmp-dev libgmpxx4ldbl libjansson-dev ocl-icd-opencl-dev libssl-dev
 ```
 
 ```sh
 # install CUDA
-mkdir cuda11.8 && cd cuda11.8
-DEP=`pwd`
-mkdir toolkit
-mkdir samples
-mkdir tmp
-wget https://developer.download.nvidia.com/compute/cuda/11.8.0/local_installers/cuda_11.8.0_520.61.05_linux.run
-chmod u+x cuda_11.8.0_520.61.05_linux.run
-./cuda_11.8.0_520.61.05_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
+sudo apt install nvidia-cuda-toolkit
 ```
 
 Then build xpmclient:
 ```sh
-cmake ../src \
-  -DCMAKE_BUILD_TYPE=Release \
-  -DSTATIC_BUILD=ON \
-  -DCMAKE_BUILD_TYPE=Debug \
-  -DCMAKE_INSTALL_PREFIX=$HOME/install/x86_64-Linux \
-  -DOpenCL_INCLUDE_DIR=$DEP/toolkit/include \
-  -DOpenCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so \
-  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit
-
-make xpmclientnv
- mkdir -p xpm/cuda
- cp ../src/xpm/cuda/*.cu xpm/cuda
- cp ~/cuda11.8/toolkit/lib64/libnvrtc.so.11.8.89 ./
- cp ~/cuda11.8/toolkit/lib64/libnvrtc-builtins.so.11.8.* ./
- mv libnvrtc.so.11.8.89 libnvrtc.so.11.2
-
- echo "#/bin/bash" > run
- echo "DIR=\$(dirname \"\$0\")" >> run
- echo "LD_LIBRARY_PATH=\$DIR/. ./xpmclientnv \$@" >> run
- chmod +x run 
+git clone https://github.com/primecoin/xpmclient.git
+cd xpmclient
+mkdir build && cd build
+cmake ../src -DCMAKE_BUILD_TYPE=Release
+make -j$(nproc)
 ```
 
 
