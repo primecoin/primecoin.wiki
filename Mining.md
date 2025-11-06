@@ -343,6 +343,24 @@ cmake ../src -DCMAKE_BUILD_TYPE=Release
 make -j$(nproc)
 ```
 
+to run,xpmclient
+```sh
+# 1. Edit the configuration file (config.txt)
+# Set the mining mode: "solo" for solo mining, "pool" for pool mining
+mode = "solo";
+
+# 2. Configure the RPC connection (for solo mode)
+rpcurl  = "127.0.0.1:9912";  # Replace with your node RPC URL
+rpcuser = "your_rpc_username";  # Set in ~/.primecoin/primecoin.conf
+rpcpass = "your_rpc_password";  # Set in ~/.primecoin/primecoin.conf
+
+# 3. Set your wallet address (for rewards)
+wallet  = "your_wallet_address";
+
+# 4. Run xpmclient
+./xpmclient
+```
+
 ### Building xpmclient (CUDA Version) on Ubuntu 24.04
 
 ```sh
@@ -365,4 +383,21 @@ cmake ../src -DCMAKE_BUILD_TYPE=Release
 make -j$(nproc)
 ```
 
+to run,xpmclientnv
+```sh
+# 1. Edit the configuration file (config.txt)
+# Set the mining mode: "solo" for solo mining, "pool" for pool mining
+mode = "solo";
+
+# 2. Configure the RPC connection (for solo mode)
+rpcurl  = "127.0.0.1:9912";  # Replace with your node RPC URL
+rpcuser = "your_rpc_username";  # Set in ~/.primecoin/primecoin.conf
+rpcpass = "your_rpc_password";  # Set in ~/.primecoin/primecoin.conf
+
+# 3. Set your wallet address (for rewards)
+wallet  = "your_wallet_address";
+
+# 4. Run xpmclientnv
+./xpmclientnv
+```
 
