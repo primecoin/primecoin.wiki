@@ -70,7 +70,7 @@ sudo adduser $USER render # add to render group
 
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
 
-###AMD GPU Driver Installation (Ubuntu 24.04):
+### AMD GPU Driver Installation (Ubuntu 24.04):
 ```sh
 # Visit the official AMD Linux driver download page:
 # https://www.amd.com/zh-cn/support/download/linux-drivers.html#linux-for-radeon
