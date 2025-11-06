@@ -70,16 +70,23 @@ sudo adduser $USER render # add to render group
 
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
 
-AMD Ubuntu 24.04 (verified on AMD Ryzen™ 5 PRO 8500GE though xpmclient crashes. Still crashes with ROCm 6.4.3. mixbench opencl works though):
+AMD GPU Driver Installation (Ubuntu 24.04):
 ```sh
-wget https://repo.radeon.com/amdgpu-install/6.4.3/ubuntu/noble/amdgpu-install_6.4.60403-1_all.deb
-sudo apt install ./amdgpu-install_6.4.60403-1_all.deb
+# Visit the official AMD Linux driver download page:
+# https://www.amd.com/zh-cn/support/download/linux-drivers.html#linux-for-radeon
+
+# Download the appropriate driver package for your GPU and Ubuntu 24.04
+wget <your_download_link_from_AMD_site>
+# Install the amdgpu-install tool
+sudo apt install ./amdgpu-install_*.deb
+# Update package lists
 sudo apt update
-sudo apt install python3-setuptools python3-wheel
-sudo usermod -a -G render,video $LOGNAME # Add the current user to the render and video groups
-sudo apt install "linux-headers-$(uname -r)" "linux-modules-extra-$(uname -r)"
-sudo apt install amdgpu-dkms rocm
-# To apply all settings, reboot your system
+# Add the current user to the render and video groups for GPU access
+sudo usermod -a -G render,video $LOGNAME
+# Install the AMD GPU driver with OpenCL (ROCm) support only
+sudo amdgpu-install -y --usecase=opencl --opencl=rocr
+# Reboot to apply all changes
+sudo reboot
 ```
 
 ## Solo Mining (work in progess, for developers only)
