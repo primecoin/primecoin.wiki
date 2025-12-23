@@ -470,8 +470,6 @@ rpcpass = "your_rpc_password";  # Set in ~/.primecoin/primecoin.conf
 # 3. Set your wallet address (for rewards)
 wallet  = "your_wallet_address";
 
-# 4. Run xpmclientnv
-./xpmclientnv
 ```
 
 ### 2. Start Mining
