@@ -38,10 +38,10 @@ Then reboot the system:
 sudo shutdown -r now
 ```
 
-After reboot:
+
 
 ```sh
-# If on 18.04 BionicBeaver:
+ If on 18.04 BionicBeaver:
 # sudo apt install gcc-6
 sudo apt install nvidia-cuda-toolkit -y
 nvcc --version
@@ -52,42 +52,57 @@ WSL Ubuntu on Windows (verified on Windows 10 w/ GTX 1060):
 * [Install WSL Ubuntu for Windows](https://learn.microsoft.com/en-us/windows/wsl/install)
 * [Install CUDA for WSL Ubuntu](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=WSL-Ubuntu&target_version=2.0&target_type=deb_network)
 
-AMD ROCm Ubuntu native tutorial is [here](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/quick-start.html).
+
 
 AWS Ubuntu 18.04 instructions (verified on AMD):
 
 [Please follow the article here to install driver.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-amd-driver.html)
 
-AMD Ubuntu 22.04 JammyJellyfish instructions (verified on AMD ryzen 7 4800u though xpmclient crashes. Still crashes with ROCm 6.2.4. mixbench opencl works though):
-
-```sh
-# Download latest radeon driver for ubuntu 22.04 from https://www.amd.com/en/support/linux-drivers
-sudo dpkg -i amdgpu-install_5.4.50403-1_all.deb # this is the 24FEB2023 version
-sudo amdgpu-install --usecase=workstation,rocm,opencl --opencl=rocr,legacy --vulkan=pro --accept-eula
-sudo adduser $USER render # add to render group
-# Reboot then clinfo should show the amd gpu
-```
-
 Then follow the [configuration](https://bitcointalk.org/index.php?topic=831708.0) instructions of xpmclient and begin mining!
 
-### AMD GPU Driver Installation (Ubuntu 24.04):
-```sh
-# Visit the official AMD Linux driver download page:
-# https://www.amd.com/zh-cn/support/download/linux-drivers.html#linux-for-radeon
 
-# Download the appropriate driver package for your GPU and Ubuntu 24.04
-wget <your_download_link_from_AMD_site>
-# Install the amdgpu-install tool
-sudo apt install ./amdgpu-install_*.deb
-# Update package lists
-sudo apt update
-# Add the current user to the render and video groups for GPU access
-sudo usermod -a -G render,video $LOGNAME
-# Install the AMD GPU driver with OpenCL (ROCm) support only
-sudo amdgpu-install -y --usecase=opencl --opencl=rocr
-# Reboot to apply all changes
-sudo reboot
-```
+
+## 🛠 Prerequisites: Driver Installation
+
+**Before compiling any software, you must install the correct drivers for your GPU.**
+
+### 🟢 NVIDIA Users
+* **Official Driver Download**: [NVIDIA Driver Downloads](https://www.nvidia.com/Download/index.aspx)
+* **CUDA Toolkit (Ubuntu)**:
+    ```bash
+    # Recommended for Ubuntu 20.04 / 22.04 / 24.04
+    sudo apt update
+    sudo apt install nvidia-cuda-toolkit -y
+    
+    # Verify installation
+    nvcc --version
+    nvidia-smi
+    ```
+
+### 🔴 AMD Users
+* **Official Driver Download**: [AMD Linux Drivers & Support](https://www.amd.com/en/support/download/linux-drivers.html#linux-for-radeon)
+* **AMD ROCm Ubuntu native tutorial is** [here](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/quick-start.html).
+* **ROCm & OpenCL Setup (Ubuntu 24.04)**:
+    
+    ```bash
+    # 1. Download the specific AMDGPU .deb package from the AMD website.
+    #    Install it (replace filename with your downloaded file):
+    #    sudo apt install ./amdgpu-install_*.deb
+    
+    # 2. Update and install OpenCL components
+    sudo apt update
+    sudo amdgpu-install -y --usecase=opencl --opencl=rocr
+    
+    # 3. Add user to render/video groups (Required for access)
+    sudo usermod -a -G render,video $LOGNAME
+    
+    # 4. Reboot system
+    sudo reboot
+    ```
+
+---
+
+
 
 ## Solo Mining (work in progess, for developers only)
 ### How to Build xpmclient - Ubuntu 18.04 BionicBeaver, Ubuntu 20.04 FocalFossa
@@ -109,16 +124,19 @@ Sometimes, you need to remove
 ```docker exec $CONTAINER chmod +x /home/user/build/build.sh``` in deploy.sh
 
 
+
 ## Building with Nix & Devenv (Recommended)
 
 Using **Devenv** is the easiest way to build xpmminer because it automatically sets up the correct compiler versions (GCC), CUDA Toolkit (for Nvidia), and ROCm/HIP (for AMD) in an isolated environment, without modifying your system files.
 
 ** This method fully supports Ubuntu 24.04 LTS**
 
-### 1. Prerequisites
+1. Prerequisites
+
 First, install the Nix package manager and Devenv by following the [official Getting Started guide](https://devenv.sh/getting-started/).
 
-### 2. Clone the Repository
+2. Clone the Repository
+
 ```sh
 git clone https://github.com/primecoin/xpmminer.git
 cd xpmminer
@@ -128,6 +146,10 @@ NIXPKGS_ALLOW_UNFREE=1 devenv shell --impure
 config-miner
 build-miner
 ```
+
+
+
+## Manually build xpmminer
 
 ### How to Build xpmcpuminer on Ubuntu/NixOS
 
@@ -171,13 +193,16 @@ CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-passwo
 CPU/xpmcpuminer --url <rpc-url> --wallet <miner-address>
 ```
 
+
+
 ### How to Build xpmcudaminer - Ubuntu 24.04
 
-First install dependencies as in the case of cpu miner above.
+Install Dependencies
 
 ```sh
-# install CUDA
-sudo apt install nvidia-cuda-toolkit
+sudo apt update
+sudo apt install build-essential cmake libcurl4-gnutls-dev libncurses5-dev libncursesw5-dev \
+libgmp-dev libjansson-dev libssl-dev nvidia-cuda-toolkit
 ```
 
 Then build xpmcudaminer :
@@ -189,16 +214,16 @@ cmake ../src -DCMAKE_BUILD_TYPE=Release
 make -j$(nproc)
 ```
 
+
+
 ### How to Build xpmhipminer - Ubuntu 24.04
-First install dependencies as in the case of cpu miner above.
+
+Install Dependencies
 ```sh
 sudo apt update
 sudo apt-get install libzmq3-dev
 sudo apt install -y protobuf-compiler libprotobuf-dev libcurl4-openssl-dev libgmp-dev libgmpxx4ldbl libjansson-dev ocl-icd-opencl-dev libssl-dev
 ```
-👉 [AMD GPU Driver Installation (Ubuntu 24.04)](https://github.com/primecoin/primecoin/wiki/Mining#amd-gpu-driver-installation-ubuntu-2404)
-AMD ROCm Ubuntu native tutorial is [here](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/quick-start.html).
-
 Then build xpmhipminer :
 ```sh
 git clone https://github.com/primecoin/xpmminer.git
@@ -207,6 +232,8 @@ mkdir build && cd build
 cmake ../src -DCMAKE_BUILD_TYPE=Release
 make -j$(nproc)
 ```
+
+
 
 ### How to build xpmclminer - Ubuntu 18.04 Bionic with AMD GPU(Experimental)
 
@@ -241,6 +268,8 @@ cd ./OpenCL
 Note that the linking problem is fixed because adding **-lssl -lcrypto** to the end.
 Now you can double verify if the miner built successfully by `make` again and the executable `xpmclminer` should be in the directory.
 
+
+
 ### How to build xpmclminer - Ubuntu 24.04 Bionic with AMD GPU(Experimental)
 
 ```sh
@@ -259,33 +288,44 @@ make
 #To bypass optimization issues, run the miner with the --disable-opt flag:
 ```
 
+###  Start Mining
+
+- **NVIDIA Users**:
+
+  ```
+  # Authenticated daemon/node RPC
+  
+  ./xpmcuda --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-password> --wallet <miner-address>
+  
+  # Unauthenticated daemon/node RPC or solo pool JSONRPC passthrough
+  
+  ./xpmcuda --url <rpc-url> --wallet <miner-address>
+  ```
+  
+- **AMD Users**:
+
+  ```
+  # Authenticated daemon/node RPC
+  
+  ./xpmhip --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-password> --wallet <miner-address>
+  
+  # Unauthenticated daemon/node RPC or solo pool JSONRPC passthrough
+  
+  ./xpmhip --url <rpc-url> --wallet <miner-address>
+  ```
+
+## Manually build  xpmclient
+
 ### Building xpmclient (AMD OpenCL Version) on Ubuntu 24.04
-1. Install AMD GPU Driver
 
-Before building, make sure you have installed the AMD GPU driver.  
-You can follow the instructions here:  
-👉 [AMD GPU Driver Installation (Ubuntu 24.04)](https://github.com/primecoin/primecoin/wiki/Mining#amd-gpu-driver-installation-ubuntu-2404)
+This builds xpmclient.
 
+⚠️ Important for Ubuntu 24.04: You must compile and patch the CLRX library first.
 
-```sh
-sudo apt update
-sudo apt-get install libzmq3-dev
-sudo apt install -y protobuf-compiler libprotobuf-dev libcurl4-openssl-dev libgmp-dev libgmpxx4ldbl libjansson-dev ocl-icd-opencl-dev libssl-dev
-```
+#### Step 1: Patch and Build CLRX
 
-```sh
-# CLRX
-cd $HOME
-git clone https://github.com/CLRX/CLRX-mirror.git
-cd CLRX-mirror/
-#Apply patch
-git apply clrx_compatibility_fix.patch
-mkdir build && cd build
-cmake .. CMAKE_BUILD_TYPE=Release
-make -j$(nproc)
-```
+Create clrx_compatibility_fix.patch
 
-clrx_compatibility_fix.patch
 ```sh
 diff --git a/clwrapper/CLWrapper.h b/clwrapper/CLWrapper.h
 index 5d0eff90..b696e70b 100644
@@ -351,47 +391,56 @@ index 00000000..b609a8cf
 +#endif // CLRX_CL_FIX_COMPAT_H
 ```
 
-Then build xpmclient:
+
+
+```
+# Install Dependencies
+sudo apt install build-essential cmake libzmq3-dev protobuf-compiler libprotobuf-dev \
+libcurl4-openssl-dev libgmp-dev libgmpxx4ldbl libjansson-dev ocl-icd-opencl-dev libssl-dev
+
+# Clone CLRX Mirror
+cd $HOME
+git clone [https://github.com/CLRX/CLRX-mirror.git](https://github.com/CLRX/CLRX-mirror.git)
+cd CLRX-mirror/
+
+# Apply Patch and Build CLRX
+git apply clrx_compatibility_fix.patch
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
+make -j$(nproc)
+```
+
+#### Step 2: Build xpmclient
+
 ```sh
-git clone https://github.com/primecoin/xpmclient.git
+cd $HOME
+git clone [https://github.com/primecoin/xpmclient.git](https://github.com/primecoin/xpmclient.git)
 cd xpmclient
 mkdir build && cd build
 cmake ../src -DCMAKE_BUILD_TYPE=Release
 make -j$(nproc)
+
+# Output executable: ./xpmclient
 ```
 
-to run,xpmclient
-```sh
-# 1. Edit the configuration file (config.txt)
-# Set the mining mode: "solo" for solo mining, "pool" for pool mining
-mode = "solo";
 
-# 2. Configure the RPC connection (for solo mode)
-rpcurl  = "127.0.0.1:9912";  # Replace with your node RPC URL
-rpcuser = "your_rpc_username";  # Set in ~/.primecoin/primecoin.conf
-rpcpass = "your_rpc_password";  # Set in ~/.primecoin/primecoin.conf
-
-# 3. Set your wallet address (for rewards)
-wallet  = "your_wallet_address";
-
-# 4. Run xpmclient
-./xpmclient
-```
 
 ### Building xpmclient (CUDA Version) on Ubuntu 24.04
 
+This builds `xpmclientnv`.
+
 ```sh
+# Install Dependencies
 sudo apt update
 sudo apt-get install libzmq3-dev
 sudo apt install -y protobuf-compiler libprotobuf-dev libcurl4-openssl-dev libgmp-dev libgmpxx4ldbl libjansson-dev ocl-icd-opencl-dev libssl-dev
-```
-
-```sh
 # install CUDA
 sudo apt install nvidia-cuda-toolkit
 ```
 
-Then build xpmclient:
+
+
+Then build xpmclientnv:
 ```sh
 git clone https://github.com/primecoin/xpmclient.git
 cd xpmclient
@@ -400,7 +449,14 @@ cmake ../src -DCMAKE_BUILD_TYPE=Release
 make -j$(nproc)
 ```
 
-to run,xpmclientnv
+⚙️ Configuration & Running
+
+### 1. Edit Configuration
+
+Edit `config.txt` in the same folder as your executable:
+
+Perl
+
 ```sh
 # 1. Edit the configuration file (config.txt)
 # Set the mining mode: "solo" for solo mining, "pool" for pool mining
@@ -418,3 +474,16 @@ wallet  = "your_wallet_address";
 ./xpmclientnv
 ```
 
+### 2. Start Mining
+
+- **NVIDIA Users**:
+
+  ```
+  ./xpmclientnv
+  ```
+  
+- **AMD Users**:
+
+  ```
+  ./xpmclient
+  ```
