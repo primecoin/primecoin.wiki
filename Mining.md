@@ -113,6 +113,8 @@ Sometimes, you need to remove
 
 Using **Devenv** is the easiest way to build xpmminer because it automatically sets up the correct compiler versions (GCC), CUDA Toolkit (for Nvidia), and ROCm/HIP (for AMD) in an isolated environment, without modifying your system files.
 
+** This method fully supports Ubuntu 24.04 LTS**
+
 ### 1. Prerequisites
 First, install the Nix package manager and Devenv by following the [official Getting Started guide](https://devenv.sh/getting-started/).
 
