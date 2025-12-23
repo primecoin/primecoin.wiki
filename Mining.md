@@ -52,7 +52,7 @@ WSL Ubuntu on Windows (verified on Windows 10 w/ GTX 1060):
 * [Install WSL Ubuntu for Windows](https://learn.microsoft.com/en-us/windows/wsl/install)
 * [Install CUDA for WSL Ubuntu](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=WSL-Ubuntu&target_version=2.0&target_type=deb_network)
 
-AMD ROCm Ubuntu native tutorial is [here](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/native-install/ubuntu.html).
+AMD ROCm Ubuntu native tutorial is [here](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/quick-start.html).
 
 AWS Ubuntu 18.04 instructions (verified on AMD):
 
@@ -151,50 +151,41 @@ CPU/xpmcpuminer --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-passwo
 CPU/xpmcpuminer --url <rpc-url> --wallet <miner-address>
 ```
 
-### How to Build xpmcudaminer - Ubuntu 24.04/NobleNumbat 22.04/JammyJellyfish 20.04/FocalFossa
+### How to Build xpmcudaminer - Ubuntu 24.04
 
 First install dependencies as in the case of cpu miner above.
 
 ```sh
-# ubuntu 22.04+ requires gcc10
-sudo apt install gcc-10 g++-10
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10
+# install CUDA
+sudo apt install nvidia-cuda-toolkit
 ```
 
-To build cuda miner we need a local installation of cuda toolkit 11.3:
-
+Then build xpmcudaminer :
 ```sh
+git clone https://github.com/primecoin/xpmminer.git
 cd xpmminer
 mkdir build && cd build
-# Do local installation of cuda toolkit
-mkdir depends && cd depends
-DEP=`pwd`
-mkdir toolkit
-mkdir samples
-mkdir tmp
-# Download cuda toolkit 11.3
-wget https://developer.download.nvidia.com/compute/cuda/11.3.0/local_installers/cuda_11.3.0_465.19.01_linux.run
-chmod u+x cuda_11.3.0_465.19.01_linux.run
-# Install cuda toolkit to local directories
-./cuda_11.3.0_465.19.01_linux.run --toolkit --toolkitpath=$DEP/toolkit    --samples --samplespath=$DEP/samples --tmpdir=$DEP/tmp --silent
-# Now ready to build
-cd .. # back to build directory
-cmake ../src/ -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$DEP  -DSTATIC_BUILD=ON -DOPENCL_INCLUDE_DIR=$DEP/toolkit/include -DOPENCL_LIBRARY=$DEP/toolkit/lib64/libOpenCL.so  -DCUDA_DRIVER_LIBRARY=$DEP/toolkit/lib64/stubs/libcuda.so -DCUDA_CUDA_LIBRARY=$DEP/toolkit/lib64/libcudart.so -DCUDA_nvrtc_LIBRARY=$DEP/toolkit/lib64/libnvrtc.so  -DCUDA_TOOLKIT_ROOT_DIR=$DEP/toolkit -DBUILDCUDAMINER=ON -DBUILDOPENCLMINER=OFF
-make
-# Both cpuminer and cudaminer should have been built.
+cmake ../src -DCMAKE_BUILD_TYPE=Release
+make -j$(nproc)
 ```
 
-to run, `cd Cuda`
-
-1. copy `libnvrtc.so.11.2` `libnvrtc-builtins.so.11.2` to running directory
-2. `mkdir -p xpm/cuda`
-3. `cp ../../src/Cuda/*cu xpm/cuda/`
-4. create run.sh:
+### How to Build xpmhipminer - Ubuntu 24.04
+First install dependencies as in the case of cpu miner above.
 ```sh
-#/bin/bash
-DIR=$(dirname "$0")
-LD_LIBRARY_PATH=$DIR/. ./xpmcuda $@
+sudo apt update
+sudo apt-get install libzmq3-dev
+sudo apt install -y protobuf-compiler libprotobuf-dev libcurl4-openssl-dev libgmp-dev libgmpxx4ldbl libjansson-dev ocl-icd-opencl-dev libssl-dev
+```
+👉 [AMD GPU Driver Installation (Ubuntu 24.04)](https://github.com/primecoin/primecoin/wiki/Mining#amd-gpu-driver-installation-ubuntu-2404)
+AMD ROCm Ubuntu native tutorial is [here](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/quick-start.html).
+
+Then build xpmhipminer :
+```sh
+git clone https://github.com/primecoin/xpmminer.git
+cd xpmminer
+mkdir build && cd build
+cmake ../src -DCMAKE_BUILD_TYPE=Release
+make -j$(nproc)
 ```
 
 ### How to build xpmclminer - Ubuntu 18.04 Bionic with AMD GPU(Experimental)
