@@ -109,6 +109,24 @@ Sometimes, you need to remove
 ```docker exec $CONTAINER chmod +x /home/user/build/build.sh``` in deploy.sh
 
 
+## Building with Nix & Devenv (Recommended)
+
+Using **Devenv** is the easiest way to build xpmminer because it automatically sets up the correct compiler versions (GCC), CUDA Toolkit (for Nvidia), and ROCm/HIP (for AMD) in an isolated environment, without modifying your system files.
+
+### 1. Prerequisites
+First, install the Nix package manager and Devenv by following the [official Getting Started guide](https://devenv.sh/getting-started/).
+
+### 2. Clone the Repository
+```sh
+git clone https://github.com/primecoin/xpmminer.git
+cd xpmminer
+# This will take some time on the first run as it downloads the toolchains
+NIXPKGS_ALLOW_UNFREE=1 devenv shell --impure
+# Wait for the download to complete
+config-miner
+build-miner
+```
+
 ### How to Build xpmcpuminer on Ubuntu/NixOS
 
 ```sh
