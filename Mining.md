@@ -294,11 +294,11 @@ make
 
   ```
   # Authenticated daemon/node RPC
-  
+  cd build/Cuda/
   ./xpmcuda --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-password> --wallet <miner-address>
   
   # Unauthenticated daemon/node RPC or solo pool JSONRPC passthrough
-  
+  cd build/Cuda/
   ./xpmcuda --url <rpc-url> --wallet <miner-address>
   ```
   
@@ -306,11 +306,11 @@ make
 
   ```
   # Authenticated daemon/node RPC
-  
+  cd build/Hip/
   ./xpmhip --url <rpc-host>:<rpc-port> --user <rpc-user> --pass <rpc-password> --wallet <miner-address>
   
   # Unauthenticated daemon/node RPC or solo pool JSONRPC passthrough
-  
+  cd build/Hip/
   ./xpmhip --url <rpc-url> --wallet <miner-address>
   ```
 
