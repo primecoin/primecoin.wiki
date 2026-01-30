@@ -414,7 +414,7 @@ make -j$(nproc)
 
 ```sh
 cd $HOME
-git clone [https://github.com/primecoin/xpmclient.git](https://github.com/primecoin/xpmclient.git)
+git clone https://github.com/primecoin/xpmclient.git
 cd xpmclient
 mkdir build && cd build
 cmake ../src -DCMAKE_BUILD_TYPE=Release
