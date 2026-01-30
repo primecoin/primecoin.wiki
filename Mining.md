@@ -400,7 +400,7 @@ libcurl4-openssl-dev libgmp-dev libgmpxx4ldbl libjansson-dev ocl-icd-opencl-dev 
 
 # Clone CLRX Mirror
 cd $HOME
-git clone [https://github.com/CLRX/CLRX-mirror.git](https://github.com/CLRX/CLRX-mirror.git)
+git clone https://github.com/CLRX/CLRX-mirror.git
 cd CLRX-mirror/
 
 # Apply Patch and Build CLRX
