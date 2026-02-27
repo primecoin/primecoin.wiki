@@ -141,7 +141,7 @@ First, install the Nix package manager and Devenv by following the [official Get
 git clone https://github.com/primecoin/xpmminer.git
 cd xpmminer
 # This will take some time on the first run as it downloads the toolchains
-NIXPKGS_ALLOW_UNFREE=1 devenv shell --impure
+devenv shell
 # Wait for the download to complete
 # Run 'build-miner'  -> Auto-start compilation
 build-miner
