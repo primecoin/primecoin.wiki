@@ -352,7 +352,7 @@ make primecoind -f makefile.unix USE_UPNP=
 
 ## Build the branch primecoin-0.16.3 in Ubuntu24.04
 
-### 1.Building with Nix & Devenv
+### Building with Nix & Devenv
 1. Prerequisites
 
 First, install the Nix package manager and Devenv by following the [official Getting Started guide](https://devenv.sh/getting-started/).
@@ -387,7 +387,7 @@ cd src
 ```
 
 
-### 2，Manual construction install dependencies - Ubuntu 24.04
+### Manual construction install dependencies - Ubuntu 24.04
 
 ```sh
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3
