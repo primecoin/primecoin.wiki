@@ -352,7 +352,42 @@ make primecoind -f makefile.unix USE_UPNP=
 
 ## Build the branch primecoin-0.16.3 in Ubuntu24.04
 
-### Install dependencies - Ubuntu 24.04
+### 1.Building with Nix & Devenv
+1. Prerequisites
+
+First, install the Nix package manager and Devenv by following the [official Getting Started guide](https://devenv.sh/getting-started/).
+
+2. Clone the Repository
+
+```sh
+# 1. Clone the repository and checkout the specific branch
+git clone -b primecoin-0.16.3 https://github.com/primecoin/primecoin.git
+cd primecoin
+
+# 2. Enter the development shell
+# Note: The first run will download necessary toolchains; this may take several minutes.
+devenv shell
+
+# 3. Compile the project
+# This triggers the 'build' script defined in your devenv.nix configuration.
+build
+
+# ---------------------------------------------------------
+# 4. Service Management (Choose one of the following)
+# ---------------------------------------------------------
+
+# Option A: Manage via devenv (Recommended)
+# This uses Process Compose to start the daemon and provides a real-time log viewer.
+devenv up
+
+# Option B: Manual background execution (Traditional)
+# Use this if you only need the daemon running silently in the background.
+cd src
+./primecoind -daemon
+```
+
+
+### 2，Manual construction install dependencies - Ubuntu 24.04
 
 ```sh
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3
