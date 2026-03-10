@@ -320,91 +320,18 @@ make
 
 This builds xpmclient.
 
-⚠️ Important for Ubuntu 24.04: You must compile and patch the CLRX library first.
-
-#### Step 1: Patch and Build CLRX
-
-Create clrx_compatibility_fix.patch
-
-```sh
-diff --git a/clwrapper/CLWrapper.h b/clwrapper/CLWrapper.h
-index 5d0eff90..b696e70b 100644
---- a/clwrapper/CLWrapper.h
-+++ b/clwrapper/CLWrapper.h
-@@ -1,3 +1,4 @@
-+#include "cl_fix_compat.h"
- /*
-  *  CLRadeonExtender - Unofficial OpenCL Radeon Extensions Library
-  *  Copyright (C) 2014-2018 Mateusz Szpakowski
-diff --git a/clwrapper/DispatchStruct.h b/clwrapper/DispatchStruct.h
-index 83a6c13f..21e59d23 100644
---- a/clwrapper/DispatchStruct.h
-+++ b/clwrapper/DispatchStruct.h
-@@ -1,3 +1,4 @@
-+#include "cl_fix_compat.h"
- /*
-  *  CLRadeonExtender - Unofficial OpenCL Radeon Extensions Library
-  *  Copyright (C) 2014-2018 Mateusz Szpakowski
-diff --git a/clwrapper/cl_fix_compat.h b/clwrapper/cl_fix_compat.h
-new file mode 100644
-index 00000000..b609a8cf
---- /dev/null
-+++ b/clwrapper/cl_fix_compat.h
-@@ -0,0 +1,38 @@
-+#ifndef CLRX_CL_FIX_COMPAT_H
-+#define CLRX_CL_FIX_COMPAT_H
-+
-+// ---- Compatibility shim for OpenCL 3.x headers ----
-+// Adds missing macros from OpenCL 1.1/1.2 era that CLRX requires
-+
-+#ifndef CL_EXT_SUFFIX__VERSION_1_0_DEPRECATED
-+#define CL_EXT_SUFFIX__VERSION_1_0_DEPRECATED
-+#endif
-+#ifndef CL_EXT_SUFFIX__VERSION_1_1_DEPRECATED
-+#define CL_EXT_SUFFIX__VERSION_1_1_DEPRECATED
-+#endif
-+#ifndef CL_EXT_SUFFIX__VERSION_1_1
-+#define CL_EXT_SUFFIX__VERSION_1_1
-+#endif
-+#ifndef CL_EXT_SUFFIX__VERSION_1_2
-+#define CL_EXT_SUFFIX__VERSION_1_2
-+#endif
-+#ifndef CL_EXT_PREFIX__VERSION_1_0_DEPRECATED
-+#define CL_EXT_PREFIX__VERSION_1_0_DEPRECATED
-+#endif
-+#ifndef CL_EXT_PREFIX__VERSION_1_1_DEPRECATED
-+#define CL_EXT_PREFIX__VERSION_1_1_DEPRECATED
-+#endif
-+#ifndef CL_API_SUFFIX__VERSION_1_1
-+#define CL_API_SUFFIX__VERSION_1_1
-+#endif
-+#ifndef CL_API_SUFFIX__VERSION_1_2
-+#define CL_API_SUFFIX__VERSION_1_2
-+#endif
-+#ifndef CL_API_PREFIX__VERSION_1_1_DEPRECATED
-+#define CL_API_PREFIX__VERSION_1_1_DEPRECATED
-+#endif
-+#ifndef CL_TARGET_OPENCL_VERSION
-+#define CL_TARGET_OPENCL_VERSION 120
-+#endif
-+
-+#endif // CLRX_CL_FIX_COMPAT_H
-```
-
-
-
 ```
 # Install Dependencies
 sudo apt install build-essential cmake libzmq3-dev protobuf-compiler libprotobuf-dev \
 libcurl4-openssl-dev libgmp-dev libgmpxx4ldbl libjansson-dev ocl-icd-opencl-dev libssl-dev
 
 # Clone CLRX Mirror
-cd $HOME
 git clone https://github.com/CLRX/CLRX-mirror.git
-cd CLRX-mirror/
+cd CLRX-mirror
+git fetch https://github.com/danjuan101/CLRX-mirror.git fix-ubuntu-24.04-opencl3-compatibility
+git checkout FETCH_HEAD
 
-# Apply Patch and Build CLRX
-git apply clrx_compatibility_fix.patch
+#Build CLRX Mirror
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
 make -j$(nproc)
