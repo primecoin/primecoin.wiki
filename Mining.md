@@ -318,7 +318,7 @@ make
 
 ### Building xpmclient (AMD OpenCL Version) on Ubuntu 24.04
 
-This builds xpmclient.
+#### Step 1: Build CLRX Mirror
 
 ```
 # Install Dependencies
