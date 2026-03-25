@@ -407,7 +407,7 @@ sed -i s/atomic_init/atomic_init_db/g dbinc/atomic.h mp/mp_region.c mp/mp_mvcc.c
 cd build_unix
 mkdir -p build
 BDB_PREFIX=/usr/local
-../dist/configure --enable-cxx --prefix=$BDB_PREFIX
+../dist/configure --enable-cxx --prefix=$BDB_PREFIX CFLAGS="-Wno-error=implicit-function-declaration -Wno-error=implicit-int"
 make
 sudo make install
 ```
@@ -448,7 +448,7 @@ cd primecoin
 
  ./autogen.sh 
  
- ./configure CXXFLAGS="-I$BOOST_INCLUDE_PATH -I/usr/local/ssl/include"             LDFLAGS="-L$BOOST_LIB_PATH -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib"             CPPFLAGS="-I/usr/local/ssl/include"
+ ./configure CXXFLAGS="-I$BOOST_INCLUDE_PATH -I/usr/local/ssl/include" LDFLAGS="-L$BOOST_LIB_PATH -L${BDB_PREFIX}/lib/ -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib" CPPFLAGS="-I/usr/local/ssl/include -I${BDB_PREFIX}/include/ -I$BOOST_INCLUDE_PATH" --with-boost-libdir=$BOOST_LIB_PATH
  
  make
  
@@ -465,7 +465,7 @@ cd primecoin
 
  ./autogen.sh 
  
- ./configure CXXFLAGS="-I$BOOST_INCLUDE_PATH -I/usr/local/ssl/include"             LDFLAGS="-L$BOOST_LIB_PATH -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib"             CPPFLAGS="-I/usr/local/ssl/include" --with-gui=qt5
+ ./configure CXXFLAGS="-I$BOOST_INCLUDE_PATH -I/usr/local/ssl/include" LDFLAGS="-L$BOOST_LIB_PATH -L${BDB_PREFIX}/lib/ -L/usr/local/ssl/lib -L/usr/local/src/openssl-1.0.2u/lib" CPPFLAGS="-I/usr/local/ssl/include -I${BDB_PREFIX}/include/ -I$BOOST_INCLUDE_PATH" --with-boost-libdir=$BOOST_LIB_PATH --with-gui=qt5
 
 make -j$(nproc)
 ```
