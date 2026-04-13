@@ -52,10 +52,11 @@
 
 ### Explorers and Charts
 
-* [Blockseek Primecoin Explorer](https://www.blockseek.io/xpm)
 * [CryptoID Primecoin Explorer](https://chainz.cryptoid.info/xpm/)
+* [XPM Prime Explorer](https://xpmprime.info/address/AMrLYUQNEy77yWCvavo6WLcMvQjwjifxiz) by c.sco
 * [Primecoin.net Explorer:](https://explorer.primecoin.net/) [MAINNET](https://explorer.primecoin.net/) [TESTNET](https://testexplorer.primecoin.net/) by Sunny, with [Primer Android](https://github.com/primecoin/primer-android/releases/latest) support
 * [Primes.zone Explorer](https://www.primes.zone) by Suki, with primes
+* [Blockseek Primecoin Explorer (offline)](https://www.blockseek.io/xpm)
 * [Primecoin Network Charts](http://xpm.muuttuja.org/charts/) by mikaelh
 * [Primecoin Mining Profitability Calculator](http://anty.info/primecoin-calculator/)
 * [Coinplorer](http://coinplorer.com/XPM) (beta)
